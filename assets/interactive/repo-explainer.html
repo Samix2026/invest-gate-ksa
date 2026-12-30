@@ -618,9 +618,6 @@
     .confidence { margin-top: 18px; }
     .confidence-head { display: flex; justify-content: space-between; margin-bottom: 8px; color: var(--muted); font-size: .62rem; }
     .confidence-head strong { color: var(--green); }
-    .confidence-bar { height: 5px; overflow: hidden; border-radius: 9px; background: rgba(255, 255, 255, .06); }
-    .confidence-bar i { display: block; width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--gold), var(--green)); transition: width .8s ease; }
-    .system-panel.running + .answer-panel .confidence-bar i, .answer-panel.complete .confidence-bar i { width: var(--confidence, 92%); }
 
     .disclaimer {
       margin-top: 17px;
@@ -824,7 +821,7 @@
                   <span class="module-icon">AR</span><strong>bilingual parity</strong><small data-i18n="paritySub">تطابق هيكلي عربي / إنجليزي</small>
                 </button>
                 <button class="module verify" type="button" data-module="quality">
-                  <span class="module-icon">CI</span><strong>quality checks</strong><small data-i18n="qualitySub">190 فحصًا آليًا للسلامة</small>
+                  <span class="module-icon">CI</span><strong>quality checks</strong><small data-i18n="qualitySub">فحوص آلية مع كل تعديل</small>
                 </button>
                 <span class="connector"></span>
               </div>
@@ -854,11 +851,10 @@
               <small id="sourceUrl"></small>
             </div>
             <div class="confidence">
-              <div class="confidence-head"><span data-i18n="confidence">مستوى التحقق</span><strong id="confidenceValue">94%</strong></div>
-              <div class="confidence-bar"><i></i></div>
+              <div class="confidence-head"><span data-i18n="confidence">حالة التحقق مع كل معلومة</span><strong data-i18n="confidenceValue">موثق أو مسودة</strong></div>
             </div>
           </div>
-          <p class="disclaimer" data-i18n="disclaimer">معلومات تعليمية عامة وليست استشارة قانونية أو مالية أو تنظيمية. يجب التحقق النهائي من الجهة الحكومية المختصة.</p>
+          <p class="disclaimer" data-i18n="disclaimer">مشروع مستقل غير رسمي. معلومات تعليمية عامة وليست استشارة قانونية أو مالية أو تنظيمية. يجب التحقق النهائي من الجهة الحكومية المختصة.</p>
         </div>
       </aside>
     </section>
@@ -866,7 +862,7 @@
     <section class="metrics">
       <div class="metric"><strong>11</strong><span data-i18n="metricDatasets">مجموعة بيانات ثنائية اللغة</span></div>
       <div class="metric"><strong>10</strong><span data-i18n="metricTools">أدوات MCP</span></div>
-      <div class="metric"><strong>190/190</strong><span data-i18n="metricChecks">فحوصات ناجحة</span></div>
+      <div class="metric"><strong>CI</strong><span data-i18n="metricChecks">فحوص آلية مع كل تعديل</span></div>
       <div class="metric"><strong>EN / AR</strong><span data-i18n="metricLanguages">تطابق لغوي وهيكلي</span></div>
     </section>
   </main>
@@ -885,10 +881,10 @@
         terminalReady: "جاهز لاستقبال السؤال...", systemTitle: "محرك المعرفة", mcpTitle: "خادم FastMCP", mcpSub: "10 أدوات استعلام متخصصة",
         routerTitle: "موجّه السياق", routerSub: "اللغة · القطاع · نوع المستثمر", sectorSub: "القطاعات والملكية الأجنبية",
         flowSub: "مسارات التأسيس والجهات", costSub: "التكاليف والمدد المتوقعة", sourceSub: "مصادر حكومية قابلة للتتبع",
-        paritySub: "تطابق هيكلي عربي / إنجليزي", qualitySub: "190 فحصًا آليًا للسلامة", answerTitle: "الإجابة الناتجة",
-        verified: "إجابة مرتبطة بالمصدر", sourceLabel: "المصدر الأساسي", confidence: "مستوى التحقق",
-        disclaimer: "معلومات تعليمية عامة وليست استشارة قانونية أو مالية أو تنظيمية. يجب التحقق النهائي من الجهة الحكومية المختصة.",
-        metricDatasets: "مجموعة بيانات ثنائية اللغة", metricTools: "أدوات MCP", metricChecks: "فحوصات ناجحة", metricLanguages: "تطابق لغوي وهيكلي",
+        paritySub: "تطابق هيكلي عربي / إنجليزي", qualitySub: "فحوص آلية مع كل تعديل", answerTitle: "الإجابة الناتجة",
+        verified: "إجابة مرتبطة بالمصدر", sourceLabel: "المصدر الأساسي", confidence: "حالة التحقق مع كل معلومة", confidenceValue: "موثق أو مسودة",
+        disclaimer: "مشروع مستقل غير رسمي. معلومات تعليمية عامة وليست استشارة قانونية أو مالية أو تنظيمية. يجب التحقق النهائي من الجهة الحكومية المختصة.",
+        metricDatasets: "مجموعة بيانات ثنائية اللغة", metricTools: "أدوات MCP", metricChecks: "فحوص آلية مع كل تعديل", metricLanguages: "تطابق لغوي وهيكلي",
         contextLabels: ["اللغة", "نوع المستثمر", "القطاع"],
         modules: {
           mcp: ["خادم MCP", "واجهة الاستعلام التي تربط مساعد الذكاء الاصطناعي بقاعدة المعرفة المنظمة."],
@@ -896,7 +892,7 @@
           sectors: ["القطاعات والأنشطة", "بيانات القطاعات وتصنيف ISIC4 والملكية الأجنبية والحساسية التنظيمية."],
           flows: ["مسارات التأسيس", "خطوات مفاهيمية تربط كل إجراء بالجهة الحكومية ونقاط القرار."],
           costs: ["الرسوم والمدد", "رسوم وإطارات زمنية مع حالة تحقق واضحة وتحذير للقيم غير المؤكدة."],
-          sources: ["المصادر الرسمية", "كل ادعاء قابل للتتبع إلى بوابة حكومية أو مرجع رسمي مسجل."],
+          sources: ["المصادر الرسمية", "لكل معلومة موضع للتحقق وحالة واضحة: موثقة أو مسودة. ما لم يربط بمصدر رسمي يبقى مسودة."],
           parity: ["التكافؤ اللغوي", "تتحقق الأدوات من تطابق المعرفات والترتيب بين ملفات العربية والإنجليزية."],
           quality: ["ضمان الجودة", "المخططات والمراجع المتقاطعة والروابط وسلامة القيم تخضع لفحص آلي."]
         },
@@ -907,7 +903,7 @@
             tool: "get_investor_path", datasets: "sectors → setup-flows → structures → fees",
             title: "مسار تأسيس مخصص حسب حالة المستثمر",
             result: "يفحص النظام أهلية المستثمر، ثم يعرض هياكل الأعمال المناسبة ومسار التسجيل والجهات الإضافية المرتبطة بالقطاع، مع فصل المعلومات الموثقة عن النقاط التي تتطلب تحققًا مباشرًا.",
-            source: "وزارة الاستثمار · دليل المستثمر", url: "misa.gov.sa", confidence: 94
+            source: "وزارة الاستثمار · دليل المستثمر", url: "misa.gov.sa"
           },
           {
             question: "ما الفرق بين الشركة ذات المسؤولية المحدودة وفرع الشركة الأجنبية؟",
@@ -915,15 +911,15 @@
             tool: "query_structures", datasets: "business-structures → sources",
             title: "مقارنة منظمة للهياكل القانونية",
             result: "يعرض النظام الخصائص والاستخدامات والقيود ومتطلبات الشركة الأم لكل هيكل، مع توضيح أن الفرع امتداد مباشر للشركة الأجنبية بينما الشركة ذات المسؤولية المحدودة كيان سعودي مستقل.",
-            source: "وزارة التجارة · وزارة الاستثمار", url: "mc.gov.sa · misa.gov.sa", confidence: 91
+            source: "وزارة التجارة · وزارة الاستثمار", url: "mc.gov.sa · misa.gov.sa"
           },
           {
             question: "ما المناطق الاقتصادية الخاصة المناسبة للخدمات اللوجستية؟",
             context: ["العربية", "مستثمر مؤسسي", "اللوجستيات"],
             tool: "query_sezs", datasets: "sezs → economic-activities → sources",
             title: "مطابقة النشاط مع المناطق الاقتصادية",
-            result: "يرشح النظام المناطق ذات الصلة باللوجستيات ويعرض الأنشطة المؤهلة والبنية التحتية والحوافز الضريبية وشروط كل منطقة، مع ربط التفاصيل بمصادر ECZA والجهات المنظمة.",
-            source: "هيئة المدن والمناطق الاقتصادية الخاصة", url: "ecza.gov.sa", confidence: 96
+            result: "يرشح النظام المناطق ذات الصلة باللوجستيات ويعرض الأنشطة المؤهلة والبنية التحتية والحوافز الضريبية وشروط كل منطقة، مع ذكر الجهة المختصة بكل منطقة.",
+            source: "هيئة الطيران المدني · هيئة الزكاة والضريبة والجمارك", url: "gaca.gov.sa · zatca.gov.sa"
           }
         ]
       },
@@ -937,10 +933,10 @@
         terminalReady: "Ready for a question...", systemTitle: "Knowledge engine", mcpTitle: "FastMCP server", mcpSub: "10 specialized query tools",
         routerTitle: "Context router", routerSub: "Language · sector · investor type", sectorSub: "Sectors and foreign ownership",
         flowSub: "Setup paths and authorities", costSub: "Expected costs and timelines", sourceSub: "Traceable government sources",
-        paritySub: "Structural Arabic / English parity", qualitySub: "190 automated integrity checks", answerTitle: "Generated answer",
-        verified: "Source-linked answer", sourceLabel: "Primary source", confidence: "Verification confidence",
-        disclaimer: "General educational information only, not legal, financial, or regulatory advice. Always complete final verification with the relevant government authority.",
-        metricDatasets: "bilingual datasets", metricTools: "MCP tools", metricChecks: "passing checks", metricLanguages: "linguistic and structural parity",
+        paritySub: "Structural Arabic / English parity", qualitySub: "Automated checks on every change", answerTitle: "Generated answer",
+        verified: "Source-linked answer", sourceLabel: "Primary source", confidence: "Status shown with each entry", confidenceValue: "Verified or draft",
+        disclaimer: "Independent, unofficial project. General educational information only, not legal, financial, or regulatory advice. Always complete final verification with the relevant government authority.",
+        metricDatasets: "bilingual datasets", metricTools: "MCP tools", metricChecks: "automated checks on every change", metricLanguages: "linguistic and structural parity",
         contextLabels: ["Language", "Investor type", "Sector"],
         modules: {
           mcp: ["MCP server", "The query interface connecting an AI assistant to the structured knowledge base."],
@@ -948,7 +944,7 @@
           sectors: ["Sectors and activities", "Sector data, ISIC4 classifications, foreign ownership, and regulatory sensitivity."],
           flows: ["Setup flows", "Conceptual steps linking each action to its authority and decision points."],
           costs: ["Fees and timelines", "Costs and processing windows with explicit verification states and warnings."],
-          sources: ["Official sources", "Every claim is traceable to a registered government portal or official reference."],
+          sources: ["Official sources", "Each entry shows where to verify it and whether it is verified or draft. Anything not tied to an official source stays draft."],
           parity: ["Bilingual parity", "Checks ensure IDs and ordering match across Arabic and English data files."],
           quality: ["Quality assurance", "Schemas, cross-references, links, and value integrity are automatically tested."]
         },
@@ -959,7 +955,7 @@
             tool: "get_investor_path", datasets: "sectors → setup-flows → structures → fees",
             title: "A setup path tailored to investor context",
             result: "The system checks investor eligibility, presents relevant business structures, registration stages, and sector-specific authorities, while separating verified information from points requiring direct confirmation.",
-            source: "Ministry of Investment · Investor Guide", url: "misa.gov.sa", confidence: 94
+            source: "Ministry of Investment · Investor Guide", url: "misa.gov.sa"
           },
           {
             question: "What is the difference between an LLC and a foreign company branch?",
@@ -967,15 +963,15 @@
             tool: "query_structures", datasets: "business-structures → sources",
             title: "A structured legal-entity comparison",
             result: "The system presents characteristics, use cases, limitations, and parent-company requirements, clarifying that a branch extends the foreign parent while an LLC is a separate Saudi legal entity.",
-            source: "Ministry of Commerce · Ministry of Investment", url: "mc.gov.sa · misa.gov.sa", confidence: 91
+            source: "Ministry of Commerce · Ministry of Investment", url: "mc.gov.sa · misa.gov.sa"
           },
           {
             question: "Which Saudi special economic zones fit a logistics business?",
             context: ["English", "Institutional investor", "Logistics"],
             tool: "query_sezs", datasets: "sezs → economic-activities → sources",
             title: "Activity-to-economic-zone matching",
-            result: "The system surfaces logistics-relevant zones, qualifying activities, infrastructure, tax incentives, and conditions, with details linked to ECZA and the responsible regulators.",
-            source: "Economic Cities and Special Zones Authority", url: "ecza.gov.sa", confidence: 96
+            result: "The system surfaces logistics-relevant zones, qualifying activities, infrastructure, tax incentives, and conditions, naming the authority responsible for each zone.",
+            source: "GACA · ZATCA", url: "gaca.gov.sa · zatca.gov.sa"
           }
         ]
       }
@@ -998,8 +994,6 @@
       document.getElementById("resultText").textContent = scenario.result;
       document.getElementById("sourceName").textContent = scenario.source;
       document.getElementById("sourceUrl").textContent = scenario.url;
-      document.getElementById("confidenceValue").textContent = scenario.confidence + "%";
-      answerPanel.style.setProperty("--confidence", scenario.confidence + "%");
       document.getElementById("contextList").replaceChildren(...scenario.context.map((value, index) => {
         const row = document.createElement("div");
         row.className = "context-row";

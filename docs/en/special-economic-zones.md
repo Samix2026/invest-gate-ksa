@@ -6,7 +6,7 @@
 
 ## Overview
 
-Saudi Arabia operates five Special Economic Zones (SEZs) governed by the **Economic Cities and Special Zones Authority (ECZA)**. SEZs are demarcated areas within Saudi Arabia's customs territory that offer preferential tax and regulatory conditions to attract targeted foreign investment.
+Saudi Arabia operates five Special Economic Zones (SEZs) of which four are governed by the **Economic Cities and Special Zones Authority (ECZA)** and one, SILZ, by the **General Authority of Civil Aviation (GACA)**. SEZs are demarcated areas within Saudi Arabia's customs territory that offer preferential tax and regulatory conditions to attract targeted foreign investment.
 
 The legal basis for SEZ regulations is **Cabinet Decision No. 468/1447**, published in the Official Gazette on **16 January 2026**, effective **16 April 2026** (90 days after publication).
 
@@ -18,14 +18,14 @@ The legal basis for SEZ regulations is **Cabinet Decision No. 468/1447**, publis
 
 | Feature | SEZ — Industrial Zones (KAEC/Jazan/Ras Al-Khair) | SILZ | MODON Industrial City |
 |---|---|---|---|
-| Governing body | ECZA | ECZA / GACA (licensing) | MODON |
+| Governing body | ECZA | GACA | MODON |
 | CIT rate | 5% | **0%** | Standard 20% |
 | CIT duration | 20 years | **50 years** | Not applicable |
 | WHT on profit repatriation | 0% | 0% | Standard rates |
 | Customs on capital equipment | 0% | 0% (suspended) | Standard rates |
 | Intra-zone VAT | 0% | 0% (suspended) | Standard 15% |
 | Foreign ownership | 100% | 100% | 100% |
-| Nitaqat exemption | 5 years (relaxed) | 5 years | Standard Nitaqat applies |
+| Nitaqat exemption | 5 years (relaxed) | Not confirmed | Standard Nitaqat applies |
 
 ---
 
@@ -35,7 +35,7 @@ The legal basis for SEZ regulations is **Cabinet Decision No. 468/1447**, publis
 
 On mainland Saudi Arabia, Saudi and GCC entities pay **Zakat** (not CIT) and foreign-owned entities pay **CIT at 20%**. In industrial SEZs, this rule is reversed: **every entity pays CIT at 5%**, whether it is Saudi-owned, GCC-owned, or foreign-owned. Zakat does not apply within an SEZ.
 
-**SILZ exception:** SILZ applies **0% CIT for 50 years** under the ZATCA SILZ Guideline (December 2023) — a fundamentally different framework from the industrial zones.
+**SILZ exception:** SILZ applies **0% CIT for 50 years** under the ZATCA SILZ guideline (2nd edition, May 2026) — a fundamentally different framework from the industrial zones.
 
 ---
 
@@ -54,7 +54,7 @@ On mainland Saudi Arabia, Saudi and GCC entities pay **Zakat** (not CIT) and for
 | Intra-zone VAT | 0% |
 | Foreign ownership | 100% |
 | Nitaqat relaxation | 5 years |
-| Verification | Verified — ECZA and Cabinet Decision No. 468/1447 |
+| Verification | Tax terms recorded from Cabinet Decision No. 468/1447. Qualifying activities are draft: confirm with ECZA |
 
 **Strategic advantage:** Red Sea coastal access with King Abdullah Port providing direct sea freight for manufacturing and export operations.
 
@@ -84,7 +84,7 @@ On mainland Saudi Arabia, Saudi and GCC entities pay **Zakat** (not CIT) and for
 | Intra-zone VAT | 0% |
 | Foreign ownership | 100% |
 | Nitaqat relaxation | 5 years |
-| Verification | Verified — ECZA and Cabinet Decision No. 468/1447 |
+| Verification | Tax terms recorded from Cabinet Decision No. 468/1447. Qualifying activities are draft: confirm with ECZA |
 
 **Strategic advantage:** Adjacent to Jazan City for Primary and Downstream Industries (JCPDI), a large established heavy industrial complex, with Red Sea southern route access to African and Asian markets.
 
@@ -113,7 +113,7 @@ On mainland Saudi Arabia, Saudi and GCC entities pay **Zakat** (not CIT) and for
 | Intra-zone VAT | 0% |
 | Foreign ownership | 100% |
 | Nitaqat relaxation | 5 years |
-| Verification | Verified — ECZA and Cabinet Decision No. 468/1447 |
+| Verification | Tax terms recorded from Cabinet Decision No. 468/1447. Qualifying activities are draft: confirm with ECZA |
 
 **Strategic advantage:** Positioned at the intersection of Saudi Arabia's primary mining corridor and the Arabian Gulf coast, with proximity to King Fahd Industrial Port and established offshore infrastructure.
 
@@ -165,27 +165,26 @@ On mainland Saudi Arabia, Saudi and GCC entities pay **Zakat** (not CIT) and for
 | Location | King Khalid International Airport logistics corridor, Riyadh |
 | Area | ~3.0 km² |
 | Target sectors | Logistics, freight forwarding, e-commerce fulfillment, air cargo, supply chain, consumer electronics, pharmaceuticals |
-| CIT rate | **0% for 50 years** (not 5% for 20 years) |
-| WHT | **0%** during tax holiday period |
+| CIT rate | **0%** on eligible zone income, for up to **50 years** from the licence date; other income 20% |
+| WHT | Exempt: dividends and loan charges to non-residents. Royalties and service fees are exempt only when paid to a related person |
 | Customs (intra-zone / from ports) | **Suspended** within zone |
 | Intra-zone VAT | **Suspended** within zone |
 | Foreign ownership | 100% |
 | Share capital | No minimum requirement |
 | Profit repatriation | No restrictions |
-| Nitaqat relaxation | 5 years |
+| Nitaqat relaxation | Not confirmed |
 | Regulatory authority (licensing) | **GACA** (General Authority of Civil Aviation) — not ECZA |
 | First occupant | Apple Inc (regional distribution center) |
-| Verification | Verified — ZATCA SILZ Guideline (Dec 2023) + EY Tax Alert + Aurifer Tax (Mar 2026) + Cabinet Decision No. 468/1447 |
+| Verification | Tax terms and licensing authority checked against the ZATCA guideline (2nd edition, May 2026) and the GACA zone page. Other rows are draft |
 
 **SILZ Tax Framework — Different from Industrial Zones**
 
 SILZ operates under a distinct regulatory framework:
-- **CIT: 0% for 50 years** (vs 5% for 20 years in KAEC/Jazan/Ras Al-Khair)
-- **WHT: 0%** during the tax holiday period
+- **CIT: 0%** on eligible income for up to 50 years (vs 5% for 20 years in KAEC, Jazan and Ras Al-Khair)
+- **WHT:** exempt for dividends and loan charges; conditional for royalties and service fees
 - **VAT and customs: suspended** for goods within the zone and transferred from ports
 - **Regulatory authority: GACA** (not ECZA for licensing)
-- **Qualifying condition**: investor must have presence in at least 3 countries regionally or globally
-- Source: ZATCA SILZ Guideline (December 2023) + ECZA regulations (April 2026, Cabinet Decision No. 468/1447)
+- Source: ZATCA General Guideline on SILZ, 2nd edition, May 2026 (Sections 2, 3.1, 4.1, 4.2)
 
 > **Note:** Goods exiting SILZ to the Saudi mainland are subject to standard customs duties and VAT at mainland rates. SILZ incentives apply to intra-zone activities and re-exports outside Saudi Arabia.
 
@@ -234,16 +233,16 @@ The following applies to **KAEC SEZ, Jazan SEZ, and Ras Al-Khair SEZ** (verified
 
 5. **Zakat vs. CIT**: Entities in industrial SEZs (KAEC, Jazan, Ras Al-Khair) pay CIT — not Zakat — regardless of ownership structure. SILZ entities pay 0% CIT during the 50-year holiday period.
 
-6. **SILZ eligibility**: SILZ requires investors to have a regional or global presence in at least 3 countries and to provide logistics services. It is not a general logistics zone open to any investor.
+6. **SILZ eligibility**: tax relief applies to entities licensed by GACA for the listed zone activities. Confirm the licensing conditions with GACA.
 
 ---
 
 ## Official Sources
 
-All verified tax figures in this document are sourced from:
+Tax figures in this document are recorded from:
 
 - **ECZA official publications**: [ecza.gov.sa](https://ecza.gov.sa)
 - **Cabinet Decision No. 468/1447**, Official Gazette, 16 January 2026 (effective 16 April 2026)
-- **ZATCA SILZ Guideline**, published 10 December 2023 (for SILZ-specific framework)
+- **ZATCA General Guideline on SILZ**, 2nd edition, May 2026: [zatca.gov.sa](https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/The-Special-Integrated-Logistics-Zone.PDF)
 
 This document is for informational reference only and does not constitute legal or tax advice.

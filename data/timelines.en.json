@@ -39,14 +39,19 @@
       "authority_id": "ministry_of_commerce",
       "process_name": "Commercial Registration (CR) Issuance",
       "min_days": 0,
-      "max_days": 7,
-      "typical_days": 1,
-      "conditions": "Immediate (same day) for straightforward activities submitted with complete documentation via the Ministry of Commerce digital portal. Trade name review adds 1–2 business days for names requiring approval. Activities requiring sector regulator approval may take up to 7 business days or longer. Ejari electronic lease is mandatory — paper tenancy contracts are not accepted. Under the new CR Law (Royal Decree M/83, April 2025), a single national CR covers all activities and branches — no separate branch CR required or available. New CR numbers are 10 digits starting with '7'. Existing branch CRs: grace period until April 2030 to convert or cancel. Exception: foreign company branch CR remains valid if it is the sole KSA registered entity of that foreign company. Source: Ministry of Commerce service level benchmarks (2025).",
-      "placeholder_reason": "Verified: immediate to 7 business days per Ministry of Commerce 2025 service benchmarks. Typical case (complete documentation, standard activity): 1 business day. Electronic lease (Ejari) is mandatory for the premises address. Verify current service levels at mc.gov.sa.",
-      "verify_at": "https://mc.gov.sa/en/eservices/Pages/Commercial-data.aspx",
+      "max_days": 0,
+      "typical_days": 0,
+      "conditions": "Immediate once a complete request is submitted, per the Ministry of Commerce service page for incorporating an LLC through the Saudi Business Center (business.sa). Activities that need a sector regulator's licence or initial approval must obtain it first, and that time is separate. One national CR covers all activities (Royal Decree M/83, in force 3 April 2025).",
+      "placeholder_reason": "Ministry of Commerce service page, LLC incorporation: duration 'immediate'. The page and the Executive Regulations do not list a lease contract as a requirement for registration.",
+      "verify_at": "https://mc.gov.sa/ar/eservices/Pages/ServiceDetails.aspx?sID=99",
       "verification_status": "verified",
       "placeholders": [],
-      "tags": ["ministry_of_commerce", "commercial_registration", "cr", "timelines"]
+      "tags": [
+        "ministry_of_commerce",
+        "commercial_registration",
+        "cr",
+        "timelines"
+      ]
     },
     {
       "id": "bank_account_opening_local",
@@ -126,7 +131,7 @@
       "max_days": 10,
       "typical_days": 7,
       "conditions": "Application submitted online via MISA portal. Processing similar to standard investment registration. Mandatory RHQ activities must commence within 6 months of licensing. 3 optional activities required within 12 months. Minimum 15 full-time employees required by end of year 1, including at least 3 senior executives with prior experience at the group's global or regional headquarters. RHQ must be registered as an independent legal entity (LLC or branch). Cannot generate direct commercial revenue in Saudi Arabia — restricted to regional management, strategy, budgeting, and marketing functions.",
-      "placeholder_reason": "Verified per setupinsaudi.com and Middle East Briefing (2025). Processing: 5–10 working days via MISA portal. Eligible for 0% CIT on qualifying RHQ activities (subject to conditions — verify at investsaudi.sa). Exempt from Saudization (Nitaqat) for RHQ-specific functions. Government contract eligibility requires active RHQ license (mandatory since January 2024).",
+      "placeholder_reason": "Reported by setupinsaudi.com and Middle East Briefing (2025). Processing: 5–10 working days via MISA portal. Eligible for 0% CIT on qualifying RHQ activities (subject to conditions — verify at investsaudi.sa). Exempt from Saudization (Nitaqat) for RHQ-specific functions. Government contract eligibility requires active RHQ license (mandatory since January 2024).",
       "verify_at": "https://www.setupinsaudi.com/en/rhq",
       "verification_status": "draft",
       "placeholders": [
@@ -146,7 +151,7 @@
       "max_days": 7,
       "typical_days": 5,
       "conditions": "Application submitted online via MISA portal after complete documentation is gathered. No established foreign parent company required. No minimum capital for most sectors (exception: SAR 25,000 for non-sole-proprietorships established outside KSA for over 1 year). 100% foreign ownership permitted. Requires support letter from a MISA-recognized incubator, accelerator, or VC firm. Business must be innovative, tech-enabled, or high-growth and aligned with Vision 2030 sectors (FinTech, HealthTech, AI, renewable energy, tourism, healthcare). Not available for standard IT services companies or traditional microbusinesses.",
-      "placeholder_reason": "Verified per Wamda/Tawaref 2024, TASC 2025. Processing: 5–7 business days after complete documentation. Access to premium residency if startup raises SAR 400,000+ from authorized parties. Path to permanent residency if raises $4M and employs 10 staff for 1 year.",
+      "placeholder_reason": "Reported by Wamda/Tawaref 2024, TASC 2025. Processing: 5–7 business days after complete documentation. Access to premium residency if startup raises SAR 400,000+ from authorized parties. Path to permanent residency if raises $4M and employs 10 staff for 1 year.",
       "verify_at": "https://tascoutsourcing.sa/en/insights/entrepreneur-license-saudi-arabia-5-things-you-need-to-know-before-applying",
       "verification_status": "draft",
       "placeholders": [
@@ -166,11 +171,22 @@
       "max_days": 1,
       "typical_days": 1,
       "conditions": "Employer submits registration via qiwa.sa after obtaining a valid Commercial Registration (CR). Registration is processed electronically. No fee. Activation is typically immediate or within 1 business day. Must be completed before hiring any employees.",
-      "placeholder_reason": "Verified per qiwa.sa platform documentation (2025). Registration is immediate on the platform once CR is available. Typical processing: 1 business day for account activation. This step must precede any employment contract authentication or work permit application on the Qiwa platform.",
+      "placeholder_reason": "Reported by qiwa.sa platform documentation (2025). Registration is immediate on the platform once CR is available. Typical processing: 1 business day for account activation. This step must precede any employment contract authentication or work permit application on the Qiwa platform.",
       "verify_at": "https://qiwa.sa",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["qiwa", "labor_market", "employer_registration", "timelines"]
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "typical_days",
+          "description": "The official page or article supporting this entry was not recorded when it was marked verified. Record it before restoring verified status.",
+          "verify_at": "https://qiwa.sa"
+        }
+      ],
+      "tags": [
+        "qiwa",
+        "labor_market",
+        "employer_registration",
+        "timelines"
+      ]
     },
     {
       "id": "iqama_initial_issuance",
@@ -180,11 +196,23 @@
       "max_days": 60,
       "typical_days": 30,
       "conditions": "Processing begins after the employee has entered Saudi Arabia on the correct visa and the employer submits the Iqama application via Muqeem. Required documents include: valid passport, entry visa, employment contract authenticated via Qiwa, GOSI registration, and medical examination clearance. Processing time varies by employee nationality, completeness of documentation, and Jawazat workload. Iqama must be issued within 90 days of the employee's arrival — late issuance triggers penalties.",
-      "placeholder_reason": "Verified approximate range based on Muqeem/Jawazat published benchmarks and HRSD employer guidance (2025). Typical: 14–30 business days for standard cases. Complex or nationality-specific cases can reach 60 days. The 90-day statutory deadline from employee arrival is the hard deadline — employers should target Iqama issuance well before this limit. Verify current benchmarks at muqeem.sa.",
+      "placeholder_reason": "Approximate range based on Muqeem/Jawazat published benchmarks and HRSD employer guidance (2025). Typical: 14–30 business days for standard cases. Complex or nationality-specific cases can reach 60 days. The 90-day statutory deadline from employee arrival is the hard deadline — employers should target Iqama issuance well before this limit. Verify current benchmarks at muqeem.sa.",
       "verify_at": "https://muqeem.sa",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["muqeem", "iqama", "residency_permit", "expatriate", "timelines"]
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "typical_days",
+          "description": "The official page or article supporting this entry was not recorded when it was marked verified. Record it before restoring verified status.",
+          "verify_at": "https://muqeem.sa"
+        }
+      ],
+      "tags": [
+        "muqeem",
+        "iqama",
+        "residency_permit",
+        "expatriate",
+        "timelines"
+      ]
     },
     {
       "id": "strategic_investor_program_classification",

@@ -100,16 +100,22 @@
       "id": "commercial_registration_issuance_fee",
       "authority_id": "ministry_of_commerce",
       "fee_type": "registration",
-      "description": "Fee charged by the Ministry of Commerce for the Single National Commercial Registration (SNCR). Under the April 2025 CR Law (Royal Decree M/83), a single national CR covers all activities and branches nationwide. CR is now permanent with no expiry date. Annual data verification and fee payment cycle replaces the prior periodic renewal requirement. New CR numbers are 10 digits starting with '7'.",
-      "amount_sar": 200,
+      "description": "Fee charged by the Ministry of Commerce for commercial registration and for the annual confirmation of its data. The amount depends on legal form. The recorded amount is for a limited liability company (LLC). Under the Commercial Registration Law (Royal Decree M/83, in force 3 April 2025) one national CR covers all activities and the CR has no expiry date.",
+      "amount_sar": 1200,
       "currency": "SAR",
       "frequency": "annual",
-      "placeholder_reason": "Verified: SAR 200/year annual confirmation fee per Ministry of Commerce fee schedule (2025). CR is now permanent — no expiry date. Annual confirmation of data required to stay active. New 10-digit CR numbers starting with 7 replace old regional codes. Single CR covers all activities and branches nationwide (Royal Decree M/83, April 2025). Branch CRs abolished — see branch_commercial_registration_fee entry for historical reference. Chamber of Commerce membership fee (SAR 800+/year) is separate and mandatory — see chamber_of_commerce_fee entry. Verify current fee at mc.gov.sa.",
-      "verify_at": "https://mc.gov.sa/en/eservices/Pages/Commercial-data.aspx",
-      "last_reviewed": "2026-05-18",
+      "placeholder_reason": "Commercial Registration Law Executive Regulations, Annex 1. Registration and annual confirmation cost the same: LLC SAR 1,200; joint stock company, simplified joint stock company and branch of a foreign company SAR 1,600; general and limited partnership SAR 1,000; sole establishment SAR 500. Each data update SAR 100. LLC incorporation also carries a SAR 500 publication fee, plus VAT, per the Ministry of Commerce service page. Annual confirmation is due one year after registration; registration is suspended if it is not submitted within 90 days of the due date (Arts. 10-11). An earlier version of this entry recorded SAR 200, which was wrong.",
+      "verify_at": "https://mc.gov.sa/ar/eservices/Pages/ServiceDetails.aspx?sID=2",
+      "last_reviewed": "2026-12-30",
       "verification_status": "verified",
       "placeholders": [],
-      "tags": ["ministry_of_commerce", "commercial_registration", "cr", "annual", "fees"]
+      "tags": [
+        "ministry_of_commerce",
+        "commercial_registration",
+        "cr",
+        "annual",
+        "fees"
+      ]
     },
     {
       "id": "branch_commercial_registration_fee",
@@ -122,24 +128,45 @@
       "placeholder_reason": "Branch CR (SAR 100/year) applied under the old system. ABOLISHED effective April 3, 2025 under the new Commercial Registration Law (Royal Decree M/83). A Single National CR now covers all activities and branches. Existing branch CRs have until April 2030 to convert or cancel. Exception: foreign company branches remain valid only if sole KSA registered entity of that foreign company. This entry is retained for historical reference only. Source: CR Law Royal Decree M/83, April 2025. Verify at: https://mc.gov.sa",
       "verify_at": "https://mc.gov.sa",
       "last_reviewed": "2026-05-18",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["ministry_of_commerce", "commercial_registration", "branch", "cr", "historical", "abolished", "fees"]
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "official_source",
+          "description": "The official page or article supporting this entry was not recorded when it was marked verified. Record it before restoring verified status.",
+          "verify_at": "https://mc.gov.sa"
+        }
+      ],
+      "tags": [
+        "ministry_of_commerce",
+        "commercial_registration",
+        "branch",
+        "cr",
+        "historical",
+        "abolished",
+        "fees"
+      ]
     },
     {
       "id": "chamber_of_commerce_fee",
       "authority_id": "chamber_of_commerce",
       "fee_type": "other",
-      "description": "Annual mandatory Chamber of Commerce membership fee payable by all Saudi-registered companies. Fee varies by company class. Class 3 (minimum) is SAR 800/year. Larger companies fall in higher classes with fees of SAR 10,000/year or more. Membership is required for CR issuance and renewal.",
-      "amount_sar": 800,
+      "description": "Annual Chamber of Commerce subscription. Every establishment in the commercial register must subscribe. New establishments pay nothing for the first three years after registration; after that the amount depends on capital and headcount.",
+      "amount_sar": 0,
       "currency": "SAR",
       "frequency": "annual",
-      "placeholder_reason": "Verified: SAR 800/year minimum (Class 3) per Chamber of Commerce fee schedule (2025). Higher classes pay more — SAR 10,000+/year for large companies. The amount_sar recorded here represents the minimum Class 3 fee. Actual fee depends on company class. Verify current fee schedule at the relevant local Chamber of Commerce.",
-      "verify_at": "https://mc.gov.sa/en/eservices/Pages/Commercial-data.aspx",
-      "last_reviewed": "2026-05-18",
+      "placeholder_reason": "Chambers of Commerce Law Executive Regulations (Umm Al-Qura, 20 August 2021). Art. 38(2): the subscription becomes payable three years after registration in the commercial register. Art. 40, annual amount: SAR 5,000 (listed company, capital above SAR 1 million, or 250+ workers); SAR 2,000 (capital SAR 375,000 to 1 million, or 50-249 workers); SAR 1,000 (capital below SAR 375,000 and 6-49 workers); SAR 700 (capital below SAR 375,000, up to 5 workers, established 5 years or more); SAR 500 (sole establishment, same size, under 5 years); SAR 200 (company, same size, under 5 years). An earlier version recorded a SAR 800 minimum, which was wrong.",
+      "verify_at": "https://www.uqn.gov.sa/details?p=18183",
+      "last_reviewed": "2026-12-30",
       "verification_status": "verified",
       "placeholders": [],
-      "tags": ["chamber_of_commerce", "commercial_registration", "cr", "mandatory_membership", "annual", "fees"]
+      "tags": [
+        "chamber_of_commerce",
+        "commercial_registration",
+        "cr",
+        "mandatory_membership",
+        "annual",
+        "fees"
+      ]
     },
     {
       "id": "gosi_employer_registration_fee",
@@ -194,9 +221,21 @@
       "placeholder_reason": "Corporate Income Tax: 20% of net adjusted annual profits. Applies to non-Saudi, non-GCC shareholders only. GCC shareholders pay Zakat (2.5%) instead — not CIT. Mixed ownership: CIT on foreign share, Zakat on Saudi/GCC share. Annual return due within 120 days of fiscal year end with audited financials. ZATCA registration required within 60 days of commencing business. Oil/hydrocarbon exception: 50–85%. PE risk: providing services in KSA for 183+ days in any 12-month period triggers CIT liability. Verify at: https://zatca.gov.sa",
       "verify_at": "https://zatca.gov.sa",
       "last_reviewed": "2026-05-18",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["zatca", "cit", "corporate_income_tax", "foreign_investors", "tax"]
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "official_source",
+          "description": "The official page or article supporting this entry was not recorded when it was marked verified. Record it before restoring verified status.",
+          "verify_at": "https://zatca.gov.sa"
+        }
+      ],
+      "tags": [
+        "zatca",
+        "cit",
+        "corporate_income_tax",
+        "foreign_investors",
+        "tax"
+      ]
     },
     {
       "id": "zakat_saudi_gcc_shareholders",
@@ -209,9 +248,21 @@
       "placeholder_reason": "Zakat: 2.5% of Zakat base (net worth, not profits). Applies to Saudi and GCC shareholders only — not to foreign shareholders. Zakat base includes: share capital, cash, receivables, inventory, retained earnings minus permissible liabilities. CIT and Zakat cannot offset each other. Annual filing due within 120 days of fiscal year end. Verify at: https://zatca.gov.sa",
       "verify_at": "https://zatca.gov.sa",
       "last_reviewed": "2026-05-18",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["zatca", "zakat", "saudi_shareholders", "gcc_shareholders", "tax"]
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "official_source",
+          "description": "The official page or article supporting this entry was not recorded when it was marked verified. Record it before restoring verified status.",
+          "verify_at": "https://zatca.gov.sa"
+        }
+      ],
+      "tags": [
+        "zatca",
+        "zakat",
+        "saudi_shareholders",
+        "gcc_shareholders",
+        "tax"
+      ]
     },
     {
       "id": "wht_withholding_tax",
@@ -221,12 +272,18 @@
       "amount_sar": 0,
       "currency": "SAR",
       "frequency": "monthly",
-      "placeholder_reason": "Withholding Tax on payments to non-residents: Dividends and interest: 5%. Royalties and IP licenses: 15%. Services and management fees: up to 20%. Due: within first 10 days of month following payment. May be reduced under applicable double tax treaty (55+ DTTs available). Verify at: https://zatca.gov.sa",
-      "verify_at": "https://zatca.gov.sa",
-      "last_reviewed": "2026-05-18",
+      "placeholder_reason": "ZATCA tax circular on withholding tax (Income Tax Law Art. 68, Bylaw Art. 63): management fees 20%; royalties 15%; dividends, loan returns, rent, insurance, technical and consulting services, airline tickets and freight 5%. Other payments and payments to related parties can differ. Payment is due by the 10th of the month after the payment (ZATCA 2026 calendar). A double tax treaty may reduce the rate.",
+      "verify_at": "https://zatca.gov.sa/en/MediaCenter/Publications/Documents/Tax-Circular-WHT-Implementation-Under-Double-Taxation-Agreement.PDF",
+      "last_reviewed": "2026-12-30",
       "verification_status": "verified",
       "placeholders": [],
-      "tags": ["zatca", "withholding_tax", "wht", "non_residents", "tax"]
+      "tags": [
+        "zatca",
+        "withholding_tax",
+        "wht",
+        "non_residents",
+        "tax"
+      ]
     },
     {
       "id": "municipal_license_riyadh_fee",
@@ -288,27 +345,52 @@
       "amount_sar": 0,
       "currency": "SAR",
       "frequency": "one_time",
-      "placeholder_reason": "Confirmed free of charge per qiwa.sa platform (2025). Employer registration on Qiwa has no fee. Mandatory before first hire. HRSD administers via qiwa.sa. Ongoing Nitaqat compliance and work permit fees are governed separately — this entry covers only the initial employer registration.",
+      "placeholder_reason": "Reported free of charge on the Qiwa platform (2025). Employer registration on Qiwa has no fee. Mandatory before first hire. HRSD administers via qiwa.sa. Ongoing Nitaqat compliance and work permit fees are governed separately — this entry covers only the initial employer registration.",
       "verify_at": "https://qiwa.sa",
       "last_reviewed": "2026-05-19",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["qiwa", "labor_market", "employer_registration", "registration", "fees"]
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "official_source",
+          "description": "The official page or article supporting this entry was not recorded when it was marked verified. Record it before restoring verified status.",
+          "verify_at": "https://qiwa.sa"
+        }
+      ],
+      "tags": [
+        "qiwa",
+        "labor_market",
+        "employer_registration",
+        "registration",
+        "fees"
+      ]
     },
     {
       "id": "iqama_issuance_renewal_fee",
       "authority_id": "muqeem_platform",
       "fee_type": "issuance",
-      "description": "Annual Iqama (residency permit) fee per expatriate employee, payable by the sponsoring employer. The Iqama must be issued within 90 days of the employee's arrival in Saudi Arabia. This fee applies to both initial issuance and annual renewal.",
+      "description": "Service charge reported for processing an iqama (residence permit) issuance or renewal through the business platforms (Absher Business / Muqeem). This is NOT the government iqama fee. The residence permit fee, the work permit fee and the monthly expatriate levy are charged separately and are much larger.",
       "amount_sar": 51.75,
       "currency": "SAR",
-      "frequency": "annual",
-      "placeholder_reason": "Verified: SAR 51.75 per employee per year per MOI/Jawazat official fee schedule (2025). Payable by the employer (sponsor). Late Iqama issuance (beyond 90 days from employee arrival) incurs penalties: SAR 500 first offense, SAR 1,000 second offense, then deportation proceedings. Verify current fee at muqeem.sa.",
+      "frequency": "per_transaction",
+      "placeholder_reason": "SAR 51.75 was reported in January 2025 as a platform service charge. It must not be used as the cost of an iqama. The government residence permit fee, work permit fee and expatriate levy have not yet been recorded here from an official source. Confirm all of them on Absher, Muqeem and Qiwa before budgeting.",
       "verify_at": "https://muqeem.sa",
-      "last_reviewed": "2026-05-19",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["muqeem", "iqama", "residency_permit", "issuance", "expatriate", "fees"]
+      "last_reviewed": "[PLACEHOLDER — add ISO date YYYY-MM-DD when verified]",
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "amount_sar",
+          "description": "Confirm the current platform service charge, and the separate residence permit fee, work permit fee and expatriate levy.",
+          "verify_at": "https://muqeem.sa"
+        }
+      ],
+      "tags": [
+        "muqeem",
+        "iqama",
+        "residency_permit",
+        "issuance",
+        "expatriate",
+        "fees"
+      ]
     },
     {
       "id": "final_exit_visa_fee",
@@ -318,27 +400,51 @@
       "amount_sar": 70,
       "currency": "SAR",
       "frequency": "per_transaction",
-      "placeholder_reason": "Verified: SAR 70 per transaction per MOI/Jawazat official fee schedule (2025). Applies when an expatriate employee is leaving Saudi Arabia permanently. Separate from exit/re-entry visa (see exit_reentry_visa_extension_fee). Verify current fee at muqeem.sa.",
+      "placeholder_reason": "SAR 70 per transaction was reported in January 2025 as an Absher Business / Muqeem service charge. The official page was not recorded when this entry was marked verified, so it is back to draft. Confirm at muqeem.sa.",
       "verify_at": "https://muqeem.sa",
-      "last_reviewed": "2026-05-19",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["muqeem", "exit_visa", "final_exit", "expatriate", "fees"]
+      "last_reviewed": "[PLACEHOLDER — add ISO date YYYY-MM-DD when verified]",
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "amount_sar",
+          "description": "Confirm the current charge and whether a separate government visa fee applies.",
+          "verify_at": "https://muqeem.sa"
+        }
+      ],
+      "tags": [
+        "muqeem",
+        "exit_visa",
+        "final_exit",
+        "expatriate",
+        "fees"
+      ]
     },
     {
       "id": "exit_reentry_visa_extension_fee",
       "authority_id": "muqeem_platform",
       "fee_type": "other",
       "description": "Fee for extending an exit/re-entry visa for an expatriate employee who needs to travel outside Saudi Arabia and return. Processed via the Muqeem portal. This fee is payable per transaction.",
-      "amount_sar": 103,
+      "amount_sar": 103.5,
       "currency": "SAR",
       "frequency": "per_transaction",
-      "placeholder_reason": "Verified: SAR 103 per transaction per MOI/Jawazat official fee schedule (2025). Applies to exit/re-entry visa extension requests for expatriate employees. Separate from final exit visa (see final_exit_visa_fee). Verify current fee at muqeem.sa.",
+      "placeholder_reason": "SAR 103.5 per transaction was reported in January 2025 as an Absher Business / Muqeem service charge. The official page was not recorded when this entry was marked verified, so it is back to draft. Confirm at muqeem.sa.",
       "verify_at": "https://muqeem.sa",
-      "last_reviewed": "2026-05-19",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["muqeem", "exit_reentry_visa", "extension", "expatriate", "fees"]
+      "last_reviewed": "[PLACEHOLDER — add ISO date YYYY-MM-DD when verified]",
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "amount_sar",
+          "description": "Confirm the current charge and whether a separate government visa fee applies.",
+          "verify_at": "https://muqeem.sa"
+        }
+      ],
+      "tags": [
+        "muqeem",
+        "exit_reentry_visa",
+        "extension",
+        "expatriate",
+        "fees"
+      ]
     },
     {
       "id": "miza_registration_fee",

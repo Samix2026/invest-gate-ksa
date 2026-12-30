@@ -79,37 +79,37 @@
 ## Step 2 — Trade Name and Business Address
 
 **Authority:** Ministry of Commerce via Saudi Business Center (SBC)  
-**Portal:** saudibc.gov.sa
+**Portal:** business.sa
 
 ### Checklist
 
 - [ ] Branch name checked for availability (typically the foreign parent company name — confirm with SBC)
 - [ ] Business premises identified and lease agreed with landlord
 - [ ] Electronic tenancy contract registered on the Ejar platform (ejar.sa) — both landlord and tenant must be Ejar-registered
-- [ ] **Ejari-registered electronic lease certificate obtained for the branch address**
+- [ ] Ejar lease certificate obtained, if premises are leased
 
-> **Common mistake:** Using a paper tenancy contract. Only Ejari-registered electronic leases are accepted for CR purposes.
+> **Note:** The Commercial Registration Regulations and the LLC service page do not list a lease as a CR requirement; the National Address is. The municipal licence asks for a lease, title deed or investment contract. Leases are documented on Ejar (ejar.sa).
 
 ---
 
 ## Step 3 — Commercial Registration (CR)
 
 **Authority:** Ministry of Commerce via Saudi Business Center (SBC)  
-**Portal:** saudibc.gov.sa or mc.gov.sa  
-**Timeline:** Same day to 7 business days (typical: 1 business day for standard activities)  
-**Fee:** SAR 200/year (annual confirmation) + SAR 800+/year Chamber of Commerce membership
+**Portal:** business.sa or mc.gov.sa  
+**Timeline:** [placeholder — confirm at mc.gov.sa; LLC incorporation is listed as immediate]  
+**Fee:** SAR 1,600 at registration and at each annual confirmation. Chamber of Commerce: free for the first 3 years, then SAR 200 to 5,000 a year
 
 ### Documents required
 
 - [ ] Active MISA Investment Registration Certificate (IRC) — branch type
-- [ ] Ejari-registered electronic lease for branch premises
+- [ ] National Address
 - [ ] Board Resolution and Power of Attorney, if requested (verify with SBC)
 
 ### Checklist
 
 - [ ] CR application submitted via SBC portal
-- [ ] CR annual confirmation fee paid (SAR 200/year)
-- [ ] Chamber of Commerce membership fee paid (SAR 800+/year)
+- [ ] CR fee paid (SAR 1,600); same amount is due at each annual confirmation
+- [ ] Chamber of Commerce subscription noted (payable from the fourth year)
 - [ ] **Single national Commercial Registration (CR) issued — 10-digit number starting with 7**
 
 > **Note:** Under the April 2025 CR Law, this single CR covers the branch and all activities. No separate branch CR is issued.  
@@ -187,14 +187,14 @@
 
 **Authority:** Ministry of Interior — General Directorate of Passports (Jawazat)  
 **Portal:** muqeem.sa  
-**Fee:** SAR 51.75/year per employee (Iqama issuance/renewal)
+**Fee:** Residence permit fee, work permit fee and expatriate levy are separate. [placeholder — confirm current amounts on Absher, Muqeem and Qiwa]
 
 ### Checklist
 
 - [ ] Muqeem portal linked to employer CR and GOSI registration
 - [ ] Work permit obtained for each expatriate employee
 - [ ] Iqama application submitted within 90 days of each employee's arrival
-- [ ] Iqama fee paid (SAR 51.75/year per employee)
+- [ ] Iqama, work permit and levy amounts confirmed and paid
 - [ ] **Iqama issued for each expatriate employee**
 
 > **Critical:** Iqama must be issued within 90 days of the employee's arrival. Late issuance triggers penalties.  
@@ -245,7 +245,7 @@
 |-------|---------------|
 | Authentication | Documents notarized but not authenticated by the Saudi Embassy |
 | MISA fee | Assuming the fee is zero or a fixed amount — it is determined after approval |
-| Electronic lease | Using a paper tenancy contract instead of Ejari |
+| Electronic lease | Using a paper tenancy contract instead of Ejar |
 | Branch CR | Attempting to obtain a separate branch CR — abolished April 2025 |
 | Balady license | Commencing operations at the branch before the municipality license is issued |
 | Iqama deadline | Missing the 90-day Iqama issuance deadline for expatriate staff |

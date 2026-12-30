@@ -14,8 +14,8 @@ This directory holds structured, machine-readable data derived from official sou
 | `business-structures.ar.json` | Legal entity types available to foreign investors — Arabic | Draft |
 | `investment-licenses.en.json` | Investment licensing concepts (MISA, CR, municipal, VAT, GOSI) — English | Draft |
 | `investment-licenses.ar.json` | Investment licensing concepts — Arabic | Draft |
-| `sources.en.json` | Official source registry: government bodies, portals, and platforms — English | Draft |
-| `sources.ar.json` | Official source registry — Arabic | Draft |
+| `sources.en.json` | Official source registry: government bodies, portals, and platforms — English | Draft/Verified |
+| `sources.ar.json` | Official source registry — Arabic | Draft/Verified |
 | `sectors.en.json` | Investment sectors: regulatory context, likely authorities, common confusions — English | Draft |
 | `sectors.ar.json` | Investment sectors — Arabic | Draft |
 | `source-gaps.en.json` | Authorities referenced in other datasets not yet verified in the sources registry — English | Draft |
@@ -24,10 +24,10 @@ This directory holds structured, machine-readable data derived from official sou
 | `authority-relationships.ar.json` | Conceptual authority relationships — Arabic | Draft |
 | `setup-flows.en.json` | Conceptual setup flows for common foreign investment scenarios — English | Draft |
 | `setup-flows.ar.json` | Conceptual setup flows — Arabic | Draft |
-| `fees.en.json` | Official government fees (registration, licensing, permits) — English | Draft |
-| `fees.ar.json` | Official government fees — Arabic | Draft |
-| `timelines.en.json` | Estimated processing durations for key procedures — English | Draft |
-| `timelines.ar.json` | Estimated processing durations — Arabic | Draft |
+| `fees.en.json` | Official government fees (registration, licensing, permits) — English | Draft/Verified |
+| `fees.ar.json` | Official government fees — Arabic | Draft/Verified |
+| `timelines.en.json` | Estimated processing durations for key procedures — English | Draft/Verified |
+| `timelines.ar.json` | Estimated processing durations — Arabic | Draft/Verified |
 | `sezs.en.json` | Special Economic Zones: tax incentives, sectors, infrastructure (ECZA) — English | Draft/Verified |
 | `sezs.ar.json` | Special Economic Zones — Arabic | Draft/Verified |
 | `economic-activities.en.json` | Economic activities: ISIC4 classification, foreign ownership limits, regulatory sensitivity — English | Draft/Verified |

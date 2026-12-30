@@ -731,7 +731,7 @@
         {
           "field": "likely_authorities — cma",
           "description": "The Capital Market Authority (CMA) regulatory role for investment-related fintech platforms, robo-advisory services, and digital investment products requires verification at the CMA official portal.",
-          "verify_at": "cma.org.sa"
+          "verify_at": "cma.gov.sa"
         },
         {
           "field": "regulatory_sensitivity",
@@ -831,7 +831,7 @@
         {
           "field": "likely_authorities — ministry_of_industry",
           "description": "The Ministry of Industry and Mineral Resources licensing requirements for manufacturing establishments — including what types of industrial activity licenses are required and the applicable process — require verification at the official ministry portal.",
-          "verify_at": "miim.gov.sa"
+          "verify_at": "mim.gov.sa"
         },
         {
           "field": "likely_authorities — modon",
@@ -846,7 +846,7 @@
         {
           "field": "regulatory_sensitivity",
           "description": "Classified as 'regulated' reflecting sector-specific industrial licensing beyond standard MISA and commercial registration. Specific requirements depend on activity type, product category, and operational location. Full scope requires verification.",
-          "verify_at": "miim.gov.sa"
+          "verify_at": "mim.gov.sa"
         }
       ],
       "tags": [
@@ -934,7 +934,7 @@
         {
           "field": "likely_authorities — ministry_of_industry",
           "description": "The extent to which the Ministry of Industry and Mineral Resources has a direct regulatory role for industrial service providers (as opposed to manufacturers) requires verification at the official ministry portal.",
-          "verify_at": "miim.gov.sa"
+          "verify_at": "mim.gov.sa"
         },
         {
           "field": "likely_authorities — modon",
@@ -944,7 +944,7 @@
         {
           "field": "regulatory_sensitivity",
           "description": "Classified as 'regulated' reflecting potential industrial licensing requirements beyond standard MISA and commercial registration. The specific requirements vary by service type and operational location.",
-          "verify_at": "miim.gov.sa"
+          "verify_at": "mim.gov.sa"
         }
       ],
       "tags": [
@@ -1026,7 +1026,7 @@
         {
           "field": "likely_authorities — ministry_of_industry",
           "description": "The Ministry of Industry and Mineral Resources licensing, permit, and concession framework for mineral exploration, extraction, and processing activities requires verification at the official ministry portal.",
-          "verify_at": "miim.gov.sa"
+          "verify_at": "mim.gov.sa"
         },
         {
           "field": "likely_authorities — ncec",
@@ -1036,12 +1036,12 @@
         {
           "field": "regulatory_sensitivity",
           "description": "Classified as 'highly_regulated' reflecting sector-specific concession and licensing requirements from the Ministry of Industry and Mineral Resources in addition to standard business setup. The complete regulatory framework for different mining activity types requires verification.",
-          "verify_at": "miim.gov.sa"
+          "verify_at": "mim.gov.sa"
         },
         {
           "field": "likely_authorities — additional sector bodies",
           "description": "Mining operations may involve environmental, land use, or safety requirements from additional authorities not identified here. The full set of relevant authorities requires verification based on specific activity type and location.",
-          "verify_at": "miim.gov.sa"
+          "verify_at": "mim.gov.sa"
         }
       ],
       "tags": [

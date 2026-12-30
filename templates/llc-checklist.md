@@ -57,9 +57,9 @@ Before starting, confirm eligibility for the standard MISA path:
 ## Step 2 — Trade Name Reservation
 
 **Authority:** Ministry of Commerce via Saudi Business Center (SBC)  
-**Portal:** saudibc.gov.sa  
+**Portal:** business.sa  
 **Timeline:** Same day to 1–2 business days if the name requires review  
-**Fee:** [placeholder — verify current fee at saudibc.gov.sa]
+**Fee:** [placeholder — verify current fee at business.sa]
 
 ### Checklist
 
@@ -71,7 +71,7 @@ Before starting, confirm eligibility for the standard MISA path:
 
 ---
 
-## Step 3 — Business Premises and Electronic Lease (Ejari)
+## Step 3 — Business Premises and Electronic Lease (Ejar)
 
 **Authority:** Ejar platform (Ministry of Housing)  
 **Portal:** ejar.sa  
@@ -82,9 +82,9 @@ Before starting, confirm eligibility for the standard MISA path:
 
 - [ ] Business premises identified and lease agreed with landlord
 - [ ] Electronic tenancy contract registered on the Ejar platform (both landlord and tenant must be registered)
-- [ ] **Ejari lease certificate obtained for the business address**
+- [ ] Ejar lease certificate obtained, if premises are leased
 
-> **Common mistake:** Using a paper tenancy contract or an unregistered lease. The Ministry of Commerce will not accept paper contracts — only Ejari-registered electronic leases are accepted for CR purposes.
+> **Note:** The Commercial Registration Regulations and the LLC service page do not list a lease as a CR requirement; the National Address is. The municipal licence asks for a lease, title deed or investment contract. Leases are documented on Ejar (ejar.sa).
 
 ---
 
@@ -109,22 +109,22 @@ Before starting, confirm eligibility for the standard MISA path:
 ## Step 5 — Commercial Registration (CR)
 
 **Authority:** Ministry of Commerce via Saudi Business Center (SBC)  
-**Portal:** saudibc.gov.sa or mc.gov.sa  
-**Timeline:** Same day to 7 business days (typical: 1 business day for standard activities)  
-**Fee:** SAR 200/year (annual confirmation) + SAR 800+/year Chamber of Commerce membership
+**Portal:** business.sa or mc.gov.sa  
+**Timeline:** Immediate after a complete request, per the Ministry of Commerce service page  
+**Fee:** SAR 1,200 at registration and at each annual confirmation + SAR 500 publication fee, plus VAT. Chamber of Commerce: free for the first 3 years, then SAR 200 to 5,000 a year
 
 ### Documents required
 
 - [ ] Active MISA Investment Registration Certificate (IRC)
 - [ ] Reserved trade name
-- [ ] Ejari-registered electronic lease for business premises
+- [ ] National Address
 - [ ] Notarized Articles of Association
 
 ### Checklist
 
 - [ ] CR application submitted via SBC portal
-- [ ] CR annual confirmation fee paid (SAR 200/year)
-- [ ] Chamber of Commerce membership fee paid (SAR 800+/year)
+- [ ] CR fee paid (SAR 1,200); same amount is due at each annual confirmation
+- [ ] Chamber of Commerce subscription noted (payable from the fourth year)
 - [ ] **Commercial Registration (CR) issued — 10-digit number starting with 7**
 
 > **Note (April 2025 change):** A single national CR now covers all activities and branches nationwide. No separate branch CRs are required or available. CR has no expiry date — annual data confirmation replaces renewal.  
@@ -144,7 +144,7 @@ Before starting, confirm eligibility for the standard MISA path:
 ### Documents required
 
 - [ ] Active Commercial Registration (CR)
-- [ ] Ejari-registered electronic lease for the specific premises
+- [ ] Ejar-registered electronic lease for the specific premises
 - [ ] Premises inspection (where required by the municipality)
 - [ ] Activity-specific approvals (e.g., civil defense, health, food safety) where applicable
 
@@ -220,7 +220,7 @@ Before starting, confirm eligibility for the standard MISA path:
 
 **Authority:** Ministry of Interior — General Directorate of Passports (Jawazat)  
 **Portal:** muqeem.sa  
-**Fee:** SAR 51.75/year per employee (Iqama issuance/renewal)
+**Fee:** Residence permit fee, work permit fee and expatriate levy are separate. [placeholder — confirm current amounts on Absher, Muqeem and Qiwa]
 
 **When required:** When hiring expatriate employees. Saudi employees do not require Muqeem / Iqama processing.
 
@@ -229,7 +229,7 @@ Before starting, confirm eligibility for the standard MISA path:
 - [ ] Muqeem portal account linked to employer CR and GOSI registration
 - [ ] Work permit obtained for each expatriate employee (via MHRSD / Absher)
 - [ ] Iqama application submitted within 90 days of each employee's arrival
-- [ ] Iqama fee paid (SAR 51.75/year per employee)
+- [ ] Iqama, work permit and levy amounts confirmed and paid
 - [ ] **Iqama issued for each expatriate employee**
 
 > **Critical:** Iqama must be issued within 90 days of the employee's arrival. Late issuance triggers penalties: SAR 500 first offense, SAR 1,000 second offense, then deportation proceedings.  
@@ -268,7 +268,7 @@ Before starting, confirm eligibility for the standard MISA path:
 |-------|---------------|
 | MISA eligibility | Applying without an established foreign company that has last-fiscal-year financial statements |
 | MISA fee | Assuming the fee is zero or a fixed amount — it is determined after approval |
-| Electronic lease | Using a paper tenancy contract instead of an Ejari-registered electronic lease |
+| Electronic lease | Using a paper tenancy contract instead of an Ejar-registered electronic lease |
 | Branch CR | Attempting to obtain a separate branch CR — branch CRs were abolished in April 2025 |
 | Balady license | Starting operations at premises before the municipality license is issued |
 | GOSI/Qiwa | Hiring employees before completing GOSI and Qiwa registration |

@@ -117,7 +117,7 @@
         "governing_authority": {
           "type": "string",
           "minLength": 1,
-          "description": "ID of the primary governing authority. For all current Saudi SEZs this is 'ecza'."
+          "description": "ID of the primary governing authority. 'ecza' for the four ECZA zones; 'gaca' for SILZ."
         },
 
         "target_sectors": {
