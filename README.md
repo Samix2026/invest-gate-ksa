@@ -37,6 +37,8 @@ and a verification status (✓ verified from an official source / ⚠ draft pend
 ---
 
 > **Disclaimer**
+> **This is an independent, unofficial project. It does not represent the Ministry of Investment or any government entity.**
+>
 > This repository contains general educational information only. It is **not legal, financial, regulatory, or tax advice**. Laws, fees, and procedures in Saudi Arabia change — always verify information directly with official government sources and consult qualified practitioners before making any decision.
 
 ---
@@ -103,7 +105,7 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json`:
 
 Restart Claude Desktop. Then ask:
 - "What are the steps to register a company in Saudi Arabia as a foreign investor?"
-- "ما رسوم التسجيل في وزارة الاستثمار؟"
+- "ما مستندات تسجيل الاستثمار؟"
 - "What are the tax obligations for a foreign company in Saudi Arabia?"
 
 #### Option C — Use the data directly in your project
@@ -152,6 +154,7 @@ sectors  (ar)  —  16 entries
   media_and_content                 الإعلام والمحتوى              draft
   hajj_umrah_services               خدمات الحج والعمرة            draft
   entertainment_and_events          الترفيه والفعاليات            draft
+  vision2030_macro                  رؤية 2030 — الأهداف الاقتصاد… draft
 ────────────────────────────────────────────────────────────────────────────────
   16 entry/entries
 ```
@@ -244,9 +247,9 @@ sezs  (en)  —  5 entries
 
 - Full regulatory path: MISA → CR → Chamber of Commerce → ZATCA → GOSI → Qiwa → Muqeem
 - Registration types: Standard Investment Registration, RHQ, Entrepreneurial
-- Tax framework: CIT 20% (foreign), Zakat 2.5% (Saudi/GCC), VAT 15%, WHT 5–20%
+- Tax framework: CIT 20% (foreign), Zakat 2.5% (Saudi/GCC), VAT 15%, WHT 5–20% (the CIT and Zakat entries are still draft)
 - Special Economic Zones: KAEC, Jazan, Ras Al-Khair, Cloud Computing, SILZ (terms differ by zone)
-- Vision 2030 sector alignment: <!--count:sectors-->16<!--/count--> sectors with official targets and supervising entities
+- Vision 2030 sector alignment: <!--count:sectors-->16<!--/count--> entries covering sectors and economic targets, with supervising entities (draft, not yet reviewed)
 - Fee schedules and processing timelines — each entry marked verified or draft
 - 2025 regulatory updates: new CR Law (April 2025), Investment Law (August 2024)
 
@@ -340,7 +343,7 @@ Runs <!--count:health_checks-->196<!--/count--> checks: required files, JSON val
 - [Registration Types →](docs/en/registration-types.md)
 - [Special Economic Zones →](docs/en/special-economic-zones.md)
 - [Vision 2030 Sector Guide →](docs/en/vision2030-sectors.md)
-- [Tax Obligations →](docs/en/company-setup-overview.md)
+- [Company Setup Overview →](docs/en/company-setup-overview.md)
 - [Saudization (Nitaqat) Guide →](docs/en/nitaqat-saudization.md)
 - [Corporate Banking Guide →](docs/en/corporate-banking.md)
 - [Tax Compliance Guide →](docs/en/tax-compliance.md)
