@@ -563,8 +563,8 @@ Combines language and detail mode. The source line in the output footer confirms
 | `ministry_of_education` | Ministry of Education | moe.gov.sa |
 | `ministry_of_health` | Ministry of Health | moh.gov.sa |
 | `sama` | Saudi Central Bank (SAMA) | sama.gov.sa |
-| `cma` | Capital Market Authority (CMA) | cma.org.sa |
-| `ministry_of_industry` | Ministry of Industry and Mineral Resources | miim.gov.sa |
+| `cma` | Capital Market Authority (CMA) | cma.gov.sa |
+| `ministry_of_industry` | Ministry of Industry and Mineral Resources | mim.gov.sa |
 | `modon` | Saudi Authority for Industrial Cities and Technology Zones (MODON) | modon.gov.sa |
 | `gastat` | General Authority for Statistics (GASTAT) | stats.gov.sa |
 | `ministry_of_tourism` | Ministry of Tourism | mt.gov.sa |

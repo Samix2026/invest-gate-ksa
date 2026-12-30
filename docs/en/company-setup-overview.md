@@ -7,7 +7,7 @@ sources:
   - mc.gov.sa
   - zatca.gov.sa
   - hrsd.gov.sa
-  - baladia.gov.sa
+  - balady.gov.sa
 related:
   - docs/ar/company-setup-overview.md
 ---
@@ -140,7 +140,7 @@ For a foreign-owned company, the typical sequence is:
 
 The CR must be renewed periodically and updated whenever material changes occur (e.g., change of address, business activity, or shareholders).
 
-> **April 2025 CR Law Update:** Under the new Commercial Registration Law (Royal Decree M/83, effective April 3, 2025), the CR is no longer time-limited. The annual renewal requirement has been replaced by an annual data verification cycle and fee payment (SAR 200/year). A single national CR now covers all activities and branches — branch CRs were abolished. New CR numbers are 10 digits starting with "7". Companies holding CRs issued under the prior law have a 5-year grace period to April 2030 to update. Exception: a foreign company branch remains valid if it is the sole registered entity of that company in the Kingdom. Branch CRs were abolished effective April 3, 2025 under the new Commercial Registration Law. A single national CR now covers all activities and locations. Existing branch CRs have until April 2030 to convert or cancel. Verify current requirements at [mc.gov.sa](https://mc.gov.sa).
+> **April 2025 CR Law Update:** Under the new Commercial Registration Law (Royal Decree M/83, effective April 3, 2025), the CR is no longer time-limited. The annual renewal requirement has been replaced by an annual data verification cycle and fee payment (SAR 1,200/year for an LLC, SAR 1,600/year for a foreign company branch). A single national CR now covers all activities and branches — branch CRs were abolished. New CR numbers are 10 digits starting with "7". Companies holding CRs issued under the prior law have a 5-year grace period to April 2030 to update. Exception: a foreign company branch remains valid if it is the sole registered entity of that company in the Kingdom. Branch CRs were abolished effective April 3, 2025 under the new Commercial Registration Law. A single national CR now covers all activities and locations. Existing branch CRs have until April 2030 to convert or cancel. Verify current requirements at [mc.gov.sa](https://mc.gov.sa).
 
 > **[PLACEHOLDER]** The specific documents required for CR registration, notarization requirements, and the current process flow (including online steps via the Ministry of Commerce portal) should be verified at [mc.gov.sa](https://mc.gov.sa).
 
@@ -155,7 +155,7 @@ The CR must be renewed periodically and updated whenever material changes occur 
 
 **Issuing body:** Local municipality (Amanah / Baladiyah)
 **Arabic:** الرخصة البلدية — أمانات وبلديات
-**Official portal:** baladia.gov.sa
+**Official portal:** balady.gov.sa
 
 ### What a Municipal License Is
 
@@ -170,12 +170,12 @@ The municipal license:
 
 A municipal license is distinct from the MISA investment registration and the CR. Typically, a company must hold a valid CR before it can apply for a municipal license. Some sectors may require additional municipal approvals beyond the standard commercial license.
 
-> **[PLACEHOLDER]** Requirements, fees, and procedures for municipal licensing vary by city and activity type. Contact the relevant local municipality or check the Baladia portal at [baladia.gov.sa](https://baladia.gov.sa) for location-specific guidance.
+> **[PLACEHOLDER]** Requirements, fees, and procedures for municipal licensing vary by city and activity type. Contact the relevant local municipality or check the Baladia portal at [balady.gov.sa](https://balady.gov.sa) for location-specific guidance.
 
 ---
 
 > **Verify with official sources:**
-> Municipal licensing requirements are administered locally. See [baladia.gov.sa](https://baladia.gov.sa) for the national portal and contact the relevant city authority for location-specific procedures.
+> Municipal licensing requirements are administered locally. See [balady.gov.sa](https://balady.gov.sa) for the national portal and contact the relevant city authority for location-specific procedures.
 
 ---
 
@@ -242,7 +242,8 @@ Certain payments made by Saudi-resident entities to non-resident entities are su
 
 - **Dividends and interest:** 5%
 - **Royalties and IP licenses:** 15%
-- **Services and management fees:** up to 20%
+- **Management fees:** 20%
+- **Technical and consulting services:** 5%
 
 WHT is due within the first 10 days of the month following the payment. Saudi Arabia has 55+ double tax treaties (DTTs) that may reduce the applicable rate. Verify current DTT rates and treaty availability at [zatca.gov.sa](https://zatca.gov.sa).
 
@@ -268,7 +269,7 @@ Saudization (also known as the Nitaqat system) is a national workforce localizat
 
 ### How Nitaqat Works
 
-Companies are classified into tiers based on the percentage of Saudi nationals in their workforce. The tier system uses color categories (Platinum, Green, Yellow, Red), with Platinum representing the highest level of Saudi employment.
+Companies are classified into tiers based on the percentage of Saudi nationals in their workforce. The tier system uses color categories (Platinum, High Green, Mid Green, Low Green, Red), with Platinum representing the highest level of Saudi employment.
 
 A company's Nitaqat tier affects:
 - **Work visa (Iqama) quotas** — higher compliance enables more expatriate work visas
@@ -308,8 +309,8 @@ The five steps below form the non-negotiable foundation of any foreign company s
 | Step | Authority | Typical Duration | Notes |
 |------|-----------|-----------------|-------|
 | 1. MISA Investment Registration | Ministry of Investment (MISA) | ~10 days | Authorizes the foreign investor to establish a Saudi entity |
-| 2. Commercial Registration (CR) | Ministry of Commerce | 1–7 days | Creates the legal entity; annual data verification + SAR 200 fee under April 2025 CR Law |
-| 3. Chamber of Commerce Membership | Chamber of Commerce | Same day as CR | Mandatory for all Saudi-registered companies; minimum SAR 800/year |
+| 2. Commercial Registration (CR) | Ministry of Commerce | Immediate after a complete request | Creates the legal entity; SAR 1,200 for an LLC at registration and at each annual confirmation |
+| 3. Chamber of Commerce Membership | Chamber of Commerce | With the CR | Mandatory for establishments in the commercial register; free for the first 3 years, then SAR 200 to 5,000 a year |
 | 4. ZATCA Registration | Zakat, Tax and Customs Authority | Must be completed within 60 days of commencing business | Covers VAT, CIT (20% on foreign-owned profits), and Zakat (2.5% on Saudi/GCC-owned portion) |
 | 5. GOSI Employer Registration | General Organization for Social Insurance | Before first employee joins | Required for all employers operating in Saudi Arabia |
 
@@ -367,9 +368,7 @@ Two government platforms must be activated before hiring any employees:
 
 **Muqeem** (`muqeem.sa`) — operated by the General Directorate of Passports (Jawazat), Ministry of Interior. Used to manage Iqama (residency permit) issuance, exit visas, and re-entry visa extensions for expatriate employees. Key employer obligations via Muqeem:
 - Iqama must be issued within **90 days** of the employee's arrival in Saudi Arabia. Failure triggers penalties: SAR 500 (first offense), SAR 1,000 (second offense), then deportation proceedings.
-- **Iqama fee:** SAR 51.75 per employee per year (paid by the employer).
-- **Final exit visa fee:** SAR 70 per transaction.
-- **Exit/re-entry visa extension fee:** SAR 103 per transaction.
+- **Iqama costs:** the residence permit fee, the work permit fee and the monthly expatriate levy are charged separately. Amounts are not yet recorded here from an official source; check Absher, Muqeem and Qiwa before budgeting.
 - From 2026: Iqama renewal is fully digital. The physical Iqama card is replaced by the Wasil card, delivered within 5 business days of renewal.
 
 > **Verify with official sources:** Current fees and procedures for Qiwa and Muqeem are published at [qiwa.sa](https://qiwa.sa) and [muqeem.sa](https://muqeem.sa). Fee schedules are set by MOI/Jawazat and are subject to revision.
@@ -402,7 +401,7 @@ After setup, the company must maintain ongoing compliance: complete annual CR da
 | ZATCA | VAT, Zakat, Corporate Income Tax | zatca.gov.sa |
 | Ministry of Human Resources (MHRSD) | Saudization, labor law | hrsd.gov.sa |
 | GOSI | Social insurance registration | gosi.gov.sa |
-| Local Municipalities (Baladia) | Municipal licenses | baladia.gov.sa |
+| Local Municipalities (Baladia) | Municipal licenses | balady.gov.sa |
 | Saudi Central Bank (SAMA) | Banking regulation | sama.gov.sa |
 | Invest Saudi | Official investor portal | investsaudi.sa |
 

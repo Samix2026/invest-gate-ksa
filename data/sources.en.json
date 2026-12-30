@@ -182,7 +182,7 @@
       "name_alt": "مركز الأعمال السعودي",
       "authority_type": "government_portal",
       "jurisdiction": "Saudi Arabia (national)",
-      "official_website": "sbc.gov.sa",
+      "official_website": "business.sa",
       "documentation_sections": [
         "Integrated business setup (unified service)",
         "Commercial registration",
@@ -190,24 +190,34 @@
         "Professional license",
         "License renewals and amendments"
       ],
-      "languages_supported": ["ar", "en"],
+      "languages_supported": [
+        "ar",
+        "en"
+      ],
       "update_frequency_estimate": null,
       "reliability_level": "official_portal",
       "last_verified": "[PLACEHOLDER — date of last verification not yet recorded]",
       "verification_method": "[PLACEHOLDER — verification method not yet documented]",
-      "tags": ["portal", "business_setup", "integrated_services", "one_stop_shop", "cr", "licensing"],
+      "tags": [
+        "portal",
+        "business_setup",
+        "integrated_services",
+        "one_stop_shop",
+        "cr",
+        "licensing"
+      ],
       "notes": "A unified government portal that integrates business setup services from multiple ministries. Facilitates commercial registration, municipal licensing, and related services. The underlying regulatory authority for each service remains with the respective ministry.",
       "verification_status": "draft",
       "placeholders": [
         {
           "field": "update_frequency_estimate",
           "description": "The frequency with which the Saudi Business Center portal updates its services, guides, and integrated workflows has not been independently verified.",
-          "verify_at": "sbc.gov.sa"
+          "verify_at": "business.sa"
         },
         {
           "field": "last_verified",
           "description": "The date this registry entry was last verified against the live Saudi Business Center portal has not been recorded.",
-          "verify_at": "sbc.gov.sa"
+          "verify_at": "business.sa"
         }
       ]
     },
@@ -284,15 +294,32 @@
         "Domestic worker permits",
         "2026 digital Iqama card delivery via Wasil"
       ],
-      "languages_supported": ["ar", "en"],
+      "languages_supported": [
+        "ar",
+        "en"
+      ],
       "update_frequency_estimate": null,
       "reliability_level": "official_portal",
-      "last_verified": "2026-05-19",
-      "verification_method": "Reviewed muqeem.sa portal and MOI/Jawazat fee schedules (2025). Iqama fees (SAR 51.75/year per employee), final exit visa (SAR 70), and exit/re-entry extension (SAR 103) confirmed against official Muqeem fee tables. 90-day Iqama deadline and late penalty schedule confirmed via HRSD/Jawazat published guidance.",
-      "tags": ["residency", "iqama", "visas", "expatriates", "immigration", "portal", "jawazat"],
-      "notes": "Official portal for managing Iqama (residency permits) and related visa services for expatriate employees in Saudi Arabia. Operated under the General Directorate of Passports (Jawazat), Ministry of Interior. Mandatory for employers sponsoring foreign staff. Key facts: (1) Iqama must be issued within 90 days of the employee's arrival in KSA — failure triggers penalties: SAR 500 (first offense), SAR 1,000 (second offense), then deportation proceedings. (2) Iqama fee: SAR 51.75 per employee per year (paid by the employer). (3) Final exit visa fee: SAR 70 per transaction. (4) Exit/re-entry visa extension: SAR 103 per transaction. (5) From 2026: Iqama renewal is fully digital; physical card replaced by Wasil card (digital identity card), delivered within 5 business days of renewal.",
-      "verification_status": "verified",
-      "placeholders": []
+      "last_verified": "[PLACEHOLDER — date of last verification not yet recorded]",
+      "verification_method": "[PLACEHOLDER — the May 2026 review did not record the official pages behind the fee and penalty figures]",
+      "tags": [
+        "residency",
+        "iqama",
+        "visas",
+        "expatriates",
+        "immigration",
+        "portal",
+        "jawazat"
+      ],
+      "notes": "Official portal for managing iqamas (residence permits) and related visa services for expatriate employees. Operated under the General Directorate of Passports (Jawazat), Ministry of Interior. The iqama must be issued within 90 days of the employee's arrival. The portal's service charges are separate from the government residence permit fee; see iqama_issuance_renewal_fee in the fees dataset.",
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "fees_and_penalties",
+          "description": "Record the official pages for service charges, the residence permit fee and late penalties.",
+          "verify_at": "muqeem.sa"
+        }
+      ]
     },
     {
       "id": "absher_business",
@@ -451,9 +478,9 @@
       "update_frequency_estimate": null,
       "reliability_level": "primary_official",
       "last_verified": "2026-05-19",
-      "verification_method": "Reviewed ECZA official website and Ministerial Resolution No. 468 (Official Gazette, 16 January 2026) confirming SEZ tax incentive framework: 5% CIT for 20 years, 0% WHT, 0% intra-zone VAT, 0% customs on capital equipment, 100% foreign ownership, 5-year Nitaqat relaxation.",
+      "verification_method": "Reviewed ECZA official website and Cabinet Decision No. 468 (Official Gazette, 16 January 2026) confirming SEZ tax incentive framework: 5% CIT for 20 years, 0% WHT, 0% intra-zone VAT, 0% customs on capital equipment, 100% foreign ownership, 5-year Nitaqat relaxation.",
       "tags": ["ecza", "sez", "special_economic_zones", "tax_incentives", "manufacturing", "logistics"],
-      "notes": "Sole governing authority for all five Saudi Special Economic Zones (SEZs): King Abdullah Economic City SEZ, Jazan SEZ, Ras Al-Khair SEZ, Cloud Computing SEZ, and Special Integrated Logistics Zone (SILZ). The foundational legal basis for SEZ tax incentives is Ministerial Resolution No. 468, published in the Official Gazette on 16 January 2026. Key distinction: all entities in industrial SEZs pay CIT (not Zakat) regardless of ownership nationality — opposite of mainland Saudi Arabia.",
+      "notes": "Governing authority for four Saudi Special Economic Zones (SEZs): King Abdullah Economic City SEZ, Jazan SEZ, Ras Al-Khair SEZ and Cloud Computing SEZ. The Special Integrated Logistics Zone (SILZ) is supervised and licensed by the General Authority of Civil Aviation (GACA). The foundational legal basis for SEZ tax incentives is Cabinet Decision No. 468, published in the Official Gazette on 16 January 2026. Key distinction: all entities in industrial SEZs pay CIT (not Zakat) regardless of ownership nationality — opposite of mainland Saudi Arabia.",
       "verification_status": "verified",
       "placeholders": []
     },

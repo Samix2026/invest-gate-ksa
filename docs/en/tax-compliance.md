@@ -1,8 +1,8 @@
 ---
 title: "Tax Compliance for Foreign Investors in Saudi Arabia"
 language: en
-last_verified: "2026-05-21"
-verification_method: "Data cross-referenced from data/fees.en.json entries (verified) and docs/en/company-setup-overview.md. ZATCA obligations verified from zatca.gov.sa published guidance."
+last_verified: "2026-12-30"
+verification_method: "Filing deadlines: ZATCA 2026 returns calendar. Withholding rates: ZATCA tax circular on withholding tax. Other sections were last reviewed 2026-05-21 and their official pages were not recorded."
 sources:
   - zatca.gov.sa
 related:
@@ -41,7 +41,8 @@ See `data/fees.en.json` entries `cit_corporate_income_tax`, `zakat_saudi_gcc_sha
 | VAT | 15% | All registered businesses | Taxable supplies |
 | WHT — Dividends | 5% | Payments to non-residents | Gross amount |
 | WHT — Royalties | 15% | Payments to non-residents | Gross amount |
-| WHT — Services | Up to 20% | Payments to non-residents | Gross amount (varies by treaty) |
+| WHT — Management fees | 20% | Payments to non-residents | Gross amount |
+| WHT — Technical and consulting services | 5% | Payments to non-residents | Gross amount |
 
 ---
 
@@ -98,9 +99,10 @@ WHT applies to certain payments made by a Saudi-registered company to **non-resi
 |-------------|----------|
 | Dividends | 5% |
 | Loan interest | 5% |
-| Royalties and technical fees | 15% |
+| Royalties | 15% |
+| Technical and consulting services | 5% |
 | Management fees | 20% |
-| Services (general) | 5–20% (varies) |
+| Rent, insurance | 5% |
 | Air/sea freight | 5% |
 
 **Payment deadline:** WHT must be remitted to ZATCA by the first 10 days of the month following the payment month.
@@ -116,8 +118,8 @@ WHT applies to certain payments made by a Saudi-registered company to **non-resi
 | ZATCA registration | Within 60 days of commencing business | ZATCA |
 | VAT registration (mandatory) | Within 30 days of exceeding SAR 375,000 threshold | ZATCA |
 | Annual tax return (CIT/Zakat) | Within 120 days after fiscal year end | ZATCA |
-| VAT filing — monthly | By the 15th of the following month | ZATCA |
-| VAT filing — quarterly | By the 15th of the month following the quarter | ZATCA |
+| VAT filing and payment — monthly | By the last day of the following month | ZATCA |
+| VAT filing and payment — quarterly | By the last day of the month following the quarter | ZATCA |
 | WHT payment | First 10 days of the following month | ZATCA |
 | Record retention | 10 years from the end of the tax year | ZATCA |
 

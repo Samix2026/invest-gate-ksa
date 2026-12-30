@@ -124,7 +124,7 @@ Key fields: `issuing_authority` (object with `id`, `name`, `portal`), `applies_t
 
 Query: `python3 scripts/query-dataset.py --dataset investment-licenses --lang en --list`
 
-### `sources` (16 entries)
+### `sources` (17 entries)
 
 Official Saudi government bodies, authorities, and platforms relevant to investors: MISA, Ministry of Commerce, ZATCA, MHRSD, GOSI, Saudi Business Center, Balady, Qiwa, Muqeem, Absher Business.
 
@@ -136,7 +136,7 @@ Query: `python3 scripts/query-dataset.py --dataset sources --lang en --authority
 
 ### `sectors` (16 entries)
 
-Investment sectors relevant to foreign investors: technology, consulting, ecommerce, food_and_beverage, real_estate, education, healthcare, fintech, manufacturing, industrial_services, mining, tourism_and_hospitality, media_and_content, hajj_umrah_services, entertainment_and_events.
+Investment sectors relevant to foreign investors: technology, consulting, ecommerce, food_and_beverage, real_estate, education, healthcare, fintech, manufacturing, industrial_services, mining, tourism_and_hospitality, media_and_content, hajj_umrah_services, entertainment_and_events, and others; list them with the query below.
 
 Key fields: `typical_business_models` (array), `likely_authorities` (array of `{id, name, role}` objects), `related_license_concepts` (array of investment-licenses IDs), `regulatory_sensitivity` (enum), `common_confusions` (array).
 

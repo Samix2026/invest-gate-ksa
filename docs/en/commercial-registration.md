@@ -1,11 +1,11 @@
 ---
 title: "Commercial Registration (CR) — Guide for Foreign Investors"
 language: en
-last_verified: "2026-05-23"
-verification_method: "Verified from data/fees.en.json (Ministry of Commerce fee schedule 2025) and data/timelines.en.json (Ministry of Commerce 2025 service benchmarks). Royal Decree M/83 (April 2025) provisions verified from Ministry of Commerce official portal."
+last_verified: "2026-12-30"
+verification_method: "Fees and annual confirmation: Commercial Registration Law Executive Regulations (Arts. 10-11, Annex 1) and Ministry of Commerce service pages. Chamber subscription: Chambers of Commerce Law Executive Regulations (Arts. 38, 40). Branch transition rules were not re-reviewed on this date."
 sources:
   - mc.gov.sa
-  - saudibc.gov.sa
+  - business.sa
 related:
   - docs/ar/commercial-registration.md
   - docs/en/company-setup-overview.md
@@ -16,7 +16,7 @@ related:
 
 # Commercial Registration (CR) — Guide for Foreign Investors
 
-> **Disclaimer:** This document is for general educational purposes only. It is not legal, financial, or regulatory advice. Requirements, fees, and procedures change. Always verify current information directly with the Ministry of Commerce at [mc.gov.sa](https://www.mc.gov.sa) and the Saudi Business Center at [saudibc.gov.sa](https://www.saudibc.gov.sa).
+> **Disclaimer:** This document is for general educational purposes only. It is not legal, financial, or regulatory advice. Requirements, fees, and procedures change. Always verify current information directly with the Ministry of Commerce at [mc.gov.sa](https://www.mc.gov.sa) and the Saudi Business Center at [business.sa](https://business.sa).
 
 ---
 
@@ -46,7 +46,6 @@ The Commercial Registration Law enacted by Royal Decree M/83 in April 2025 restr
 | Permanent CR | CR has no expiry date — annual data confirmation replaces periodic renewal |
 | Branch CRs abolished | Separate branch CRs no longer issued; existing branch CRs are in a grace period |
 | New CR number format | 10 digits starting with the digit 7 (replaces old regional codes) |
-| Ejari lease mandatory | Electronic lease registration required; paper tenancy contracts not accepted |
 | Grace period | Existing branch CRs valid until April 2030 — must convert or cancel before then |
 
 > **Exception:** A branch CR of a foreign company remains valid beyond April 2030 only if it is the sole Saudi-registered entity of that foreign company.
@@ -65,11 +64,11 @@ All CR numbers issued under the April 2025 system are 10 digits and begin with t
 |----------|-------|
 | MISA Investment Registration Certificate (IRC) | Foreign investors only — must be active before applying for CR |
 | Trade name reservation | Reserved via the Saudi Business Center (SBC) portal before application |
-| Electronic lease (Ejari) | Mandatory — registered through the Ejar platform at the business address |
+| National Address | Recorded in the CR data. The regulations and the LLC service page do not list a lease contract; premises documents are requested for the municipal licence |
 | Articles of Association (AoA) | Drafted and notarized in Arabic for the new entity |
 | Partner / shareholder identification | Valid passports; Iqama if in-Kingdom |
 
-> Verify the current document checklist at [mc.gov.sa](https://www.mc.gov.sa) or [saudibc.gov.sa](https://www.saudibc.gov.sa) before submission. Additional documents may be required depending on activity type and entity structure.
+> Verify the current document checklist at [mc.gov.sa](https://www.mc.gov.sa) or [business.sa](https://business.sa) before submission. Additional documents may be required depending on activity type and entity structure.
 
 ---
 
@@ -77,12 +76,12 @@ All CR numbers issued under the April 2025 system are 10 digits and begin with t
 
 | Step | Action | Notes |
 |------|--------|-------|
-| 1 | Reserve trade name | Via Saudi Business Center (SBC) portal — [saudibc.gov.sa](https://www.saudibc.gov.sa) |
-| 2 | Register electronic lease (Ejari) | Business address must have an active Ejar-registered tenancy; paper contracts not accepted |
+| 1 | Reserve trade name | Via Saudi Business Center (SBC) portal — [business.sa](https://business.sa) |
+| 2 | Prepare the National Address | Needed for the CR data. If you lease premises, document the lease on Ejar (ejar.sa) for the municipal licence |
 | 3 | Draft and notarize Articles of Association | Arabic-language AoA for the entity being formed |
-| 4 | Submit CR application | Online via SBC portal; link MISA IRC, Ejari lease, AoA, and trade name |
-| 5 | Pay fees | SAR 200/year CR annual confirmation + SAR 800+/year Chamber of Commerce fee |
-| 6 | CR issued | Immediate to 7 business days depending on activity type (see Timeline section) |
+| 4 | Submit CR application | Online via the Saudi Business Center (business.sa): MISA registration, AoA and trade name |
+| 5 | Pay fees | LLC: SAR 1,200 for the CR + SAR 500 publication fee, plus VAT |
+| 6 | CR issued | Immediate after a complete request, per the Ministry of Commerce service page |
 
 ---
 
@@ -90,10 +89,13 @@ All CR numbers issued under the April 2025 system are 10 digits and begin with t
 
 | Fee | Amount | Frequency | Source |
 |-----|--------|-----------|--------|
-| CR annual confirmation | SAR 200 | Annual | Ministry of Commerce fee schedule (2025) |
-| Chamber of Commerce membership | SAR 800 minimum | Annual | Mandatory for all registered companies; Class 3 minimum rate |
+| Registration, and each annual confirmation: LLC | SAR 1,200 | At registration, then annual | CR Law Executive Regulations, Annex 1 |
+| Same: joint stock company, simplified JSC, branch of a foreign company | SAR 1,600 | At registration, then annual | Annex 1 |
+| Same: general or limited partnership | SAR 1,000 | At registration, then annual | Annex 1 |
+| Data update | SAR 100 | Per update | Annex 1 |
+| Chamber of Commerce subscription | Free for the first 3 years, then SAR 200 to 5,000 | Annual | Chambers of Commerce Law Executive Regulations, Arts. 38 and 40 |
 
-**Chamber of Commerce fee:** All Saudi-registered companies must hold active Chamber of Commerce membership. The SAR 800/year figure is the minimum Class 3 rate. Larger companies fall into higher classes with fees of SAR 10,000/year or more. Membership is required for CR issuance and the annual confirmation cycle.
+**Chamber of Commerce subscription:** every establishment in the commercial register must subscribe. The amount after the third year depends on capital and headcount: from SAR 200 (company with capital below SAR 375,000, up to 5 workers, under 5 years old) to SAR 5,000 (capital above SAR 1 million, or 250 or more workers). See `chamber_of_commerce_fee` for all six categories.
 
 > Verified amounts. Cross-reference: `data/fees.en.json` — entries `commercial_registration_issuance_fee` and `chamber_of_commerce_fee`.
 
@@ -103,11 +105,10 @@ All CR numbers issued under the April 2025 system are 10 digits and begin with t
 
 | Scenario | Estimated Duration |
 |----------|--------------------|
-| Standard activity, complete documentation | Same day (immediate) |
-| Trade name requires approval review | 1–2 business days |
-| Activity requiring sector regulator approval | Up to 7 business days |
+| Complete request (LLC incorporation) | Immediate |
+| Activity needing a sector licence or initial approval | Depends on the regulator; obtained before the CR |
 
-> Verified: Ministry of Commerce 2025 service benchmarks. Cross-reference: `data/timelines.en.json` — entry `commercial_registration_issuance`.
+> Source: Ministry of Commerce service page. Cross-reference: `data/timelines.en.json`, entry `commercial_registration_issuance`.
 
 ---
 
@@ -116,8 +117,8 @@ All CR numbers issued under the April 2025 system are 10 digits and begin with t
 Under Royal Decree M/83, the CR does not expire. However, the registered entity must complete an annual data confirmation cycle:
 
 - Confirm or update all registered information (address, activities, partners)
-- Pay the SAR 200 annual fee
-- Failure to complete the confirmation cycle can result in the CR being flagged as inactive, blocking further government services
+- Pay the annual amount for the legal form (SAR 1,200 for an LLC, SAR 1,600 for a foreign company branch)
+- If the confirmation is not submitted within 90 days of the due date, the registration and its linked services are suspended (Art. 11)
 
 This is sometimes informally called "CR renewal." It is technically an annual data confirmation, not a renewal of a time-limited license.
 
@@ -152,5 +153,5 @@ Holding a CR number does not by itself authorize:
 | Authority | URL |
 |-----------|-----|
 | Ministry of Commerce | [mc.gov.sa](https://www.mc.gov.sa) |
-| Saudi Business Center (SBC) | [saudibc.gov.sa](https://www.saudibc.gov.sa) |
+| Saudi Business Center (SBC) | [business.sa](https://business.sa) |
 | Ministry of Commerce e-services | [mc.gov.sa/en/eservices](https://www.mc.gov.sa/en/eservices) |

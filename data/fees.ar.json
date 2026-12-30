@@ -100,16 +100,22 @@
       "id": "commercial_registration_issuance_fee",
       "authority_id": "ministry_of_commerce",
       "fee_type": "registration",
-      "description": "الرسم الذي تفرضه وزارة التجارة على السجل التجاري الوطني الموحد. بموجب نظام السجل التجاري الجديد (المرسوم الملكي م/83، أبريل 2025)، يُغطي سجل تجاري واحد جميع الأنشطة والفروع على المستوى الوطني. السجل التجاري دائم بدون تاريخ انتهاء. دورة سنوية للتحقق من البيانات وسداد الرسم تحل محل اشتراط التجديد الدوري. أرقام السجل التجاري الجديدة مكونة من 10 أرقام تبدأ بـ '7'.",
-      "amount_sar": 200,
+      "description": "المقابل المالي الذي تستوفيه وزارة التجارة عن القيد في السجل التجاري وعن التأكيد السنوي لبياناته. يختلف المبلغ بحسب الشكل النظامي، والمبلغ المسجل هنا للشركة ذات المسؤولية المحدودة. بموجب نظام السجل التجاري (المرسوم الملكي م/83، نافذ من 3 أبريل 2025) يغطي سجل وطني واحد جميع الأنشطة، وليس للسجل تاريخ انتهاء.",
+      "amount_sar": 1200,
       "currency": "SAR",
       "frequency": "annual",
-      "placeholder_reason": "تم التحقق: 200 ريال سعودي/سنوياً رسم التأكيد السنوي وفق جدول رسوم وزارة التجارة (2025). السجل التجاري الآن دائم — بدون تاريخ انتهاء. التأكيد السنوي للبيانات مطلوب للاستمرار في النشاط. أرقام السجل التجاري الجديدة المكونة من 10 أرقام تبدأ بـ 7 تحل محل الرموز الإقليمية القديمة. سجل تجاري واحد يُغطي جميع الأنشطة والفروع على المستوى الوطني (المرسوم الملكي م/83، أبريل 2025). سجلات الفروع التجارية ملغاة — انظر إدخال branch_commercial_registration_fee كمرجع تاريخي. رسوم عضوية الغرفة التجارية (800 ريال+/سنوياً) مستقلة وإلزامية — انظر إدخال chamber_of_commerce_fee. يُرجى التحقق من الرسم الحالي عبر mc.gov.sa.",
-      "verify_at": "https://mc.gov.sa/en/eservices/Pages/Commercial-data.aspx",
-      "last_reviewed": "2026-05-18",
+      "placeholder_reason": "اللائحة التنفيذية لنظام السجل التجاري، المرفق 1. مبلغ القيد يساوي مبلغ التأكيد السنوي: الشركة ذات المسؤولية المحدودة 1,200 ريال؛ شركة المساهمة والمساهمة المبسطة وفرع الشركة الأجنبية 1,600 ريال؛ شركة التضامن والتوصية البسيطة 1,000 ريال؛ المؤسسة الفردية 500 ريال. كل تحديث للبيانات 100 ريال. ويضاف إلى تأسيس الشركة ذات المسؤولية المحدودة 500 ريال رسوم نشر مع ضريبة القيمة المضافة، حسب صفحة الخدمة في وزارة التجارة. يستحق التأكيد بعد سنة من القيد، ويعلق القيد إذا لم يقدم خلال 90 يوما من الاستحقاق (المادتان 10 و11). سجلت نسخة سابقة من هذا الإدخال مبلغ 200 ريال، وكان خطأ.",
+      "verify_at": "https://mc.gov.sa/ar/eservices/Pages/ServiceDetails.aspx?sID=2",
+      "last_reviewed": "2026-12-30",
       "verification_status": "verified",
       "placeholders": [],
-      "tags": ["ministry_of_commerce", "commercial_registration", "cr", "annual", "fees"]
+      "tags": [
+        "ministry_of_commerce",
+        "commercial_registration",
+        "cr",
+        "annual",
+        "fees"
+      ]
     },
     {
       "id": "branch_commercial_registration_fee",
@@ -122,24 +128,45 @@
       "placeholder_reason": "سجل الفرع التجاري (100 ريال سعودي/سنوياً) كان سارياً في ظل النظام القديم. أُلغي اعتباراً من 3 أبريل 2025 بموجب نظام السجل التجاري الجديد (المرسوم الملكي م/83). يُغطي السجل التجاري الوطني الموحد الآن جميع الأنشطة والفروع. لدى سجلات الفروع القائمة حتى أبريل 2030 للتحويل أو الإلغاء. الاستثناء: يبقى سجل فرع الشركة الأجنبية سارياً فقط إذا كان الكيان السعودي الوحيد المسجَّل لتلك الشركة الأجنبية في المملكة. يُحتفظ بهذا الإدخال كمرجع تاريخي فحسب. المصدر: نظام السجل التجاري المرسوم الملكي م/83 أبريل 2025. تحقق عبر: https://mc.gov.sa",
       "verify_at": "https://mc.gov.sa",
       "last_reviewed": "2026-05-18",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["ministry_of_commerce", "commercial_registration", "branch", "cr", "historical", "abolished", "fees"]
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "official_source",
+          "description": "لم تسجل الصفحة أو المادة الرسمية الداعمة لهذا الإدخال عند تعليمه موثقا. يلزم تسجيلها قبل إعادته إلى حالة موثق.",
+          "verify_at": "https://mc.gov.sa"
+        }
+      ],
+      "tags": [
+        "ministry_of_commerce",
+        "commercial_registration",
+        "branch",
+        "cr",
+        "historical",
+        "abolished",
+        "fees"
+      ]
     },
     {
       "id": "chamber_of_commerce_fee",
       "authority_id": "chamber_of_commerce",
       "fee_type": "other",
-      "description": "رسوم العضوية السنوية الإلزامية في الغرفة التجارية المستحقة على جميع الشركات المسجلة في المملكة العربية السعودية. تتفاوت الرسوم بحسب فئة الشركة. الحد الأدنى (الفئة الثالثة) 800 ريال سعودي/سنوياً. الشركات الأكبر تقع في فئات أعلى برسوم تبلغ 10,000 ريال سعودي/سنوياً أو أكثر. العضوية شرط لإصدار السجل التجاري وتجديده.",
-      "amount_sar": 800,
+      "description": "الاشتراك السنوي في الغرفة التجارية. يلزم الاشتراك كل منشأة مقيدة في السجل التجاري. لا تدفع المنشأة الجديدة شيئا في أول ثلاث سنوات من القيد، ثم يتحدد المبلغ بحسب رأس المال وعدد العاملين.",
+      "amount_sar": 0,
       "currency": "SAR",
       "frequency": "annual",
-      "placeholder_reason": "تم التحقق: 800 ريال سعودي/سنوياً كحد أدنى (الفئة الثالثة) وفق جدول رسوم الغرفة التجارية (2025). تدفع الفئات الأعلى أكثر — 10,000 ريال سعودي+/سنوياً للشركات الكبيرة. المبلغ المُسجَّل هنا يمثل الحد الأدنى للفئة الثالثة. يعتمد الرسم الفعلي على فئة الشركة. يُرجى التحقق من جدول الرسوم الحالي من الغرفة التجارية المحلية المعنية.",
-      "verify_at": "https://mc.gov.sa/en/eservices/Pages/Commercial-data.aspx",
-      "last_reviewed": "2026-05-18",
+      "placeholder_reason": "اللائحة التنفيذية لنظام الغرف التجارية (أم القرى، 20 أغسطس 2021). المادة 38 فقرة 2: يستحق الاشتراك بعد ثلاث سنوات من القيد في السجل التجاري. المادة 40، المبلغ السنوي: 5,000 ريال (شركة مدرجة، أو رأس مال فوق مليون ريال، أو 250 عاملا فأكثر)؛ 2,000 ريال (رأس مال من 375,000 إلى مليون ريال، أو من 50 إلى 249 عاملا)؛ 1,000 ريال (رأس مال أقل من 375,000 ومن 6 إلى 49 عاملا)؛ 700 ريال (رأس مال أقل من 375,000 وحتى 5 عاملين ومضى على التأسيس 5 سنوات أو أكثر)؛ 500 ريال (مؤسسة بالحجم نفسه لم تكمل 5 سنوات)؛ 200 ريال (شركة بالحجم نفسه لم تكمل 5 سنوات). سجلت نسخة سابقة حدا أدنى 800 ريال، وكان خطأ.",
+      "verify_at": "https://www.uqn.gov.sa/details?p=18183",
+      "last_reviewed": "2026-12-30",
       "verification_status": "verified",
       "placeholders": [],
-      "tags": ["chamber_of_commerce", "commercial_registration", "cr", "mandatory_membership", "annual", "fees"]
+      "tags": [
+        "chamber_of_commerce",
+        "commercial_registration",
+        "cr",
+        "mandatory_membership",
+        "annual",
+        "fees"
+      ]
     },
     {
       "id": "gosi_employer_registration_fee",
@@ -194,9 +221,21 @@
       "placeholder_reason": "ضريبة الدخل على الشركات: 20% من صافي الأرباح السنوية المعدَّلة. تُطبَّق على المساهمين من غير السعوديين وغير الخليجيين فحسب. يدفع المساهمون الخليجيون الزكاة (2.5%) بدلاً من ضريبة الدخل. الملكية المختلطة: ضريبة الدخل على الحصة الأجنبية، الزكاة على الحصة السعودية/الخليجية. الإقرار السنوي خلال 120 يوماً من نهاية السنة المالية مع بيانات مالية مراجَعة. التسجيل لدى هيئة الزكاة خلال 60 يوماً من بدء مزاولة النشاط. استثناء النفط والهيدروكربونات: 50–85%. خطر المنشأة الدائمة: تقديم خدمات في المملكة لأكثر من 183 يوماً في 12 شهراً يُنشئ مسؤولية ضريبية. تحقق عبر: https://zatca.gov.sa",
       "verify_at": "https://zatca.gov.sa",
       "last_reviewed": "2026-05-18",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["zatca", "cit", "corporate_income_tax", "foreign_investors", "tax"]
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "official_source",
+          "description": "لم تسجل الصفحة أو المادة الرسمية الداعمة لهذا الإدخال عند تعليمه موثقا. يلزم تسجيلها قبل إعادته إلى حالة موثق.",
+          "verify_at": "https://zatca.gov.sa"
+        }
+      ],
+      "tags": [
+        "zatca",
+        "cit",
+        "corporate_income_tax",
+        "foreign_investors",
+        "tax"
+      ]
     },
     {
       "id": "zakat_saudi_gcc_shareholders",
@@ -209,9 +248,21 @@
       "placeholder_reason": "الزكاة: 2.5% من وعاء الزكاة (صافي الأصول وليس الأرباح). تُطبَّق على المساهمين السعوديين ومواطني دول مجلس التعاون الخليجي فحسب — لا على المساهمين الأجانب. يشمل وعاء الزكاة: رأس المال والنقد والذمم المدينة والمخزون والأرباح المحتجزة ناقصاً الالتزامات المسموح بها. لا يمكن تقاصّ ضريبة الدخل والزكاة مع بعضهما. الإقرار السنوي خلال 120 يوماً من نهاية السنة المالية. تحقق عبر: https://zatca.gov.sa",
       "verify_at": "https://zatca.gov.sa",
       "last_reviewed": "2026-05-18",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["zatca", "zakat", "saudi_shareholders", "gcc_shareholders", "tax"]
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "official_source",
+          "description": "لم تسجل الصفحة أو المادة الرسمية الداعمة لهذا الإدخال عند تعليمه موثقا. يلزم تسجيلها قبل إعادته إلى حالة موثق.",
+          "verify_at": "https://zatca.gov.sa"
+        }
+      ],
+      "tags": [
+        "zatca",
+        "zakat",
+        "saudi_shareholders",
+        "gcc_shareholders",
+        "tax"
+      ]
     },
     {
       "id": "wht_withholding_tax",
@@ -221,12 +272,18 @@
       "amount_sar": 0,
       "currency": "SAR",
       "frequency": "monthly",
-      "placeholder_reason": "ضريبة الاستقطاع على المدفوعات لغير المقيمين: أرباح الأسهم والفوائد: 5%. الإتاوات وتراخيص الملكية الفكرية: 15%. رسوم الخدمات والإدارة: حتى 20%. الاستحقاق: خلال أول 10 أيام من الشهر التالي للدفع. قد تُخفَّض المعدلات بموجب اتفاقية ازدواج ضريبي سارية (55+ اتفاقية متاحة). تحقق عبر: https://zatca.gov.sa",
-      "verify_at": "https://zatca.gov.sa",
-      "last_reviewed": "2026-05-18",
+      "placeholder_reason": "تعميم هيئة الزكاة والضريبة والجمارك عن ضريبة الاستقطاع (المادة 68 من نظام ضريبة الدخل والمادة 63 من لائحته): أتعاب الإدارة 20%؛ الإتاوات 15%؛ الأرباح الموزعة وعوائد القروض والإيجار والتأمين والخدمات الفنية والاستشارية وتذاكر الطيران والشحن 5%. قد تختلف المدفوعات الأخرى والمدفوعات إلى أطراف مرتبطة. يستحق السداد حتى اليوم 10 من الشهر التالي للدفع (تقويم الهيئة 2026). وقد تخفض اتفاقية تجنب الازدواج الضريبي النسبة.",
+      "verify_at": "https://zatca.gov.sa/en/MediaCenter/Publications/Documents/Tax-Circular-WHT-Implementation-Under-Double-Taxation-Agreement.PDF",
+      "last_reviewed": "2026-12-30",
       "verification_status": "verified",
       "placeholders": [],
-      "tags": ["zatca", "withholding_tax", "wht", "non_residents", "tax"]
+      "tags": [
+        "zatca",
+        "withholding_tax",
+        "wht",
+        "non_residents",
+        "tax"
+      ]
     },
     {
       "id": "municipal_license_riyadh_fee",
@@ -288,27 +345,52 @@
       "amount_sar": 0,
       "currency": "SAR",
       "frequency": "one_time",
-      "placeholder_reason": "تأكيد مجانية التسجيل عبر منصة qiwa.sa (2025). تسجيل صاحب العمل في قوى لا يستلزم أي رسوم. إلزامي قبل التوظيف الأول. تُديره وزارة الموارد البشرية والتنمية الاجتماعية عبر qiwa.sa. رسوم امتثال نطاقات وتصاريح العمل تُحكم بشكل منفصل — يشمل هذا الإدخال تسجيل صاحب العمل الأوّلي فحسب.",
+      "placeholder_reason": "التسجيل مجاني حسب ما ورد عن منصة قوى (2025). تسجيل صاحب العمل في قوى لا يستلزم أي رسوم. إلزامي قبل التوظيف الأول. تُديره وزارة الموارد البشرية والتنمية الاجتماعية عبر qiwa.sa. رسوم امتثال نطاقات وتصاريح العمل تُحكم بشكل منفصل — يشمل هذا الإدخال تسجيل صاحب العمل الأوّلي فحسب.",
       "verify_at": "https://qiwa.sa",
       "last_reviewed": "2026-05-19",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["qiwa", "labor_market", "employer_registration", "registration", "fees"]
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "official_source",
+          "description": "لم تسجل الصفحة أو المادة الرسمية الداعمة لهذا الإدخال عند تعليمه موثقا. يلزم تسجيلها قبل إعادته إلى حالة موثق.",
+          "verify_at": "https://qiwa.sa"
+        }
+      ],
+      "tags": [
+        "qiwa",
+        "labor_market",
+        "employer_registration",
+        "registration",
+        "fees"
+      ]
     },
     {
       "id": "iqama_issuance_renewal_fee",
       "authority_id": "muqeem_platform",
       "fee_type": "issuance",
-      "description": "رسم الإقامة السنوي لكل موظف أجنبي، يتحمّله صاحب العمل الكافل. يجب استخراج الإقامة خلال 90 يوماً من وصول الموظف إلى المملكة. يسري هذا الرسم على الإصدار الأوّلي والتجديد السنوي معاً.",
+      "description": "مقابل خدمة متداول لتنفيذ إصدار الإقامة أو تجديدها عبر منصات الأعمال (أبشر أعمال ومقيم). هذا ليس رسم الإقامة الحكومي. رسم الإقامة ورسم رخصة العمل والمقابل المالي الشهري على الوافدين تدفع منفصلة، وهي أكبر بكثير.",
       "amount_sar": 51.75,
       "currency": "SAR",
-      "frequency": "annual",
-      "placeholder_reason": "تأكيد: 51.75 ريالاً للموظف سنوياً وفق جدول رسوم وزارة الداخلية/الجوازات الرسمي (2025). يتحمّله صاحب العمل (الكفيل). التأخر في إصدار الإقامة (بعد 90 يوماً من وصول الموظف) يُفضي إلى غرامات: 500 ريال للمخالفة الأولى، 1000 ريال للثانية، ثم إجراءات الترحيل. تحقق من الرسوم الحالية عبر muqeem.sa.",
+      "frequency": "per_transaction",
+      "placeholder_reason": "تداولت الأخبار في يناير 2025 مبلغ 51.75 ريالا بوصفه مقابل خدمة في المنصة، ولا يجوز اعتماده تكلفة للإقامة. لم يسجل هنا بعد رسم الإقامة الحكومي ولا رسم رخصة العمل ولا المقابل المالي من مصدر رسمي. تأكد منها جميعا في أبشر ومقيم وقوى قبل وضع الميزانية.",
       "verify_at": "https://muqeem.sa",
-      "last_reviewed": "2026-05-19",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["muqeem", "iqama", "residency_permit", "issuance", "expatriate", "fees"]
+      "last_reviewed": "[PLACEHOLDER — add ISO date YYYY-MM-DD when verified]",
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "amount_sar",
+          "description": "التأكد من مقابل خدمة المنصة الحالي، ومن رسم الإقامة ورسم رخصة العمل والمقابل المالي المنفصلة.",
+          "verify_at": "https://muqeem.sa"
+        }
+      ],
+      "tags": [
+        "muqeem",
+        "iqama",
+        "residency_permit",
+        "issuance",
+        "expatriate",
+        "fees"
+      ]
     },
     {
       "id": "final_exit_visa_fee",
@@ -318,27 +400,51 @@
       "amount_sar": 70,
       "currency": "SAR",
       "frequency": "per_transaction",
-      "placeholder_reason": "تأكيد: 70 ريالاً للمعاملة وفق جدول رسوم وزارة الداخلية/الجوازات الرسمي (2025). يسري على مغادرة الموظف الأجنبي للمملكة نهائياً. مستقل عن تأشيرة الخروج والعودة (انظر exit_reentry_visa_extension_fee). تحقق من الرسوم الحالية عبر muqeem.sa.",
+      "placeholder_reason": "تداولت الأخبار في يناير 2025 مبلغ 70 ريال للمعاملة بوصفه مقابل خدمة في أبشر أعمال ومقيم. لم تسجل الصفحة الرسمية عند تعليم الإدخال موثقا، لذلك أعيد إلى مسودة. تأكد عبر muqeem.sa.",
       "verify_at": "https://muqeem.sa",
-      "last_reviewed": "2026-05-19",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["muqeem", "exit_visa", "final_exit", "expatriate", "fees"]
+      "last_reviewed": "[PLACEHOLDER — add ISO date YYYY-MM-DD when verified]",
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "amount_sar",
+          "description": "التأكد من المبلغ الحالي ومن وجود رسم حكومي منفصل للتأشيرة.",
+          "verify_at": "https://muqeem.sa"
+        }
+      ],
+      "tags": [
+        "muqeem",
+        "exit_visa",
+        "final_exit",
+        "expatriate",
+        "fees"
+      ]
     },
     {
       "id": "exit_reentry_visa_extension_fee",
       "authority_id": "muqeem_platform",
       "fee_type": "other",
       "description": "رسم تمديد تأشيرة الخروج والعودة للموظف الأجنبي المحتاج إلى السفر خارج المملكة والعودة إليها. تُعالَج عبر بوابة مقيم. رسوم المعاملة الواحدة.",
-      "amount_sar": 103,
+      "amount_sar": 103.5,
       "currency": "SAR",
       "frequency": "per_transaction",
-      "placeholder_reason": "تأكيد: 103 ريالات للمعاملة وفق جدول رسوم وزارة الداخلية/الجوازات الرسمي (2025). يسري على طلبات تمديد تأشيرة الخروج والعودة للموظفين الأجانب. مستقل عن تأشيرة الخروج النهائي (انظر final_exit_visa_fee). تحقق من الرسوم الحالية عبر muqeem.sa.",
+      "placeholder_reason": "تداولت الأخبار في يناير 2025 مبلغ 103.5 ريال للمعاملة بوصفه مقابل خدمة في أبشر أعمال ومقيم. لم تسجل الصفحة الرسمية عند تعليم الإدخال موثقا، لذلك أعيد إلى مسودة. تأكد عبر muqeem.sa.",
       "verify_at": "https://muqeem.sa",
-      "last_reviewed": "2026-05-19",
-      "verification_status": "verified",
-      "placeholders": [],
-      "tags": ["muqeem", "exit_reentry_visa", "extension", "expatriate", "fees"]
+      "last_reviewed": "[PLACEHOLDER — add ISO date YYYY-MM-DD when verified]",
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "amount_sar",
+          "description": "التأكد من المبلغ الحالي ومن وجود رسم حكومي منفصل للتأشيرة.",
+          "verify_at": "https://muqeem.sa"
+        }
+      ],
+      "tags": [
+        "muqeem",
+        "exit_reentry_visa",
+        "extension",
+        "expatriate",
+        "fees"
+      ]
     },
     {
       "id": "miza_registration_fee",

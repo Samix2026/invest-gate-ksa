@@ -26,7 +26,7 @@ This document outlines the planned development phases for the Invest Gate KSA kn
 - [x] Overview of the Saudi investment landscape (`company-setup-overview.md`)
 - [x] Guide: Business structures for foreign investors (`comparison-structures.md`)
 - [x] Guide: MISA investment registration — types and process (`registration-types.md`)
-- [x] Guide: Commercial registration (CR) (`commercial-registration.md` — April 2025 Royal Decree M/83, single national CR, Ejari, fees, timeline)
+- [x] Guide: Commercial registration (CR) (`commercial-registration.md` — April 2025 Royal Decree M/83, single national CR, fees, timeline)
 - [x] Guide: Special Economic Zones (`special-economic-zones.md`)
 - [x] Guide: Saudization (Nitaqat) requirements (`nitaqat-saudization.md`)
 - [x] Guide: Corporate banking basics (`corporate-banking.md`)
@@ -36,15 +36,15 @@ This document outlines the planned development phases for the Invest Gate KSA kn
 - [x] Mirror of all English guides in Arabic (15 files, exact match with `docs/en/`)
 
 **Structured Data (`data/`)**
-- [x] `sectors.{en,ar}.json` — sector context, likely authorities, regulatory sensitivity (16 sectors)
-- [x] `business-structures.{en,ar}.json` — entity types for foreign investors (4 types)
-- [x] `investment-licenses.{en,ar}.json` — registration and licensing concepts (5 entries)
-- [x] `sources.{en,ar}.json` — official Saudi government sources (16 entries)
-- [x] `source-gaps.{en,ar}.json` — known data gaps awaiting official verification (23 entries)
-- [x] `authority-relationships.{en,ar}.json` — conceptual relationships between regulatory bodies (12 entries)
-- [x] `setup-flows.{en,ar}.json` — conceptual setup flows for common investor scenarios (4 flows)
-- [x] `fees.{en,ar}.json` — official government fees (26 entries)
-- [x] `timelines.{en,ar}.json` — typical processing durations (12 entries)
+- [x] `sectors.{en,ar}.json` — sector context, likely authorities, regulatory sensitivity
+- [x] `business-structures.{en,ar}.json` — entity types for foreign investors
+- [x] `investment-licenses.{en,ar}.json` — registration and licensing concepts
+- [x] `sources.{en,ar}.json` — official Saudi government sources
+- [x] `source-gaps.{en,ar}.json` — known data gaps awaiting official verification
+- [x] `authority-relationships.{en,ar}.json` — conceptual relationships between regulatory bodies
+- [x] `setup-flows.{en,ar}.json` — conceptual setup flows for common investor scenarios
+- [x] `fees.{en,ar}.json` — official government fees
+- [x] `timelines.{en,ar}.json` — typical processing durations
 - [x] `sezs.{en,ar}.json` — special economic zones (5 zones, all verified)
 - [x] `economic-activities.{en,ar}.json` — MISA-recognized economic activities (21 entries; 1 verified, 20 draft after the 13th Edition review)
 

@@ -6,10 +6,17 @@ Reusable document templates and checklists for investors and contributors.
 
 ---
 
-## Planned Templates
+## Templates
 
 | File | Description | Status |
 |------|-------------|--------|
+| `llc-checklist.md` | Step-by-step checklist for a foreign-owned LLC | Available |
+| `branch-checklist.md` | Checklist for a branch of a foreign company | Available |
+| `misa-documents.md` | Documents for MISA investment registration (English) | Available |
+| `misa-documents.ar.md` | Documents for MISA investment registration (Arabic) | Available |
+| `source-review.md` | Record of a source review, for contributors | Available |
+
+------|-------------|--------|
 | `checklist-llc-setup.md` | Step-by-step checklist for LLC registration | Planned |
 | `checklist-branch-setup.md` | Checklist for establishing a branch office | Planned |
 | `document-list-misa.md` | Typical document requirements for MISA investment registration | Planned |

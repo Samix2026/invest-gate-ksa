@@ -731,7 +731,7 @@
         {
           "field": "likely_authorities — cma",
           "description": "يتطلب الدور التنظيمي لهيئة السوق المالية لمنصات التقنية المالية المرتبطة بالاستثمار وخدمات الاستشارة الآلية والمنتجات الاستثمارية الرقمية التحقق من البوابة الرسمية للهيئة.",
-          "verify_at": "cma.org.sa"
+          "verify_at": "cma.gov.sa"
         },
         {
           "field": "regulatory_sensitivity",
@@ -831,7 +831,7 @@
         {
           "field": "likely_authorities — ministry_of_industry",
           "description": "تستلزم متطلبات الترخيص الصادرة عن وزارة الصناعة والثروة المعدنية للمنشآت الصناعية — بما فيها أنواع تراخيص النشاط الصناعي المطلوبة وإجراءاتها — التحقق من البوابة الرسمية للوزارة.",
-          "verify_at": "miim.gov.sa"
+          "verify_at": "mim.gov.sa"
         },
         {
           "field": "likely_authorities — modon",
@@ -846,7 +846,7 @@
         {
           "field": "regulatory_sensitivity",
           "description": "صُنِّف على أنه 'منظَّم' في ضوء الترخيص الصناعي القطاعي الذي يتجاوز تسجيل ميسا والسجل التجاري المعتاد. تعتمد المتطلبات المحددة على نوع النشاط وفئة المنتج وموقع التشغيل. يتطلب النطاق الكامل التحقق.",
-          "verify_at": "miim.gov.sa"
+          "verify_at": "mim.gov.sa"
         }
       ],
       "tags": [
@@ -934,7 +934,7 @@
         {
           "field": "likely_authorities — ministry_of_industry",
           "description": "يستلزم تحديد مدى وجود دور تنظيمي مباشر لوزارة الصناعة والثروة المعدنية تجاه مزودي الخدمات الصناعية (مقارنةً بالمصنِّعين) التحقق من البوابة الرسمية للوزارة.",
-          "verify_at": "miim.gov.sa"
+          "verify_at": "mim.gov.sa"
         },
         {
           "field": "likely_authorities — modon",
@@ -944,7 +944,7 @@
         {
           "field": "regulatory_sensitivity",
           "description": "صُنِّف على أنه 'منظَّم' في ضوء متطلبات الترخيص الصناعي المحتملة التي تتجاوز تسجيل ميسا والسجل التجاري المعتاد. تتباين المتطلبات المحددة بحسب نوع الخدمة وموقع التشغيل.",
-          "verify_at": "miim.gov.sa"
+          "verify_at": "mim.gov.sa"
         }
       ],
       "tags": [
@@ -1026,7 +1026,7 @@
         {
           "field": "likely_authorities — ministry_of_industry",
           "description": "يستلزم إطار الترخيص والتصاريح والامتيازات الصادر عن وزارة الصناعة والثروة المعدنية لأنشطة الاستكشاف المعدني والاستخراج والمعالجة التحقق من البوابة الرسمية للوزارة.",
-          "verify_at": "miim.gov.sa"
+          "verify_at": "mim.gov.sa"
         },
         {
           "field": "likely_authorities — ncec",
@@ -1036,12 +1036,12 @@
         {
           "field": "regulatory_sensitivity",
           "description": "صُنِّف على أنه 'مُنظَّم تنظيماً عالياً' في ضوء متطلبات الامتياز والترخيص القطاعية الصادرة عن وزارة الصناعة والثروة المعدنية إضافةً إلى إجراءات تأسيس الأعمال المعتادة. يتطلب الإطار التنظيمي الكامل لأنواع الأنشطة المعدنية المختلفة التحقق.",
-          "verify_at": "miim.gov.sa"
+          "verify_at": "mim.gov.sa"
         },
         {
           "field": "likely_authorities — additional sector bodies",
           "description": "قد تستلزم عمليات التعدين متطلبات بيئية أو استخدام أراضٍ أو سلامة من جهات إضافية غير محددة هنا. يستلزم التعرف على المجموعة الكاملة للجهات ذات الصلة التحقق بحسب نوع النشاط والموقع.",
-          "verify_at": "miim.gov.sa"
+          "verify_at": "mim.gov.sa"
         }
       ],
       "tags": [

@@ -25,8 +25,8 @@ verification layer, and source-linked response.
 > [view its source](assets/interactive/repo-explainer.html).
 
 The investor asks in Arabic or English → Claude Desktop routes through <!--count:mcp_tools-->10<!--/count--> MCP tools →
-the server queries <!--count:datasets-->11<!--/count--> bilingual datasets → every response cites its official source
-with a verification status (✓ verified from an official source / ⚠ draft pending verification).
+the server queries <!--count:datasets-->11<!--/count--> bilingual datasets → every response carries a source to check
+and a verification status (✓ verified from an official source / ⚠ draft pending verification).
 
 <p align="center">
   <img src="assets/images/repo-cover.png" alt="Invest Gate KSA: investment rules in Saudi Arabia, with sources and verification status. Independent, unofficial project." width="100%">
@@ -127,7 +127,7 @@ for entry in fees['data']:
 
 ```
 fees  (en)  —  22 entries
-18 verified · 4 draft
+11 verified · 11 draft
 ```
 
 **Sector query, Arabic** (`--dataset sectors --lang ar --list`):
@@ -163,9 +163,9 @@ sezs  (en)  —  5 entries
 ────────────────────────────────────────────────────────────────────────────────
   ID                                NAME                          STATUS
 ────────────────────────────────────────────────────────────────────────────────
-  kaec_sez                          King Abdullah Economic City … verified
-  jazan_sez                         Jazan Special Economic Zone   verified
-  ras_al_khair_sez                  Ras Al-Khair Special Economi… verified
+  kaec_sez                          King Abdullah Economic City … draft
+  jazan_sez                         Jazan Special Economic Zone   draft
+  ras_al_khair_sez                  Ras Al-Khair Special Economi… draft
   cloud_computing_sez               Cloud Computing Special Econ… verified
   silz                              Special Integrated Logistics… draft
 ────────────────────────────────────────────────────────────────────────────────
@@ -217,10 +217,10 @@ sezs  (en)  —  5 entries
 |---|---|
 | `data/` | <!--count:datasets-->11<!--/count--> structured bilingual JSON datasets (EN + AR) |
 | `data/sectors` | <!--count:sectors-->16<!--/count--> investment sectors with Vision 2030 alignment |
-| `data/sources` | <!--count:sources_total-->17<!--/count--> source registry entries — <!--count:sources_verified-->5<!--/count--> verified, <!--count:sources_draft-->12<!--/count--> draft |
+| `data/sources` | <!--count:sources_total-->17<!--/count--> source registry entries — <!--count:sources_verified-->4<!--/count--> verified, <!--count:sources_draft-->13<!--/count--> draft |
 | `data/source-gaps` | <!--count:source_gaps-->20<!--/count--> tracked data gaps awaiting verification |
-| `data/fees` | <!--count:fees-->22<!--/count--> fee entries — <!--count:fees_verified-->18<!--/count--> verified, <!--count:fees_draft-->4<!--/count--> draft |
-| `data/timelines` | <!--count:timelines-->12<!--/count--> processing time entries — <!--count:timelines_verified-->6<!--/count--> verified, <!--count:timelines_draft-->6<!--/count--> draft |
+| `data/fees` | <!--count:fees-->22<!--/count--> fee entries — <!--count:fees_verified-->11<!--/count--> verified, <!--count:fees_draft-->11<!--/count--> draft |
+| `data/timelines` | <!--count:timelines-->12<!--/count--> processing time entries — <!--count:timelines_verified-->4<!--/count--> verified, <!--count:timelines_draft-->8<!--/count--> draft |
 | `data/sezs` | <!--count:sezs-->5<!--/count--> Special Economic Zones (KAEC, Jazan, Ras Al-Khair, Cloud, SILZ) |
 | `data/economic-activities` | <!--count:economic_activities-->21<!--/count--> economic activities — <!--count:economic_activities_verified-->1<!--/count--> verified, <!--count:economic_activities_draft-->20<!--/count--> draft |
 | `data/setup-flows` | <!--count:setup_flows-->4<!--/count--> registration flows by scenario (consulting, e-commerce, manufacturing, fintech) |
@@ -234,7 +234,7 @@ sezs  (en)  —  5 entries
 | `.claude/commands/` | <!--count:commands-->6<!--/count--> slash commands for daily repository operations |
 | `prompts/` | AI system prompt (bilingual, citation rules, legal disclaimer) |
 | `scripts/` | <!--count:health_checks-->196<!--/count-->-check validation suite (JSON, schema, parity, cross-refs) |
-| `sources/` | Citation registry — every claim source-linked |
+| `sources/` | Registry of official sources |
 | `templates/` | LLC, branch, MISA document, and source-review checklists |
 | `.github/workflows/` | CI/CD — validation on every push and PR |
 
@@ -245,7 +245,7 @@ sezs  (en)  —  5 entries
 - Full regulatory path: MISA → CR → Chamber of Commerce → ZATCA → GOSI → Qiwa → Muqeem
 - Registration types: Standard Investment Registration, RHQ, Entrepreneurial
 - Tax framework: CIT 20% (foreign), Zakat 2.5% (Saudi/GCC), VAT 15%, WHT 5–20%
-- Special Economic Zones: KAEC, Jazan, Ras Al-Khair, Cloud Computing, SILZ (5% CIT)
+- Special Economic Zones: KAEC, Jazan, Ras Al-Khair, Cloud Computing, SILZ (terms differ by zone)
 - Vision 2030 sector alignment: <!--count:sectors-->16<!--/count--> sectors with official targets and supervising entities
 - Fee schedules and processing timelines — each entry marked verified or draft
 - 2025 regulatory updates: new CR Law (April 2025), Investment Law (August 2024)
@@ -264,12 +264,12 @@ sezs  (en)  —  5 entries
 
 **Repository snapshot (2026-12-30):**
 - ✅ Updated to the MISA Investor Guide 13th Edition, 04-2026: registration documents, conditions by activity, post-registration services and processing times
-- ✅ Also verified against official sources (June 2026 review): CR (MoC), Chamber of Commerce, ZATCA (CIT + VAT + WHT), GOSI, Qiwa, Muqeem, SEZs (ECZA + Official Gazette Jan 2026), Vision 2030 KPIs
+- ✅ Corrected and verified from official texts (December 2026): commercial registration fees, Chamber of Commerce subscription, withholding tax rates, VAT filing deadlines, SILZ tax terms
 - ⚠️ Moved to draft: activity entries that relied on the approved and excluded lists in the 12th Edition, because the 13th Edition publishes no such lists; the RHQ and entrepreneurial timelines, because their sources are commercial
 - ➖ Out of scope: MISA fee amounts. The guide publishes none, so amounts taken from commercial sources were removed
 - ✅ Individual investors: standard registration is for legal entities and Premium Residency holders, per the documents the guide requires
-- ⚠️ Still draft: SILZ tax details
-- 📋 Next: confirm the excluded activities list and the recruitment conditions with MISA; re-review the non-MISA sources
+- ⚠️ Back to draft until an official page is recorded: iqama and exit visa charges, Qiwa registration, CIT and Zakat entries, and qualifying activities in the economic zones
+- 📋 Next: confirm the excluded activities list and the recruitment conditions with MISA; record official sources for iqama, work permit and expatriate levy costs; review Saudization rates and Vision 2030 figures
 
 See [roadmap.md](roadmap.md) for the full task breakdown.
 

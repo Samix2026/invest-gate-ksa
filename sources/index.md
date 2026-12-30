@@ -14,11 +14,13 @@ This file tracks all official and authoritative sources used across the Invest G
 | Ministry of Commerce | Commercial registration (CR), company law | mc.gov.sa |
 | Zakat, Tax & Customs Authority (ZATCA) | VAT, Zakat, customs | zatca.gov.sa |
 | Saudi Central Bank (SAMA) | Banking regulation, fintech | sama.gov.sa |
-| Capital Market Authority (CMA) | Securities, investment funds | cma.org.sa |
+| Capital Market Authority (CMA) | Securities, investment funds | cma.gov.sa |
 | Ministry of Human Resources (MHRSD) | Labor law, Saudization (Nitaqat) | hrsd.gov.sa |
-| Ministry of Municipal & Rural Affairs (Baladia) | Municipal licenses | baladia.gov.sa |
+| Ministry of Municipalities and Housing (Balady platform) | Municipal licenses | balady.gov.sa |
 | General Organization for Social Insurance (GOSI) | Social insurance registration and contributions | gosi.gov.sa |
-| General Authority for Special Economic Zones | SEZ rules and incentives | gasei.gov.sa |
+| Economic Cities and Special Zones Authority (ECZA) | SEZ rules and incentives | ecza.gov.sa |
+| General Authority of Civil Aviation (GACA) | Special Integrated Logistics Zone (SILZ) | gaca.gov.sa |
+| Saudi Business Center | Company incorporation and CR services | business.sa |
 | Saudi Vision 2030 | National transformation program | vision2030.gov.sa |
 | Invest Saudi | Official investment promotion portal | investsaudi.sa |
 
@@ -28,7 +30,7 @@ This file tracks all official and authoritative sources used across the Invest G
 
 | Organization | Role | Website |
 |---|---|---|
-| World Bank — Doing Business | Comparative ease-of-doing-business data | worldbank.org |
+| World Bank | Comparative economic data (the Doing Business report was discontinued in 2021) | worldbank.org |
 | OECD | FDI restrictiveness index | oecd.org |
 | IMF | Economic and fiscal data | imf.org |
 | UNCTAD | Foreign direct investment statistics | unctad.org |

@@ -103,7 +103,7 @@
       "short_description": "A location-specific operating license issued by the relevant municipal authority (Baladia) authorizing a business to operate from specific premises. Conceptually follows commercial registration and precedes commencing operations at that location.",
       "issuing_authority": {
         "name": "Ministry of Municipal and Rural Affairs and Housing (Baladia)",
-        "portal": "baladia.gov.sa",
+        "portal": "balady.gov.sa",
         "role": "Issues location-specific operating permits for business premises"
       },
       "applies_to": [
@@ -119,7 +119,7 @@
       "official_sources": [
         {
           "name": "Ministry of Municipal and Rural Affairs and Housing (Baladia)",
-          "portal": "baladia.gov.sa",
+          "portal": "balady.gov.sa",
           "role": "Municipal operating license issuance"
         }
       ],
@@ -128,12 +128,12 @@
         {
           "field": "sector_specific_approvals",
           "description": "The sector-based approvals or inspections required alongside the municipality license vary by activity type and location. Verify the complete requirements with the relevant municipal authority.",
-          "verify_at": "baladia.gov.sa"
+          "verify_at": "balady.gov.sa"
         },
         {
           "field": "renewal_cycle",
           "description": "The frequency and conditions for municipality license renewal under current municipal regulations.",
-          "verify_at": "baladia.gov.sa"
+          "verify_at": "balady.gov.sa"
         }
       ],
       "tags": ["municipality", "operating_license", "physical_location", "baladia", "premises", "location_specific"]

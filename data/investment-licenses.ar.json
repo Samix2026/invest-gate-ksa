@@ -103,7 +103,7 @@
       "short_description": "رخصة تشغيل مرتبطة بالموقع الجغرافي، تُصدرها الجهة البلدية المختصة (أمانة أو بلدية)، وتُجيز لمنشأة تجارية ممارسة نشاطها من مقر معين. تأتي مفاهيمياً بعد التسجيل التجاري وقبل الشروع في العمل من ذلك الموقع.",
       "issuing_authority": {
         "name": "وزارة الشؤون البلدية والقروية والإسكان (أمانات وبلديات)",
-        "portal": "baladia.gov.sa",
+        "portal": "balady.gov.sa",
         "role": "إصدار تصاريح التشغيل الخاصة بمقار الأعمال"
       },
       "applies_to": [
@@ -119,7 +119,7 @@
       "official_sources": [
         {
           "name": "وزارة الشؤون البلدية والقروية والإسكان (أمانات وبلديات)",
-          "portal": "baladia.gov.sa",
+          "portal": "balady.gov.sa",
           "role": "إصدار تصاريح التشغيل البلدية"
         }
       ],
@@ -128,12 +128,12 @@
         {
           "field": "sector_specific_approvals",
           "description": "الموافقات والتفتيش القطاعي المطلوبان إلى جانب الرخصة البلدية تتفاوت وفق نوع النشاط والموقع. تحقق من المتطلبات الكاملة مع الجهة البلدية المختصة.",
-          "verify_at": "baladia.gov.sa"
+          "verify_at": "balady.gov.sa"
         },
         {
           "field": "renewal_cycle",
           "description": "تواتر وشروط تجديد الرخصة البلدية بموجب الأنظمة البلدية الحالية.",
-          "verify_at": "baladia.gov.sa"
+          "verify_at": "balady.gov.sa"
         }
       ],
       "tags": ["municipality", "operating_license", "physical_location", "baladia", "premises", "location_specific"]

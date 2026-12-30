@@ -49,10 +49,10 @@
         {
           "step_number": 5,
           "label": "Chamber of Commerce membership",
-          "description": "Complete Chamber of Commerce annual membership registration. Membership with the relevant local Chamber of Commerce is mandatory for all Saudi-registered companies and is required as part of the commercial registration process. The annual fee varies by company class (minimum SAR 800/year for Class 3).",
+          "description": "Complete Chamber of Commerce annual membership registration. Membership with the relevant local Chamber of Commerce is mandatory for all establishments in the commercial register. The subscription is free for the first three years after registration, then SAR 200 to 5,000 a year depending on capital and headcount.",
           "authority": { "id": "chamber_of_commerce", "name": "Chamber of Commerce" },
           "depends_on_step": 4,
-          "notes": "Chamber of Commerce membership is not optional — it is required for CR issuance and ongoing compliance. The annual membership fee is a mandatory recurring cost that must be factored into the company's annual budget."
+          "notes": "Budget for the annual subscription from the fourth year. See chamber_of_commerce_fee in the fees dataset."
         },
         {
           "step_number": 6,
@@ -602,8 +602,8 @@
         },
         {
           "field": "steps 4 and 6 — cma licensing framework",
-          "description": "Verify the current CMA sandbox and licensing framework for fintech and capital market activities. Confirm eligibility criteria, application process, and applicable regulations at cma.org.sa.",
-          "verify_at": "cma.org.sa"
+          "description": "Verify the current CMA sandbox and licensing framework for fintech and capital market activities. Confirm eligibility criteria, application process, and applicable regulations at cma.gov.sa.",
+          "verify_at": "cma.gov.sa"
         },
         {
           "field": "steps — commercial registration sequencing",
