@@ -1,6 +1,6 @@
 # بوابة الاستثمار — المملكة العربية السعودية
 <p align="center">
-  <img src="assets/images/repo-cover.png" alt="Invest Gate KSA Cover" width="100%">
+  <img src="assets/images/repo-cover.png" alt="بوابة الاستثمار: متطلبات الاستثمار في السعودية، مع المصدر وحالة التحقق. مشروع مستقل غير رسمي." width="100%">
 </p>
 
 ![الرخصة: MIT](https://img.shields.io/badge/License-MIT-blue.svg)

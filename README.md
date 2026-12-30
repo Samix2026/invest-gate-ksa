@@ -29,7 +29,7 @@ the server queries <!--count:datasets-->11<!--/count--> bilingual datasets → e
 with a verification status (✓ verified from an official source / ⚠ draft pending verification).
 
 <p align="center">
-  <img src="assets/images/repo-cover.png" alt="Invest Gate KSA Cover" width="100%">
+  <img src="assets/images/repo-cover.png" alt="Invest Gate KSA: investment rules in Saudi Arabia, with sources and verification status. Independent, unofficial project." width="100%">
 </p>
 
 **A bilingual, open-source knowledge infrastructure for understanding investment, company setup, licensing, and business operations in Saudi Arabia.**
