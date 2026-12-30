@@ -38,12 +38,18 @@
         "لا يستلزم الاستشار الإداري ترخيصاً مهنياً إضافياً سوى تسجيل وزارة الاستثمار والسجل التجاري.",
         "رسوم الاستشارات المدفوعة من كيان سعودي لمستشار أجنبي في الخارج تخضع لضريبة استقطاع بنسبة 20% — وهذا التزام على الكيان السعودي الدافع لا على شركة الاستشارات المسجلة في المملكة."
       ],
-      "notes": "لا يوجد حد أدنى لرأس المال محدد لنشاط الاستشارات الإدارية. المصدر: دليل المستثمر — وزارة الاستثمار، الإصدار الثاني عشر، مارس 2025، القسم 05.00.",
-      "verification_status": "verified",
+      "notes": "لا يوجد حد أدنى لرأس المال محدد لنشاط الاستشارات الإدارية. المصدر: دليل المستثمر، الطبعة الثانية عشرة، مارس 2025، القسم 05.00 (طبعة سابقة، ولم ترد المعلومة في الطبعة الثالثة عشرة، إصدار 04-2026).",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00 (approved activities for foreign investment). Activity confirmed on approved list for 100% foreign ownership. ISIC4 code 7020 matched against UN ISIC Rev.4 classification.",
-      "placeholders": [],
-      "tags": ["professional_services", "consulting", "verified", "low_regulatory", "section_m"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "لا ينشر الدليل الحالي قائمة بالأنشطة المعتمدة. تأكد أن هذا النشاط متاح بملكية أجنبية كاملة.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["professional_services", "consulting", "low_regulatory", "section_m"]
     },
     {
       "id": "it_consulting",
@@ -77,12 +83,18 @@
         "استشارات تقنية المعلومات (6202) وبرمجة الحاسوب (6201) صنفان منفصلان في ISIC4. كلاهما مفتوح لملكية أجنبية بنسبة 100% لكن قد يكون لكل منهما كود نشاط وطني سعودي مختلف.",
         "خدمات الاستشارات في أمن المعلومات تندرج ضمن استشارات تقنية المعلومات لأغراض التصنيف، لكن قد تستلزم تصاريح إضافية للأعمال الموجهة للجهات الحكومية."
       ],
-      "notes": "المصدر: دليل المستثمر — وزارة الاستثمار، الإصدار الثاني عشر، مارس 2025، القسم 05.00.",
-      "verification_status": "verified",
+      "notes": "المصدر: دليل المستثمر، الطبعة الثانية عشرة، مارس 2025، القسم 05.00 (طبعة سابقة، ولم ترد المعلومة في الطبعة الثالثة عشرة، إصدار 04-2026).",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00. Activity confirmed on approved list for 100% foreign ownership. ISIC4 code 6202 matched against UN ISIC Rev.4.",
-      "placeholders": [],
-      "tags": ["technology", "consulting", "verified", "low_regulatory", "section_j"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "لا ينشر الدليل الحالي قائمة بالأنشطة المعتمدة. تأكد أن هذا النشاط متاح بملكية أجنبية كاملة.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["technology", "consulting", "low_regulatory", "section_j"]
     },
     {
       "id": "accounting_services",
@@ -172,12 +184,18 @@
         "برمجة الحاسوب (6201) واستشارات تقنية المعلومات (6202) صنفان منفصلان. شركة تطوير المنتجات البرمجية تندرج تحت 6201؛ الشركة الاستشارية في تقنية المعلومات تندرج تحت 6202.",
         "تطوير تطبيقات الجوال ومنصات SaaS والبرامج المؤسسية جميعها مشمولة ضمن برمجة الحاسوب لأغراض التصنيف."
       ],
-      "notes": "المصدر: دليل المستثمر — وزارة الاستثمار، الإصدار الثاني عشر، مارس 2025، القسم 05.00.",
-      "verification_status": "verified",
+      "notes": "المصدر: دليل المستثمر، الطبعة الثانية عشرة، مارس 2025، القسم 05.00 (طبعة سابقة، ولم ترد المعلومة في الطبعة الثالثة عشرة، إصدار 04-2026).",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00. Activity confirmed on approved list for 100% foreign ownership. ISIC4 code 6201 matched against UN ISIC Rev.4.",
-      "placeholders": [],
-      "tags": ["technology", "software", "verified", "low_regulatory", "section_j"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "لا ينشر الدليل الحالي قائمة بالأنشطة المعتمدة. تأكد أن هذا النشاط متاح بملكية أجنبية كاملة.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["technology", "software", "low_regulatory", "section_j"]
     },
     {
       "id": "data_processing",
@@ -268,12 +286,18 @@
         "بيئة الاختبار التنظيمي لساما تتيح الاختبار دون ترخيص كامل. وهي لا تُغني عن تسجيل وزارة الاستثمار — كلاهما مطلوب.",
         "تداول العملات المشفرة والأصول الرقمية خاضع لتنظيم منفصل وقد يستلزم موافقات إضافية تتجاوز ترخيص ساما أو هيئة السوق المالية."
       ],
-      "notes": "المصدر: دليل المستثمر — وزارة الاستثمار، الإصدار الثاني عشر، مارس 2025، القسم 05.00. بيئة الاختبار التنظيمي لساما: fintech.sa.",
-      "verification_status": "verified",
+      "notes": "المصدر: دليل المستثمر، الطبعة الثانية عشرة، مارس 2025، القسم 05.00 (طبعة سابقة، ولم ترد المعلومة في الطبعة الثالثة عشرة، إصدار 04-2026). بيئة الاختبار التنظيمي لساما: fintech.sa.",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00. Activity confirmed on approved list for 100% foreign ownership. SAMA/CMA licensing requirement documented. ISIC4 code 6499 is a partial-match alignment — noted in alignment_note.",
-      "placeholders": [],
-      "tags": ["fintech", "technology", "verified", "high_regulatory", "section_k"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "لا ينشر الدليل الحالي قائمة بالأنشطة المعتمدة. تأكد أن هذا النشاط متاح بملكية أجنبية كاملة.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["fintech", "technology", "high_regulatory", "section_k"]
     },
     {
       "id": "private_clinic",
@@ -319,12 +343,18 @@
         "يجب أن يحمل الممارسون الأفراد تراخيص من وزارة الصحة أو الهيئة السعودية للتخصصات الصحية بصرف النظر عن وضع الشركة لدى وزارة الاستثمار. المؤهلات الطبية الأجنبية تخضع للتقييم من قِبَل الهيئة.",
         "المنشآت على مستوى المستشفيات لها متطلبات إضافية تتجاوز مستوى العيادات — تأكد مع وزارة الصحة من فئة المنشأة المنطبقة."
       ],
-      "notes": "المصدر: دليل المستثمر — وزارة الاستثمار، الإصدار الثاني عشر، مارس 2025، القسم 05.00.",
-      "verification_status": "verified",
+      "notes": "المصدر: دليل المستثمر، الطبعة الثانية عشرة، مارس 2025، القسم 05.00 (طبعة سابقة، ولم ترد المعلومة في الطبعة الثالثة عشرة، إصدار 04-2026).",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00. Activity confirmed on approved list for 100% foreign ownership. Dual MoH + MISA licensing requirement documented.",
-      "placeholders": [],
-      "tags": ["healthcare", "medical", "verified", "high_regulatory", "section_q"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "لا ينشر الدليل الحالي قائمة بالأنشطة المعتمدة. تأكد أن هذا النشاط متاح بملكية أجنبية كاملة.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["healthcare", "medical", "high_regulatory", "section_q"]
     },
     {
       "id": "dental_practice",
@@ -488,7 +518,7 @@
       "id": "wholesale_trade_general",
       "name": "تجارة الجملة غير المتخصصة",
       "name_alt": "Non-Specialised Wholesale Trade",
-      "short_description": "تجارة الجملة العامة لمجموعة متنوعة من البضائع. مفتوح لملكية أجنبية بنسبة 100% مع اشتراط سنوات تشغيلية سابقة خارج المملكة.",
+      "short_description": "تجارة الجملة العامة لمجموعة متنوعة من البضائع. مفتوح لملكية أجنبية بنسبة 100% بحد أدنى لرأس المال 30 مليون ريال وتواجد في 3 أسواق إقليمية أو عالمية على الأقل.",
       "classification": {
         "isic4": {
           "section": "G",
@@ -503,7 +533,7 @@
           "activity_name_en": null,
           "activity_name_ar": null,
           "on_misa_approved_list": true,
-          "alignment_note": "مؤكد في قائمة الأنشطة المعتمدة من وزارة الاستثمار. يُشترط سجل تشغيلي لمدة 2 سنة على الأقل خارج المملكة قبل التسجيل. تنطبق متطلبات نطاقات السعودة."
+          "alignment_note": "مؤكد في قائمة الأنشطة المعتمدة من وزارة الاستثمار. عند الملكية الأجنبية الكاملة: رأس مال لا يقل عن 30,000,000 ريال، وتواجد في 3 أسواق إقليمية أو عالمية على الأقل، والتزامات الاستثمار والتدريب والتوطين في القسم 5.1.3. ومع شريك سعودي (25% على الأقل): 26,666,667 ريال. تنطبق متطلبات نطاقات السعودة."
         }
       },
       "foreign_ownership_allowed": true,
@@ -513,13 +543,13 @@
       "likely_authorities": [],
       "related_license_concepts": ["misa_license", "commercial_registration", "municipality_license"],
       "common_confusions": [
-        "يُشترط حد أدنى 2 سنة من السجل التشغيلي كشركة خارج المملكة قبل تسجيل وزارة الاستثمار لتجارة الجملة. الشركة الأجنبية المؤسسة حديثاً لا تستوفي هذا الشرط.",
+        "يشترط الدليل التواجد في 3 أسواق إقليمية أو عالمية على الأقل للشركة التجارية بملكية أجنبية كاملة، ولا يذكر حداً أدنى لسنوات التشغيل.",
         "متطلبات نطاقات السعودة لشركات تجارة الجملة تستوجب أن تكون نسبة معينة من الموظفين من المواطنين السعوديين — النسبة الدقيقة تعتمد على نطاق الشركة."
       ],
-      "notes": "المصدر: دليل المستثمر — وزارة الاستثمار، الإصدار الثاني عشر، مارس 2025، القسم 05.00. كود النشاط الوطني السعودي لم يُتحقق منه بعد.",
+      "notes": "المصدر: دليل المستثمر — وزارة الاستثمار، الطبعة الثالثة عشرة، إصدار 04-2026، القسمان 5.1.1 و5.1.3. كود النشاط الوطني السعودي لم يُتحقق منه بعد.",
       "verification_status": "verified",
-      "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00. Activity confirmed on approved list for 100% foreign ownership with 2-year prior operating history condition.",
+      "last_verified": "2026-12-30",
+      "verification_method": "Reviewed MISA Investor Guide 13th Edition, 04-2026, §5.1.1 and §5.1.3. Earlier 2-year operating history condition removed: not stated in this edition.",
       "placeholders": [],
       "tags": ["trade", "wholesale", "verified", "low_regulatory", "section_g"]
     },
@@ -561,12 +591,18 @@
         "ترخيص التجارة الإلكترونية من وزارة التجارة مطلوب إضافةً إلى تسجيل وزارة الاستثمار والسجل التجاري. ترخيص وزارة التجارة يُنظم العملية التجارية الإلكترونية ذاتها.",
         "التجارة الإلكترونية العابرة للحدود (الشحن للمستهلكين السعوديين من الخارج دون كيان سعودي) نموذج مختلف. تسجيل وزارة الاستثمار ينطبق على كيان سعودي مسجل يُشغل منصة تجارة إلكترونية سعودية."
       ],
-      "notes": "المصدر: دليل المستثمر — وزارة الاستثمار، الإصدار الثاني عشر، مارس 2025، القسم 05.00. كود النشاط الوطني السعودي لم يُتحقق منه بعد.",
-      "verification_status": "verified",
+      "notes": "المصدر: دليل المستثمر، الطبعة الثانية عشرة، مارس 2025، القسم 05.00 (طبعة سابقة، ولم ترد المعلومة في الطبعة الثالثة عشرة، إصدار 04-2026). كود النشاط الوطني السعودي لم يُتحقق منه بعد.",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00. Activity confirmed on approved list for 100% foreign ownership. Ministry of Commerce e-commerce licence requirement documented.",
-      "placeholders": [],
-      "tags": ["ecommerce", "retail", "verified", "low_regulatory", "section_g"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "لا ينشر الدليل الحالي قائمة بالأنشطة المعتمدة. تأكد أن هذا النشاط متاح بملكية أجنبية كاملة.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["ecommerce", "retail", "low_regulatory", "section_g"]
     },
     {
       "id": "food_manufacturing",
@@ -909,12 +945,18 @@
         "خدمات حقول النفط (خدمات الحفر وصيانة الآبار وتوريد المعدات النفطية) فئة نشاط مستقلة لا يشملها هذا القيد.",
         "القيد ينطبق تحديداً على الاستخراج والإنتاج. الخدمات الاستشارية والهندسية للقطاع الطاقوي غير مقيدة."
       ],
-      "notes": "محجوز لأرامكو السعودية والجهات الحكومية وفق قائمة الأنشطة المستثناة في نظام الاستثمار. المصدر: دليل المستثمر — وزارة الاستثمار، الإصدار الثاني عشر، مارس 2025، القسم 05.00.",
-      "verification_status": "verified",
+      "notes": "محجوز لأرامكو السعودية والجهات الحكومية وفق قائمة الأنشطة المستثناة في نظام الاستثمار. المصدر: دليل المستثمر، الطبعة الثانية عشرة، مارس 2025، القسم 05.00 (طبعة سابقة، ولم ترد المعلومة في الطبعة الثالثة عشرة، إصدار 04-2026).",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00 (list of excluded activities). Activity confirmed as reserved for Saudi Aramco and government entities — not open to foreign investment.",
-      "placeholders": [],
-      "tags": ["extractive", "oil_gas", "restricted", "excluded", "verified", "high_regulatory", "section_b"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "لا ينشر الدليل الحالي قائمة بالأنشطة المستثناة. تأكد أن هذا النشاط ما زال مستثنى.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["extractive", "oil_gas", "restricted", "excluded", "high_regulatory", "section_b"]
     },
     {
       "id": "hajj_umrah_services",
@@ -949,18 +991,24 @@
         "الخدمات التقنية الداعمة لعمليات الحج والعمرة (المنصات الرقمية وبرامج إدارة الحشود) أيضاً لا تخضع لهذا القيد.",
         "القيد ينطبق على التقديم المباشر لبرامج رحلات الحج والعمرة، لا على المنظومة الضيافية الأوسع حول الحج."
       ],
-      "notes": "محجوز للمواطنين السعوديين وفق قائمة الأنشطة المستثناة في نظام الاستثمار. المصدر: دليل المستثمر — وزارة الاستثمار، الإصدار الثاني عشر، مارس 2025، القسم 05.00.",
-      "verification_status": "verified",
+      "notes": "محجوز للمواطنين السعوديين وفق قائمة الأنشطة المستثناة في نظام الاستثمار. المصدر: دليل المستثمر، الطبعة الثانية عشرة، مارس 2025، القسم 05.00 (طبعة سابقة، ولم ترد المعلومة في الطبعة الثالثة عشرة، إصدار 04-2026).",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00 (list of excluded activities). Activity confirmed as reserved for Saudi nationals.",
-      "placeholders": [],
-      "tags": ["hajj_umrah", "restricted", "excluded", "verified", "high_regulatory", "section_s"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "لا ينشر الدليل الحالي قائمة بالأنشطة المستثناة. تأكد أن هذا النشاط ما زال مستثنى.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["hajj_umrah", "restricted", "excluded", "high_regulatory", "section_s"]
     },
     {
       "id": "recruitment_agencies",
       "name": "أنشطة وكالات توظيف العمالة",
       "name_alt": "Activities of Employment Placement Agencies",
-      "short_description": "أنشطة وكالات توظيف العمالة المنزلية والوافدة. مقتصرة على المواطنين السعوديين — لا تُتاح للاستثمار الأجنبي.",
+      "short_description": "وكلاء الاستقدام وتأجير العمالة المنزلية. يعرضه الدليل الحالي كنشاط تسجيل له شروط خاصة، ولا يحدد حصة سعودية دنيا.",
       "classification": {
         "isic4": {
           "section": "N",
@@ -974,26 +1022,32 @@
           "activity_code": null,
           "activity_name_en": null,
           "activity_name_ar": null,
-          "on_misa_approved_list": false,
-          "alignment_note": "مستثنى من الاستثمار الأجنبي وفق قائمة الأنشطة المستثناة في نظام الاستثمار. وكالات استقدام العمالة المنزلية مقتصرة على المواطنين السعوديين."
+          "on_misa_approved_list": null,
+          "alignment_note": "وارد في القسم 5.1.1 من الدليل الحالي بشروط ودون حد أدنى للحصة السعودية. كانت النسخ السابقة من هذا المدخل تذكر أنه مقتصر على السعوديين."
         }
       },
-      "foreign_ownership_allowed": false,
-      "ownership_limit_percent": 0,
+      "foreign_ownership_allowed": true,
+      "ownership_limit_percent": null,
       "regulatory_sensitivity": "high",
       "related_sectors": ["consulting"],
       "likely_authorities": [],
       "related_license_concepts": [],
       "common_confusions": [
-        "خدمات البحث التنفيذي واستقطاب الكفاءات المهنية فئة نشاط مستقلة عن وكالات استقدام العمالة المنزلية. القيد يستهدف وكالات توظيف العمالة المنزلية تحديداً — تأكد من التصنيف المنطبق لخدمات الاستقطاب التنفيذي.",
+        "خدمات البحث التنفيذي واستقطاب الكفاءات المهنية فئة نشاط مستقلة عن وكالات استقدام العمالة المنزلية. شروط الدليل تخص وكلاء الاستقدام وتأجير العمالة المنزلية — تأكد من التصنيف المنطبق لخدمات الاستقطاب التنفيذي.",
         "خدمات الاستعانة بمصادر خارجية للموارد البشرية والعمالة المؤقتة (ISIC 7820) قد تنطوي على شروط ملكية مختلفة عن وكالات التوظيف (7810)."
       ],
-      "notes": "مقتصرة على المواطنين السعوديين وفق قائمة الأنشطة المستثناة في نظام الاستثمار. المصدر: دليل المستثمر — وزارة الاستثمار، الإصدار الثاني عشر، مارس 2025، القسم 05.00.",
-      "verification_status": "verified",
-      "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00 (list of excluded activities). Domestic worker recruitment agencies confirmed as restricted to Saudi nationals.",
-      "placeholders": [],
-      "tags": ["recruitment", "restricted", "excluded", "verified", "high_regulatory", "section_n"]
+      "notes": "الشروط في دليل المستثمر، الطبعة الثالثة عشرة، إصدار 04-2026، القسم 5.1.1: مضي مدة دنيا على إصدار السجل التجاري قبل التقديم (3 سنوات في النسخة العربية، وسنتان في الإنجليزية)، وقوائم مالية لثلاث سنوات مصدقة من السفارة السعودية، وقائمة بالجهات المتعاقد معها، وشهادة من الجهة المنظمة في بلد المنشأ بعدم صدور أحكام عمالية أو حقوقية أو تتعلق بالاتجار بالأشخاص، وإقرار بعدم إلغاء ترخيص استقدام لأي شريك خلال آخر 5 سنوات.",
+      "verification_status": "draft",
+      "last_verified": "2026-12-30",
+      "verification_method": "Reviewed MISA Investor Guide 13th Edition, 04-2026, §5.1.1, in English and Arabic. The two editions give different minimum ages for the commercial registration.",
+      "placeholders": [
+        {
+          "field": "ownership_limit_percent",
+          "description": "تأكد من الوزارة من الحد الأعلى للملكية الأجنبية، وهل المدة المطلوبة للسجل التجاري 3 سنوات (النسخة العربية) أم سنتان (الإنجليزية).",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["recruitment", "restricted", "conditional", "high_regulatory", "section_n"]
     }
   ]
 }

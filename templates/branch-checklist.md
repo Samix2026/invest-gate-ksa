@@ -41,7 +41,7 @@
 - [ ] Foreign company has a valid Commercial Registration in its home country
 - [ ] Foreign company has audited financial statements for the last fiscal year
 - [ ] Both documents are authenticated by the Saudi Embassy in the company's home country
-- [ ] Board has resolved to establish a Saudi branch (board resolution required)
+- [ ] Parent company has decided to establish a Saudi branch (a board resolution may be requested at later stages)
 
 > **Note:** Individual foreign investors cannot establish a branch. A branch is, by definition, an extension of a foreign legal entity. If you are an individual, consider the LLC or Entrepreneurial Registration paths instead.
 
@@ -51,7 +51,7 @@
 
 **Authority:** Ministry of Investment (MISA)  
 **Portal:** misa.gov.sa  
-**Timeline:** 1–10 business days (regulated sectors: longer)  
+**Timeline:** 10 working days (MISA Investor Guide 13th Edition, 04-2026, Section 3.1.1)  
 **Fee:** Determined by MISA after approval — not published in advance. Payment required within 15 business days of notification.
 
 ### Documents required
@@ -59,10 +59,10 @@
 - [ ] Completed application via MISA e-portal (branch registration type)
 - [ ] Foreign company Commercial Registration — authenticated by the Saudi Embassy
 - [ ] Audited financial statements of the foreign parent (last fiscal year) — authenticated by the Saudi Embassy
-- [ ] Articles of Association of the foreign parent company — authenticated by the Saudi Embassy
-- [ ] Board Resolution of the foreign parent authorizing establishment of the Saudi branch — notarized and authenticated by the Saudi Embassy
-- [ ] Power of Attorney appointing the branch manager in Saudi Arabia — notarized and authenticated
-- [ ] Passport of the appointed branch manager
+- [ ] Beneficial owner documents, including the Articles of Association (Section 7.03)
+- [ ] Activity-specific documents (Section 5)
+
+> The guide does not give a separate document list for branches, and does not list a board resolution, power of attorney or branch manager's passport for this step. They may be requested at other stages. See `misa-documents.md`.
 
 ### Checklist
 
@@ -103,7 +103,7 @@
 
 - [ ] Active MISA Investment Registration Certificate (IRC) — branch type
 - [ ] Ejari-registered electronic lease for branch premises
-- [ ] Board Resolution and Power of Attorney (from Step 1)
+- [ ] Board Resolution and Power of Attorney, if requested (verify with SBC)
 
 ### Checklist
 

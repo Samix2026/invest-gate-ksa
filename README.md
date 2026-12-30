@@ -1,12 +1,12 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Languages](https://img.shields.io/badge/Languages-Arabic%20%7C%20English-green.svg)
-![Health Checks](https://img.shields.io/badge/Health%20Checks-189%2F189-brightgreen.svg)<!--badge:health_checks-->
+![Health Checks](https://img.shields.io/badge/Health%20Checks-195%2F195-brightgreen.svg)<!--badge:health_checks-->
 ![Datasets](https://img.shields.io/badge/Datasets-11-blue.svg)<!--badge:datasets-->
 ![Fees](https://img.shields.io/badge/Fee%20Entries-26-blue.svg)<!--badge:fees-->
 ![Sources](https://img.shields.io/badge/Sources-17-green.svg)<!--badge:sources_total-->
 ![MCP Ready](https://img.shields.io/badge/MCP-Ready-8A2BE2.svg)
 ![AI Ready](https://img.shields.io/badge/AI-Ready-FF6B35.svg)
-![Last Updated](https://img.shields.io/badge/Updated-June%202026-orange.svg)
+![Last Updated](https://img.shields.io/badge/Updated-December%202026-orange.svg)
 
 # Invest Gate KSA
 
@@ -29,7 +29,7 @@ the server queries <!--count:datasets-->11<!--/count--> bilingual datasets → e
 with a verification status (✓ verified from an official source / ⚠ draft pending verification).
 
 <p align="center">
-  <img src="assets/images/repo-cover.png" alt="Invest Gate KSA Cover" width="100%">
+  <img src="assets/images/repo-cover.png" alt="Invest Gate KSA: investment rules in Saudi Arabia, with sources and verification status. Independent, unofficial project." width="100%">
 </p>
 
 **A bilingual, open-source knowledge infrastructure for understanding investment, company setup, licensing, and business operations in Saudi Arabia.**
@@ -127,7 +127,7 @@ for entry in fees['data']:
 
 ```
 fees  (en)  —  26 entries
-20 verified · 6 draft
+18 verified · 8 draft
 ```
 
 **Sector query, Arabic** (`--dataset sectors --lang ar --list`):
@@ -219,10 +219,10 @@ sezs  (en)  —  5 entries
 | `data/sectors` | <!--count:sectors-->16<!--/count--> investment sectors with Vision 2030 alignment |
 | `data/sources` | <!--count:sources_total-->17<!--/count--> source registry entries — <!--count:sources_verified-->5<!--/count--> verified, <!--count:sources_draft-->12<!--/count--> draft |
 | `data/source-gaps` | <!--count:source_gaps-->23<!--/count--> tracked data gaps awaiting verification |
-| `data/fees` | <!--count:fees-->26<!--/count--> fee entries — <!--count:fees_verified-->20<!--/count--> verified, <!--count:fees_draft-->6<!--/count--> draft |
-| `data/timelines` | <!--count:timelines-->12<!--/count--> processing time entries — <!--count:timelines_verified-->8<!--/count--> verified, <!--count:timelines_draft-->4<!--/count--> draft |
+| `data/fees` | <!--count:fees-->26<!--/count--> fee entries — <!--count:fees_verified-->18<!--/count--> verified, <!--count:fees_draft-->8<!--/count--> draft |
+| `data/timelines` | <!--count:timelines-->12<!--/count--> processing time entries — <!--count:timelines_verified-->6<!--/count--> verified, <!--count:timelines_draft-->6<!--/count--> draft |
 | `data/sezs` | <!--count:sezs-->5<!--/count--> Special Economic Zones (KAEC, Jazan, Ras Al-Khair, Cloud, SILZ) |
-| `data/economic-activities` | <!--count:economic_activities-->21<!--/count--> economic activities — <!--count:economic_activities_verified-->10<!--/count--> verified, <!--count:economic_activities_draft-->11<!--/count--> draft |
+| `data/economic-activities` | <!--count:economic_activities-->21<!--/count--> economic activities — <!--count:economic_activities_verified-->1<!--/count--> verified, <!--count:economic_activities_draft-->20<!--/count--> draft |
 | `data/setup-flows` | <!--count:setup_flows-->4<!--/count--> registration flows by scenario (consulting, e-commerce, manufacturing, fintech) |
 | `data/business-structures` | <!--count:business_structures-->4<!--/count--> entity types (LLC, JSC, Branch Office, Representative Office) |
 | `data/authority-relationships` | <!--count:authority_relationships-->12<!--/count--> regulatory authority relationship mappings |
@@ -233,7 +233,7 @@ sezs  (en)  —  5 entries
 | `mcp/` | FastMCP server — <!--count:mcp_tools-->10<!--/count--> query tools for Claude Desktop integration |
 | `.claude/commands/` | <!--count:commands-->6<!--/count--> slash commands for daily repository operations |
 | `prompts/` | AI system prompt (bilingual, citation rules, legal disclaimer) |
-| `scripts/` | <!--count:health_checks-->189<!--/count-->-check validation suite (JSON, schema, parity, cross-refs) |
+| `scripts/` | <!--count:health_checks-->195<!--/count-->-check validation suite (JSON, schema, parity, cross-refs) |
 | `sources/` | Citation registry — every claim source-linked |
 | `templates/` | LLC, branch, MISA document, and source-review checklists |
 | `.github/workflows/` | CI/CD — validation on every push and PR |
@@ -247,7 +247,7 @@ sezs  (en)  —  5 entries
 - Tax framework: CIT 20% (foreign), Zakat 2.5% (Saudi/GCC), VAT 15%, WHT 5–20%
 - Special Economic Zones: KAEC, Jazan, Ras Al-Khair, Cloud Computing, SILZ (5% CIT)
 - Vision 2030 sector alignment: <!--count:sectors-->16<!--/count--> sectors with official targets and supervising entities
-- Fee schedules and processing timelines — verified against official sources
+- Fee schedules and processing timelines — each entry marked verified or draft
 - 2025 regulatory updates: new CR Law (April 2025), Investment Law (August 2024)
 
 ---
@@ -256,16 +256,18 @@ sezs  (en)  —  5 entries
 
 | Phase | Progress | Status | Description |
 |---|---|---|---|
-| Phase 1 — Foundation | ██████████ | Complete | Schemas, CI/CD, <!--count:health_checks-->189<!--/count-->-check validation suite |
+| Phase 1 — Foundation | ██████████ | Complete | Schemas, CI/CD, <!--count:health_checks-->195<!--/count-->-check validation suite |
 | Phase 2 — Knowledge Base | ████████░░ | Active | <!--count:datasets-->11<!--/count--> datasets, bilingual guides, SEZs, V2030 |
 | Phase 3 — AI Workflows | ██████████ | Complete | System prompt, <!--count:mcp_tools-->10<!--/count--> MCP tools |
 | Phase 4 — MCP Integration | ██████████ | Complete | Claude Desktop ready (stdio) |
 | Phase 5 — Product Layer | ██████░░░░ | Active | Interactive system map published on GitHub Pages |
 
-**Repository snapshot (2026-06-14):**
-- ✅ Verified against official sources: MISA registration, CR (MoC), Chamber of Commerce, ZATCA (CIT + VAT + WHT), GOSI, Qiwa, Muqeem, SEZs (ECZA + Official Gazette Jan 2026), Vision 2030 KPIs
-- ⚠️ Draft — pending official confirmation: RHQ registration fees, SILZ tax details
-- 📋 Next: verify remaining draft activities, RHQ fees, and SILZ details
+**Repository snapshot (2026-12-30):**
+- ✅ Updated to the MISA Investor Guide 13th Edition, 04-2026: registration documents, conditions by activity, post-registration services, MISA fees and processing times
+- ✅ Also verified against official sources (June 2026 review): CR (MoC), Chamber of Commerce, ZATCA (CIT + VAT + WHT), GOSI, Qiwa, Muqeem, SEZs (ECZA + Official Gazette Jan 2026), Vision 2030 KPIs
+- ⚠️ Moved to draft: activity entries that relied on the approved and excluded lists in the 12th Edition, because the 13th Edition publishes no such lists; entrepreneurial fees and the RHQ and entrepreneurial timelines, because their sources are commercial
+- ⚠️ Still draft: RHQ registration fees, SILZ tax details
+- 📋 Next: confirm the excluded activities list, the recruitment conditions and RHQ fees with MISA; re-review the non-MISA sources
 
 See [roadmap.md](roadmap.md) for the full task breakdown.
 
@@ -311,7 +313,7 @@ This project grows through the knowledge of people with direct, documented exper
 
 **What we need most:**
 - Verified fee amounts from official sources (especially RHQ, SILZ)
-- Verification of the <!--count:economic_activities_draft-->11<!--/count--> draft economic activity entries
+- Verification of the <!--count:economic_activities_draft-->20<!--/count--> draft economic activity entries
 - Additional investor scenarios and checklist coverage
 - Corrections to any outdated information
 
@@ -325,7 +327,7 @@ Every piece of content must cite an official source. See [CONTRIBUTING.md](CONTR
 python3 scripts/check.py
 ```
 
-Runs <!--count:health_checks-->189<!--/count--> checks: required files, JSON validity, schema validation, alias integrity, cross-reference integrity, bilingual parity. Exits `0` on full pass.
+Runs <!--count:health_checks-->195<!--/count--> checks: required files, JSON validity, schema validation, alias integrity, cross-reference integrity, bilingual parity. Exits `0` on full pass.
 
 ---
 
