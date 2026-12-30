@@ -65,9 +65,9 @@ Entries that have not been independently verified against a live official source
 
 ```json
 {
-  "id": "rhq_license_year1_fee",
-  "_verification_warning": "⚠️ Unverified — confirm at: https://investsaudi.sa/en/rhq",
-  "_note": "Fee structure reported by commercial sources as SAR 10,000 year 1 ..."
+  "id": "gosi_employer_registration_fee",
+  "_verification_warning": "⚠️ Unverified — confirm at: <official source>",
+  "_note": "Why the entry is still a draft ..."
 }
 ```
 

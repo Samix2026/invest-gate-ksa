@@ -48,7 +48,7 @@ Before starting, confirm eligibility for the standard MISA path:
 - [ ] Fee paid within 15 business days of notification
 - [ ] **Investment Registration Certificate (IRC) issued and active**
 
-> **Common mistake:** Assuming the MISA registration fee is zero or fixed. The fee is activity-specific and communicated after approval. Budget for this before applying.  
+> **Common mistake:** Assuming the MISA registration fee is zero or fixed. MISA sets the fee on approval and notifies the applicant. Budget for this before applying.  
 > **Tip:** The IRC is activity-specific. If the business adds activities later, notify MISA — an amendment may be required.  
 > See: `data/fees.en.json` — entry `misa_investment_registration_fee`
 

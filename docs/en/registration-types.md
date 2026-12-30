@@ -32,16 +32,16 @@ Key characteristics:
 - Requires an established foreign company with financial statements for the last fiscal year (the guide states no minimum company age)
 - A single registration covers multiple sectors (since Investment Law 2024)
 - A MISA investment registration is a prerequisite to commercial registration for foreign investors
-- Registration fee determined by MISA post-approval — amount varies by activity type and is not published in advance
+- Registration fee determined by MISA upon approval and payable within 15 business days of notification
 
 > **⚠️ Important — Who qualifies for standard registration:**
 > Standard MISA Investment Registration requires a copy of the commercial registration of the applicant's foreign establishment, authenticated by the Saudi Embassy, plus audited financial statements for the last fiscal year.
 >
-> **Foreign individuals without an established foreign company do NOT qualify for standard registration.**
+> **Standard registration is for companies and other legal entities, and for individuals who hold Saudi Premium Residency (documents waived). Foreign individuals without an established foreign company do NOT qualify for it.** This follows from the documents the guide requires; the guide lists no other standard route for individuals.
 >
-> Eligible applicants: foreign companies (with last-fiscal-year financial statements), Premium Residency holders (documents waived), GCC nationals.
+> The guide covers two separate cases: GCC nationals, and individuals resident in the Kingdom applying under the entrepreneurial category with a support letter (Section 5.1.2).
 >
-> Source: MISA Investor Guide 13th Edition, 04-2026, Section 3.1.1
+> Source: MISA Investor Guide 13th Edition, 04-2026, Sections 3.1.1 and 5.1.2
 
 For the full setup sequence, see [docs/en/company-setup-overview.md](./company-setup-overview.md).
 
@@ -59,8 +59,6 @@ The RHQ program was launched in 2021 and allows multinational companies to estab
 - By end of year 1: minimum 15 full-time employees
 - Including: minimum 3 senior executives with prior experience at the group's global or regional headquarters
 
-**Fees:** Fee structure not confirmed from official government source. Multiple commercial sources cite SAR 10,000 for year 1 and SAR 2,000/year from year 2, but these amounts have not been verified in the MISA Investor Guide 13th Edition, 04-2026 or on the investsaudi.sa portal. Verify directly via the MISA e-portal before budgeting.
-
 **Timeline:** Application submitted online via MISA portal. Processing: 5–10 working days. Mandatory activities must commence within 6 months of licensing.
 
 **Key benefits:**
@@ -68,7 +66,7 @@ The RHQ program was launched in 2021 and allows multinational companies to estab
 - Exempt from Saudization (Nitaqat) for RHQ-specific functions
 - Government contract eligibility requires active RHQ license (mandatory since January 2024)
 
-> **[PLACEHOLDER]** Verify current RHQ fee schedule, eligibility requirements, and approved activity list directly at [investsaudi.sa](https://investsaudi.sa) or via the MISA e-portal.
+> **[PLACEHOLDER]** Verify current RHQ eligibility requirements and approved activity list directly at [investsaudi.sa](https://investsaudi.sa) or via the MISA e-portal.
 
 ---
 
@@ -98,17 +96,9 @@ The Entrepreneurial License is a MISA pathway for foreign entrepreneurs and inno
 - Passport copies of all founders and shareholders
 - If founders hold Saudi Iqama: NOC from current sponsor (Chamber-attested)
 
-**Fees:**
-
-| Period | Annual Fee |
-|--------|-----------|
-| Years 1–3 | SAR 2,000/year (waiver of SAR 60,000 standard fee) |
-| Years 4–5 | SAR 12,000/year |
-| Year 6+ | SAR 62,000/year (standard MISA fee applies) |
-
 **Timeline:** 5–7 business days, per commercial sources.
 
-> **Unconfirmed:** the fee amounts and timeline above come from commercial sources. The MISA Investor Guide 13th Edition, 04-2026 (§5.1.2) says MISA sets the fee and publishes no amount, and gives no separate timeline. It requires a support letter or project accreditation from a Saudi university or accredited incubator; check with MISA whether other supporters listed above are accepted.
+> **Unconfirmed:** the timeline above comes from commercial sources. The MISA Investor Guide 13th Edition, 04-2026 (§5.1.2) gives no separate timeline. It requires a support letter or project accreditation from a Saudi university or accredited incubator; check with MISA whether other supporters listed above are accepted.
 
 **Key benefits:**
 - No minimum capital for most sectors

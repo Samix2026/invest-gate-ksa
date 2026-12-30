@@ -95,15 +95,7 @@ This document outlines the planned development phases for the Invest Gate KSA kn
 
 ## Open Issues — Help Wanted
 
-The following data gaps are tracked as GitHub Issues and need community help:
-
-| Priority | Issue | Dataset | How to help |
-|---|---|---|---|
-| 🔴 High | [RHQ fee schedule](https://github.com/Samix2026/invest-gate-ksa/issues/2) | fees | Verify from MISA official source |
-| 🔴 High | [SILZ tax incentives](https://github.com/Samix2026/invest-gate-ksa/issues/3) | sezs | Verify from ECZA official source |
-| 🔴 High | [SEZ qualifying activities](https://github.com/Samix2026/invest-gate-ksa/issues/4) | sezs | Document from ecza.gov.sa |
-| 🔴 High | [MISA fee amounts by activity](https://github.com/Samix2026/invest-gate-ksa/issues/5) | fees | Obtain from MISA e-portal |
-| 🔴 High | [Foreign individual pathway](https://github.com/Samix2026/invest-gate-ksa/issues/6) | structures | Confirm from MISA Investment Law 2024 regs |
+Open data gaps are recorded in [`data/source-gaps.en.json`](data/source-gaps.en.json). MISA fee amounts are out of scope: the MISA Investor Guide publishes none, so this repository does not list any.
 
 See [all open issues →](https://github.com/Samix2026/invest-gate-ksa/issues)
 

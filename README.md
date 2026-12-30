@@ -1,8 +1,8 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Languages](https://img.shields.io/badge/Languages-Arabic%20%7C%20English-green.svg)
-![Health Checks](https://img.shields.io/badge/Health%20Checks-195%2F195-brightgreen.svg)<!--badge:health_checks-->
+![Health Checks](https://img.shields.io/badge/Health%20Checks-196%2F196-brightgreen.svg)<!--badge:health_checks-->
 ![Datasets](https://img.shields.io/badge/Datasets-11-blue.svg)<!--badge:datasets-->
-![Fees](https://img.shields.io/badge/Fee%20Entries-26-blue.svg)<!--badge:fees-->
+![Fees](https://img.shields.io/badge/Fee%20Entries-22-blue.svg)<!--badge:fees-->
 ![Sources](https://img.shields.io/badge/Sources-17-green.svg)<!--badge:sources_total-->
 ![MCP Ready](https://img.shields.io/badge/MCP-Ready-8A2BE2.svg)
 ![AI Ready](https://img.shields.io/badge/AI-Ready-FF6B35.svg)
@@ -126,8 +126,8 @@ for entry in fees['data']:
 **Fee schedule query** (`--dataset fees --lang en --list`) currently returns:
 
 ```
-fees  (en)  —  26 entries
-18 verified · 8 draft
+fees  (en)  —  22 entries
+18 verified · 4 draft
 ```
 
 **Sector query, Arabic** (`--dataset sectors --lang ar --list`):
@@ -200,7 +200,7 @@ sezs  (en)  —  5 entries
 
 **For researchers:**
 - Structured, bilingual, source-linked regulatory dataset
-- Tracks data gaps explicitly — <!--count:source_gaps-->23<!--/count--> source gaps documented
+- Tracks data gaps explicitly — <!--count:source_gaps-->20<!--/count--> source gaps documented
 - Versioned via Git with full change history
 
 **For AI/LLM builders:**
@@ -218,8 +218,8 @@ sezs  (en)  —  5 entries
 | `data/` | <!--count:datasets-->11<!--/count--> structured bilingual JSON datasets (EN + AR) |
 | `data/sectors` | <!--count:sectors-->16<!--/count--> investment sectors with Vision 2030 alignment |
 | `data/sources` | <!--count:sources_total-->17<!--/count--> source registry entries — <!--count:sources_verified-->5<!--/count--> verified, <!--count:sources_draft-->12<!--/count--> draft |
-| `data/source-gaps` | <!--count:source_gaps-->23<!--/count--> tracked data gaps awaiting verification |
-| `data/fees` | <!--count:fees-->26<!--/count--> fee entries — <!--count:fees_verified-->18<!--/count--> verified, <!--count:fees_draft-->8<!--/count--> draft |
+| `data/source-gaps` | <!--count:source_gaps-->20<!--/count--> tracked data gaps awaiting verification |
+| `data/fees` | <!--count:fees-->22<!--/count--> fee entries — <!--count:fees_verified-->18<!--/count--> verified, <!--count:fees_draft-->4<!--/count--> draft |
 | `data/timelines` | <!--count:timelines-->12<!--/count--> processing time entries — <!--count:timelines_verified-->6<!--/count--> verified, <!--count:timelines_draft-->6<!--/count--> draft |
 | `data/sezs` | <!--count:sezs-->5<!--/count--> Special Economic Zones (KAEC, Jazan, Ras Al-Khair, Cloud, SILZ) |
 | `data/economic-activities` | <!--count:economic_activities-->21<!--/count--> economic activities — <!--count:economic_activities_verified-->1<!--/count--> verified, <!--count:economic_activities_draft-->20<!--/count--> draft |
@@ -233,7 +233,7 @@ sezs  (en)  —  5 entries
 | `mcp/` | FastMCP server — <!--count:mcp_tools-->10<!--/count--> query tools for Claude Desktop integration |
 | `.claude/commands/` | <!--count:commands-->6<!--/count--> slash commands for daily repository operations |
 | `prompts/` | AI system prompt (bilingual, citation rules, legal disclaimer) |
-| `scripts/` | <!--count:health_checks-->195<!--/count-->-check validation suite (JSON, schema, parity, cross-refs) |
+| `scripts/` | <!--count:health_checks-->196<!--/count-->-check validation suite (JSON, schema, parity, cross-refs) |
 | `sources/` | Citation registry — every claim source-linked |
 | `templates/` | LLC, branch, MISA document, and source-review checklists |
 | `.github/workflows/` | CI/CD — validation on every push and PR |
@@ -256,18 +256,20 @@ sezs  (en)  —  5 entries
 
 | Phase | Progress | Status | Description |
 |---|---|---|---|
-| Phase 1 — Foundation | ██████████ | Complete | Schemas, CI/CD, <!--count:health_checks-->195<!--/count-->-check validation suite |
+| Phase 1 — Foundation | ██████████ | Complete | Schemas, CI/CD, <!--count:health_checks-->196<!--/count-->-check validation suite |
 | Phase 2 — Knowledge Base | ████████░░ | Active | <!--count:datasets-->11<!--/count--> datasets, bilingual guides, SEZs, V2030 |
 | Phase 3 — AI Workflows | ██████████ | Complete | System prompt, <!--count:mcp_tools-->10<!--/count--> MCP tools |
 | Phase 4 — MCP Integration | ██████████ | Complete | Claude Desktop ready (stdio) |
 | Phase 5 — Product Layer | ██████░░░░ | Active | Interactive system map published on GitHub Pages |
 
 **Repository snapshot (2026-12-30):**
-- ✅ Updated to the MISA Investor Guide 13th Edition, 04-2026: registration documents, conditions by activity, post-registration services, MISA fees and processing times
+- ✅ Updated to the MISA Investor Guide 13th Edition, 04-2026: registration documents, conditions by activity, post-registration services and processing times
 - ✅ Also verified against official sources (June 2026 review): CR (MoC), Chamber of Commerce, ZATCA (CIT + VAT + WHT), GOSI, Qiwa, Muqeem, SEZs (ECZA + Official Gazette Jan 2026), Vision 2030 KPIs
-- ⚠️ Moved to draft: activity entries that relied on the approved and excluded lists in the 12th Edition, because the 13th Edition publishes no such lists; entrepreneurial fees and the RHQ and entrepreneurial timelines, because their sources are commercial
-- ⚠️ Still draft: RHQ registration fees, SILZ tax details
-- 📋 Next: confirm the excluded activities list, the recruitment conditions and RHQ fees with MISA; re-review the non-MISA sources
+- ⚠️ Moved to draft: activity entries that relied on the approved and excluded lists in the 12th Edition, because the 13th Edition publishes no such lists; the RHQ and entrepreneurial timelines, because their sources are commercial
+- ➖ Out of scope: MISA fee amounts. The guide publishes none, so amounts taken from commercial sources were removed
+- ✅ Individual investors: standard registration is for legal entities and Premium Residency holders, per the documents the guide requires
+- ⚠️ Still draft: SILZ tax details
+- 📋 Next: confirm the excluded activities list and the recruitment conditions with MISA; re-review the non-MISA sources
 
 See [roadmap.md](roadmap.md) for the full task breakdown.
 
@@ -312,7 +314,7 @@ Every data entry carries an explicit verification status: **verified** (confirme
 This project grows through the knowledge of people with direct, documented experience. We welcome contributions from consultants, lawyers, researchers, investors, and developers.
 
 **What we need most:**
-- Verified fee amounts from official sources (especially RHQ, SILZ)
+- Verified fee amounts from official sources (other than MISA fees, which the guide does not publish)
 - Verification of the <!--count:economic_activities_draft-->20<!--/count--> draft economic activity entries
 - Additional investor scenarios and checklist coverage
 - Corrections to any outdated information
@@ -327,7 +329,7 @@ Every piece of content must cite an official source. See [CONTRIBUTING.md](CONTR
 python3 scripts/check.py
 ```
 
-Runs <!--count:health_checks-->195<!--/count--> checks: required files, JSON validity, schema validation, alias integrity, cross-reference integrity, bilingual parity. Exits `0` on full pass.
+Runs <!--count:health_checks-->196<!--/count--> checks: required files, JSON validity, schema validation, alias integrity, cross-reference integrity, bilingual parity. Exits `0` on full pass.
 
 ---
 

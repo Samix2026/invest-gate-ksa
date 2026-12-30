@@ -523,8 +523,8 @@ def get_investor_path(params: GetInvestorPathInput) -> str:
                     "label": "المسار ج — قطاع مبتكر أو تقني + دعم من حاضنة أو رأسمال مغامر معتمد",
                     "applicable_if": "نشاط مبتكر أو يعتمد التقنية + خطاب دعم من جهة معتمدة لدى وزارة الاستثمار",
                     "sequence": "تسجيل ريادي — السجل التجاري — الغرفة التجارية — ZATCA — GOSI — قوى — مقيم",
-                    "note": "يستلزم خطاب دعم من جهة معتمدة. تحدد الوزارة الرسم عند الموافقة، ولا ينشر الدليل مبلغاً. غير متاح للأعمال التقليدية.",
-                    "source": "دليل المستثمر — وزارة الاستثمار، الطبعة الثالثة عشرة، إصدار 04-2026، القسم 3.1.1",
+                    "note": "يستلزم خطاب دعم من جهة معتمدة. غير متاح للأعمال التقليدية.",
+                    "source": "دليل المستثمر — وزارة الاستثمار، الطبعة الثالثة عشرة، إصدار 04-2026، القسم 5.1.2",
                 },
                 "path_d": {
                     "label": "لا ينطبق أي من المسارات السابقة",
@@ -534,7 +534,7 @@ def get_investor_path(params: GetInvestorPathInput) -> str:
                         "(2) التقديم للإقامة المميزة إذا توفرت الشروط، "
                         "(3) إذا كان النشاط مبتكراً والحصول على دعم من حاضنة أعمال معتمدة."
                     ),
-                    "note": "فجوة موثقة. راجع source-gaps/foreign_individual_no_company_pathway.",
+                    "note": "التسجيل القياسي للشركات والكيانات الاعتبارية ولحاملي الإقامة المميزة. لا يذكر الدليل مساراً قياسياً آخر للأفراد.",
                 },
             }
             sector_note = (
@@ -569,8 +569,8 @@ def get_investor_path(params: GetInvestorPathInput) -> str:
                     "label": "Path C — Innovative/tech sector + VC or incubator backing",
                     "applicable_if": "Business is innovative/tech-enabled and investor has support letter from MISA-recognized entity",
                     "sequence": "Entrepreneurial Registration → CR → Chamber of Commerce → ZATCA → GOSI → Qiwa → Muqeem",
-                    "note": "Requires support letter from MISA-recognized entity. MISA sets the fee on approval; the guide publishes no amount. Not available for traditional businesses.",
-                    "source": "MISA Investor Guide 13th Edition, 04-2026, §3.1.1",
+                    "note": "Requires support letter from MISA-recognized entity. Not available for traditional businesses.",
+                    "source": "MISA Investor Guide 13th Edition, 04-2026, §5.1.2",
                 },
                 "path_d": {
                     "label": "Path D — None of the above apply",
@@ -581,7 +581,7 @@ def get_investor_path(params: GetInvestorPathInput) -> str:
                         "(3) If the business is innovative and you can secure incubator/VC backing, "
                         "consider Entrepreneurial Registration."
                     ),
-                    "note": "This is a documented limitation. See source-gaps/foreign_individual_no_company_pathway.",
+                    "note": "Standard registration is for legal entities and Premium Residency holders. The guide lists no other standard route for individuals.",
                 },
             }
             sector_note = (
