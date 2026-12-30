@@ -29,7 +29,7 @@ All entries below are **draft** status unless otherwise indicated. Verify curren
 The standard investment registration (formerly "MISA License") is the foundational pathway for most foreign investors establishing an operating company in Saudi Arabia. It is processed via the MISA portal and authorizes the investor to establish a Saudi legal entity for the approved activities.
 
 Key characteristics:
-- Requires an established foreign parent company (typically 1+ year of operation)
+- Requires an established foreign company with financial statements for the last fiscal year (the guide states no minimum company age)
 - A single registration covers multiple sectors (since Investment Law 2024)
 - A MISA investment registration is a prerequisite to commercial registration for foreign investors
 - Registration fee determined by MISA post-approval — amount varies by activity type and is not published in advance
@@ -39,9 +39,9 @@ Key characteristics:
 >
 > **Foreign individuals without an established foreign company do NOT qualify for standard registration.**
 >
-> Eligible applicants: foreign companies (established 1+ year), Premium Residency holders (documents waived), GCC nationals.
+> Eligible applicants: foreign companies (with last-fiscal-year financial statements), Premium Residency holders (documents waived), GCC nationals.
 >
-> Source: MISA Investor Guide 12th Edition, Section 3.1.1 (March 2025)
+> Source: MISA Investor Guide 13th Edition, 04-2026, Section 3.1.1
 
 For the full setup sequence, see [docs/en/company-setup-overview.md](./company-setup-overview.md).
 
@@ -59,7 +59,7 @@ The RHQ program was launched in 2021 and allows multinational companies to estab
 - By end of year 1: minimum 15 full-time employees
 - Including: minimum 3 senior executives with prior experience at the group's global or regional headquarters
 
-**Fees:** Fee structure not confirmed from official government source. Multiple commercial sources cite SAR 10,000 for year 1 and SAR 2,000/year from year 2, but these amounts have not been verified in the MISA Investor Guide 12th Ed. (July 2025) or on the investsaudi.sa portal. Verify directly via the MISA e-portal before budgeting.
+**Fees:** Fee structure not confirmed from official government source. Multiple commercial sources cite SAR 10,000 for year 1 and SAR 2,000/year from year 2, but these amounts have not been verified in the MISA Investor Guide 13th Edition, 04-2026 or on the investsaudi.sa portal. Verify directly via the MISA e-portal before budgeting.
 
 **Timeline:** Application submitted online via MISA portal. Processing: 5–10 working days. Mandatory activities must commence within 6 months of licensing.
 
@@ -106,7 +106,9 @@ The Entrepreneurial License is a MISA pathway for foreign entrepreneurs and inno
 | Years 4–5 | SAR 12,000/year |
 | Year 6+ | SAR 62,000/year (standard MISA fee applies) |
 
-**Timeline:** 5–7 business days after complete documentation is submitted.
+**Timeline:** 5–7 business days, per commercial sources.
+
+> **Unconfirmed:** the fee amounts and timeline above come from commercial sources. The MISA Investor Guide 13th Edition, 04-2026 (§5.1.2) says MISA sets the fee and publishes no amount, and gives no separate timeline. It requires a support letter or project accreditation from a Saudi university or accredited incubator; check with MISA whether other supporters listed above are accepted.
 
 **Key benefits:**
 - No minimum capital for most sectors
@@ -133,7 +135,7 @@ This entry is recorded as a source gap only. See `data/source-gaps.en.json` (id:
 
 | Type | Parent Company Required | Min Capital | Direct Revenue in KSA | Nitaqat |
 |---|---|---|---|---|
-| Standard Investment Registration | Yes (typically 1+ year) | Varies by sector | Yes | Yes |
+| Standard Investment Registration | Yes (last-fiscal-year statements) | Varies by sector | Yes | Yes |
 | RHQ License | Yes (2+ countries outside KSA) | None specified | No — management functions only | Exempt for RHQ functions |
 | Entrepreneurial License | No | None (most sectors) | Yes | Yes |
 | Temporary Registration | Unconfirmed | Unconfirmed | Unconfirmed | Unconfirmed |

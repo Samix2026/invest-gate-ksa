@@ -17,7 +17,7 @@ related:
 
 All information below is sourced from the `business-structures` dataset entries. All entries are **draft** status — not yet independently verified against live official sources. Verify every point at misa.gov.sa and mc.gov.sa before proceeding.
 
-> **2025 Regulatory Update:** Saudi Arabia replaced the Foreign Investment License system with a streamlined Investment Registration process under the new Investment Law (Royal Decree M/19, 2024) and its Implementing Regulations (Ministerial Decision 1086, February 2025). A single registration now covers multiple sectors — activity-specific licenses are no longer required per activity. Source: MISA Investor Guide, 12th Edition (2025).
+> **2025 Regulatory Update:** Saudi Arabia replaced the Foreign Investment License system with a streamlined Investment Registration process under the new Investment Law (Royal Decree M/19, 2024) and its Implementing Regulations (Ministerial Decision 1086, February 2025). A single registration now covers multiple sectors — activity-specific licenses are no longer required per activity. Source: MISA Investor Guide 13th Edition, 04-2026.
 
 > **April 2025 CR Law Update:** The Companies Law was amended effective April 2025. Key changes: (1) Annual renewal replaced by an annual data verification cycle and fee payment — CR is no longer time-limited. (2) A single CR now covers all business activities and branches. (3) A 5-year grace period to April 2030 applies to companies with CRs issued under the prior law. (4) Auto-cancellation period for inactive CRs extended from 30 days to 1 year. Source: Ministry of Commerce (mc.gov.sa). Verify current requirements at mc.gov.sa.
 
@@ -48,9 +48,9 @@ All information below is sourced from the `business-structures` dataset entries.
 > **\* Foreign individual without established foreign company — standard registration not available.** Three options:
 > (1) **Entrepreneurial Registration** — if the business is innovative/tech-enabled and the investor holds a support letter from a MISA-recognized incubator, accelerator, or VC.
 > (2) **Obtain Saudi Premium Residency** — holders are exempt from the commercial registration and financial statement requirements per §3.1.1.
-> (3) **Establish a foreign company first** — minimum 1 year of operation with authenticated commercial registration and audited financials required before applying for standard MISA registration.
+> (3) **Establish a foreign company first** — authenticated commercial registration and last-fiscal-year financial statements are required before applying for standard MISA registration.
 >
-> Source: MISA Investor Guide 12th Edition, March 2025, Section 3.1.1.
+> Source: MISA Investor Guide 13th Edition, 04-2026, Sections 3.1.1 and 5.1.2.
 
 ---
 

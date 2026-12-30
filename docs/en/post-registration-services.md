@@ -1,7 +1,7 @@
 # Post-Registration Services — Ministry of Investment (MISA)
 
-> **Source:** MISA Investor Guide, 12th Edition, March 2025
-> **Verification date:** 2026-05-20
+> **Source:** MISA Investor Guide 13th Edition, 04-2026
+> **Verification date:** 2026-12-30
 > **Status:** Verified against official source
 > **Verify at:** misa.gov.sa / investsaudi.sa
 
@@ -18,26 +18,27 @@ After completing investment registration, MISA offers value-added programs and s
 The Miza Program is a free, value-added services platform under the National Investment Strategy. It connects investors — both local and foreign — with private sector business service providers via a regulated electronic portal.
 
 **Who can use it:** Local and foreign investors  
-**Cost:** Free (SAR 0 — confirmed)  
+**Cost:** Free  
+**Processing:** 5 working days  
 **Access:** MISA electronic portal — investsaudi.sa  
-**Source:** MISA Investor Guide 12th Edition, §3.3.2
+**Source:** MISA Investor Guide 13th Edition, 04-2026, §3.3.2
 
 ### 12 Service Portfolios
 
-| # | Portfolio | What it covers |
-|---|-----------|----------------|
-| 1 | Communication and Events | Event management, investor communications, networking facilitation |
-| 2 | Talent Solutions | Recruitment support, HR advisory, workforce planning |
-| 3 | Market Entry Support | Business development assistance, market access guidance |
-| 4 | Legal, Tax, and Compliance Services | Legal advisory, tax consultation, regulatory compliance |
-| 5 | Market Analysis | Sector research, market intelligence, competitive analysis |
-| 6 | Real Estate Services | Commercial property sourcing, lease advisory |
-| 7 | Financial and Accounting Services | CFO services, accounting, financial reporting |
-| 8 | Digital and Technology Services | IT infrastructure, digital transformation, tech advisory |
-| 9 | Ongoing Investor Support | Post-establishment advisory and investor aftercare |
-| 10 | Concierge and Logistics Services | Travel coordination, logistics, executive support |
-| 11 | Marketing and Public Relations | Brand strategy, PR advisory, media relations |
-| 12 | Investor Alignment | Matchmaking with partners, investors, and government entities |
+| # | Portfolio |
+|---|-----------|
+| 1 | Financial and Accounting |
+| 2 | Legal, Tax and Compliance |
+| 3 | Business Support |
+| 4 | Information and Communication Technology |
+| 5 | Concierge and Logistics |
+| 6 | Marketing and Public Relations |
+| 7 | Market Analysis |
+| 8 | Human Capital |
+| 9 | Quality Education |
+| 10 | Networking and Events |
+| 11 | Insurance |
+| 12 | Real Estate |
 
 ---
 
@@ -47,9 +48,9 @@ The Strategic Investor Program is a premium support package for national and for
 
 **Who qualifies:** Strategic companies with national or foreign presence, companies registered in prominent government programs, and companies not yet registered in the Kingdom that meet eligibility criteria  
 **Cost:** Determined post-classification (may be zero for some classifications)  
-**Processing:** 5 working days after complete application submission  
+**Processing:** 10 working days  
 **Access:** investsaudi.sa — Strategic Investor Program portal  
-**Source:** MISA Investor Guide 12th Edition, §3.3.1
+**Source:** MISA Investor Guide 13th Edition, 04-2026, §3.3.1
 
 ### Key Benefits
 
@@ -78,30 +79,37 @@ The fee is determined by MISA upon classification approval and is not published 
 
 ---
 
-## Standard Post-Registration Services (No Fee)
+## Standard Post-Registration Services
 
-The following MISA post-registration services are confirmed at SAR 0 (per the Investor Guide 12th Edition):
+Fees and processing times per the MISA Investor Guide 13th Edition, 04-2026, Section 3.2:
 
-| Service | Processing time | Fee |
-|---------|----------------|-----|
-| Annual Registration Update | 5 working days | SAR 0 |
-| Amendment of Ownership | 5 working days | SAR 0 |
-| Activity Amendment | 5 working days | SAR 0 |
-| Property Ownership Approval | 5 working days | SAR 0 |
-| Establishment Data Update | 5 working days | SAR 0 |
-| Registration Cancellation | 2 working days | SAR 0 |
+| Service | Section | Processing time | Fee |
+|---------|---------|----------------|-----|
+| Annual Registration Update | 3.2.1 | 5 working days | Set by MISA on approval; pay within 15 business days of notice, or the registration is void |
+| Annual Update of Property Ownership Registration (non-Saudi companies) | 3.2.2 | Immediate | None |
+| Merge Investment Registers | 3.2.3 | 5 working days | None |
+| Amendment of Ownership, including conversion to a 100% Saudi company | 3.2.4 | 5 working days | None |
+| Amendment of Property Ownership Registration (non-Saudi companies) | 3.2.5 | 5 working days | None |
+| Amendment of Economic Activities | 3.2.6 | Immediate for available activities; 5 working days for restricted activities or entrepreneurial registration | None |
+| Updating Facility Information: name, legal entity, location, capital increase | 3.2.7 | Immediate | None |
+| Updating Facility Information: capital reduction, partner nationality, contact officer | 3.2.7 | 5 working days | None |
+| Registration Cancellation | 3.2.8 | 2 working days | None |
+| Cancellation of Property Ownership Registration (non-Saudi companies) | 3.2.9 | Immediate | None |
+
+After an ownership amendment, update the commercial registration within 30 days. After a merger, update it within 60 days. Otherwise MISA may restore the previous data.
 
 ---
 
 ## One-Stop-Shop Centers
 
-MISA operates integrated investor service centers in three cities:
+Section 6.2 of the guide lists one-stop service centers in four cities:
 
 - **Riyadh**
 - **Jeddah**
-- **Dammam**
+- **Al Khobar**
+- **Al Madinah Al Munawwarah**
 
-Services available at these centers include government departments from:
+Section 4 covers services from:
 
 - Ministry of Justice
 - Ministry of Human Resources and Social Development (HRSD)
@@ -115,8 +123,8 @@ These centers allow investors to complete multiple government procedures in a si
 
 ## Official Source
 
-MISA Investor Guide, 12th Edition, March 2025  
-misa.gov.sa/app/uploads/2025/03/Investor-Guide.pdf
+MISA Investor Guide 13th Edition, 04-2026  
+misa.gov.sa/app/uploads/2026/11/Investor_Guide_13_04_EN.pdf
 
 ---
 

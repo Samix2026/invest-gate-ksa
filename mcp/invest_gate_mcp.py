@@ -502,35 +502,35 @@ def get_investor_path(params: GetInvestorPathInput) -> str:
                 "⚠️ تنبيه جوهري: المستثمر الفردي الأجنبي الذي لا تتوفر لديه شركة أجنبية قائمة "
                 "(سجل تجاري + قوائم مالية معتمدة من السفارة السعودية) لا يستطيع التسجيل في وزارة "
                 "الاستثمار عبر المسار الأساسي. "
-                "المصدر: دليل المستثمر — وزارة الاستثمار، الطبعة الثانية عشرة، مارس 2025، القسم 3.1.1."
+                "المصدر: دليل المستثمر — وزارة الاستثمار، الطبعة الثالثة عشرة، إصدار 04-2026، القسم 3.1.1."
             )
             paths: Dict[str, Any] = {
                 "path_a": {
-                    "label": "المسار أ — لديه شركة أجنبية قائمة (سنة أو أكثر)",
+                    "label": "المسار أ — لديه شركة أجنبية قائمة",
                     "applicable_if": "شركة أجنبية بسجل تجاري وقوائم مالية مدققة معتمدة من السفارة السعودية",
                     "sequence": "تسجيل الاستثمار القياسي — السجل التجاري — الغرفة التجارية — ZATCA — GOSI — قوى — مقيم",
-                    "note": "يجب أن تكون الشركة قائمة منذ سنة على الأقل مع سجل تجاري وقوائم مالية مدققة معتمدة.",
-                    "source": "دليل المستثمر — وزارة الاستثمار، الطبعة الثانية عشرة، مارس 2025، القسم 3.1.1",
+                    "note": "يلزم سجل تجاري وقوائم مالية لآخر سنة مالية، معتمدة من السفارة السعودية. لا يذكر الدليل حداً أدنى لعمر الشركة.",
+                    "source": "دليل المستثمر — وزارة الاستثمار، الطبعة الثالثة عشرة، إصدار 04-2026، القسم 3.1.1",
                 },
                 "path_b": {
                     "label": "المسار ب — حامل الإقامة المميزة",
                     "applicable_if": "يحمل المستثمر إقامة مميزة سعودية",
                     "sequence": "تسجيل الاستثمار القياسي (إعفاء من الوثائق) — السجل التجاري — الغرفة التجارية — ZATCA — GOSI — قوى — مقيم",
                     "note": "حاملو الإقامة المميزة معفيون من تقديم السجل التجاري والقوائم المالية وفق القسم 3.1.1.",
-                    "source": "دليل المستثمر — وزارة الاستثمار، الطبعة الثانية عشرة، مارس 2025، القسم 3.1.1",
+                    "source": "دليل المستثمر — وزارة الاستثمار، الطبعة الثالثة عشرة، إصدار 04-2026، القسم 3.1.1",
                 },
                 "path_c": {
                     "label": "المسار ج — قطاع مبتكر أو تقني + دعم من حاضنة أو رأسمال مغامر معتمد",
                     "applicable_if": "نشاط مبتكر أو يعتمد التقنية + خطاب دعم من جهة معتمدة لدى وزارة الاستثمار",
                     "sequence": "تسجيل ريادي — السجل التجاري — الغرفة التجارية — ZATCA — GOSI — قوى — مقيم",
-                    "note": "يستلزم خطاب دعم من جهة معتمدة. الرسم: 2,000 ريال سعودي/سنوياً (السنوات 1–3). غير متاح للأعمال التقليدية.",
-                    "source": "دليل المستثمر — وزارة الاستثمار، الطبعة الثانية عشرة، مارس 2025، القسم 3.1.1",
+                    "note": "يستلزم خطاب دعم من جهة معتمدة. تحدد الوزارة الرسم عند الموافقة، ولا ينشر الدليل مبلغاً. غير متاح للأعمال التقليدية.",
+                    "source": "دليل المستثمر — وزارة الاستثمار، الطبعة الثالثة عشرة، إصدار 04-2026، القسم 3.1.1",
                 },
                 "path_d": {
                     "label": "لا ينطبق أي من المسارات السابقة",
                     "guidance": (
                         "لا يتوفر مسار مباشر حالياً عبر وزارة الاستثمار. "
-                        "الخيارات المتاحة: (1) تأسيس شركة خارج المملكة والانتظار سنة كاملة قبل التقديم، "
+                        "الخيارات المتاحة: (1) تأسيس شركة خارج المملكة والتقديم عند توفر قوائم مالية معتمدة لآخر سنة مالية، "
                         "(2) التقديم للإقامة المميزة إذا توفرت الشروط، "
                         "(3) إذا كان النشاط مبتكراً والحصول على دعم من حاضنة أعمال معتمدة."
                     ),
@@ -546,37 +546,37 @@ def get_investor_path(params: GetInvestorPathInput) -> str:
                 "⚠️ IMPORTANT: Standard MISA Investment Registration requires (1) commercial "
                 "registration of the applicant's foreign establishment authenticated by the Saudi "
                 "Embassy, and (2) audited financial statements for the last fiscal year. "
-                "Foreign individuals WITHOUT an established foreign company (minimum 1 year of "
-                "operation) do NOT qualify for standard registration. "
-                "Source: MISA Investor Guide 12th Edition, March 2025, §3.1.1."
+                "Foreign individuals WITHOUT an established foreign company "
+                "do NOT qualify for standard registration. "
+                "Source: MISA Investor Guide 13th Edition, 04-2026, §3.1.1."
             )
             paths = {
                 "path_a": {
-                    "label": "Path A — Has established foreign company (1+ year)",
+                    "label": "Path A — Has established foreign company",
                     "applicable_if": "Foreign company with CR and audited financials authenticated by Saudi Embassy",
                     "sequence": "Standard Investment Registration → CR → Chamber of Commerce → ZATCA → GOSI → Qiwa → Muqeem",
-                    "note": "Company must have been established for at least 1 year with CR and audited financials authenticated by the Saudi Embassy.",
-                    "source": "MISA Investor Guide 12th Edition, March 2025, §3.1.1",
+                    "note": "Requires CR and last-fiscal-year financial statements authenticated by the Saudi Embassy. The guide states no minimum company age.",
+                    "source": "MISA Investor Guide 13th Edition, 04-2026, §3.1.1",
                 },
                 "path_b": {
                     "label": "Path B — Premium Residency holder",
                     "applicable_if": "Investor holds Saudi Premium Residency",
                     "sequence": "Standard Investment Registration (documents waived) → CR → Chamber of Commerce → ZATCA → GOSI → Qiwa → Muqeem",
                     "note": "Premium Residency holders are exempt from submitting CR and financial statements per MISA Investor Guide §3.1.1.",
-                    "source": "MISA Investor Guide 12th Edition, March 2025, §3.1.1",
+                    "source": "MISA Investor Guide 13th Edition, 04-2026, §3.1.1",
                 },
                 "path_c": {
                     "label": "Path C — Innovative/tech sector + VC or incubator backing",
                     "applicable_if": "Business is innovative/tech-enabled and investor has support letter from MISA-recognized entity",
                     "sequence": "Entrepreneurial Registration → CR → Chamber of Commerce → ZATCA → GOSI → Qiwa → Muqeem",
-                    "note": "Requires support letter from MISA-recognized entity. Fee: SAR 2,000/year (years 1-3). Not available for traditional businesses.",
-                    "source": "MISA Investor Guide 12th Edition, March 2025, §3.1.1",
+                    "note": "Requires support letter from MISA-recognized entity. MISA sets the fee on approval; the guide publishes no amount. Not available for traditional businesses.",
+                    "source": "MISA Investor Guide 13th Edition, 04-2026, §3.1.1",
                 },
                 "path_d": {
                     "label": "Path D — None of the above apply",
                     "guidance": (
                         "No direct MISA pathway currently available. "
-                        "Options: (1) Establish a foreign company and wait 1 full year before applying. "
+                        "Options: (1) Establish a foreign company and apply once it has authenticated last-fiscal-year financial statements. "
                         "(2) Apply for Saudi Premium Residency if eligible. "
                         "(3) If the business is innovative and you can secure incubator/VC backing, "
                         "consider Entrepreneurial Registration."

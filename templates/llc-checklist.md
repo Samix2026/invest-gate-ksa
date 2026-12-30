@@ -13,7 +13,7 @@ Use this checklist sequentially. Each step must be complete before the next step
 
 Before starting, confirm eligibility for the standard MISA path:
 
-- [ ] Applicant has an established foreign company (minimum 1 year of operation)
+- [ ] Applicant has an established foreign company
 - [ ] Foreign company has a valid Commercial Registration (CR) in its home country
 - [ ] Foreign company has audited financial statements for the last fiscal year
 - [ ] Both documents are authenticated by the Saudi Embassy in the company's home country
@@ -28,7 +28,7 @@ Before starting, confirm eligibility for the standard MISA path:
 
 **Authority:** Ministry of Investment (MISA)  
 **Portal:** misa.gov.sa  
-**Timeline:** 1–10 business days (simple cases: 1 day; regulated sectors: longer)  
+**Timeline:** 10 working days (MISA Investor Guide 13th Edition, 04-2026, Section 3.1.1)  
 **Fee:** Determined by MISA after approval and notified to applicant — not published in advance. Payment required within 15 business days of notification.
 
 ### Documents required
@@ -36,10 +36,10 @@ Before starting, confirm eligibility for the standard MISA path:
 - [ ] Completed application via MISA e-portal
 - [ ] Foreign company Commercial Registration — authenticated by the Saudi Embassy in the company's home country
 - [ ] Audited financial statements (last fiscal year) — authenticated by the Saudi Embassy
-- [ ] Articles of Association of the foreign parent company — authenticated by the Saudi Embassy
-- [ ] Board Resolution authorizing the Saudi investment — notarized and authenticated by the Saudi Embassy
-- [ ] Power of Attorney for the authorized representative in Saudi Arabia — notarized and authenticated
-- [ ] Passport of the authorized representative
+- [ ] Beneficial owner documents, including the Articles of Association (Section 7.03)
+- [ ] Activity-specific documents (Section 5)
+
+> The guide does not list a board resolution, power of attorney or representative's passport for this step. They may be requested at other stages. See `misa-documents.md`.
 
 ### Checklist
 
@@ -266,7 +266,7 @@ Before starting, confirm eligibility for the standard MISA path:
 
 | Stage | Common Mistake |
 |-------|---------------|
-| MISA eligibility | Applying without an established foreign company (minimum 1 year) |
+| MISA eligibility | Applying without an established foreign company that has last-fiscal-year financial statements |
 | MISA fee | Assuming the fee is zero or a fixed amount — it is determined after approval |
 | Electronic lease | Using a paper tenancy contract instead of an Ejari-registered electronic lease |
 | Branch CR | Attempting to obtain a separate branch CR — branch CRs were abolished in April 2025 |

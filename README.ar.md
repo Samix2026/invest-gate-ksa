@@ -5,13 +5,13 @@
 
 ![الرخصة: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![اللغات](https://img.shields.io/badge/Languages-Arabic%20%7C%20English-green.svg)
-![فحوصات الصحة](https://img.shields.io/badge/Health%20Checks-189%2F189-brightgreen.svg)<!--badge:health_checks-->
+![فحوصات الصحة](https://img.shields.io/badge/Health%20Checks-195%2F195-brightgreen.svg)<!--badge:health_checks-->
 ![مجموعات البيانات](https://img.shields.io/badge/Datasets-11-blue.svg)<!--badge:datasets-->
 ![ادخالات الرسوم](https://img.shields.io/badge/Fee%20Entries-26-blue.svg)<!--badge:fees-->
 ![المصادر](https://img.shields.io/badge/Sources-17-green.svg)<!--badge:sources_total-->
 ![جاهز للـ MCP](https://img.shields.io/badge/MCP-Ready-8A2BE2.svg)
 ![جاهز للذكاء الاصطناعي](https://img.shields.io/badge/AI-Ready-FF6B35.svg)
-![اخر تحديث](https://img.shields.io/badge/Updated-June%202026-orange.svg)
+![اخر تحديث](https://img.shields.io/badge/Updated-December%202026-orange.svg)
 
 ## المعمارية
 
@@ -128,7 +128,7 @@ for entry in fees['data']:
 
 ```
 fees  (en)  —  26 entries
-20 verified · 6 draft
+18 verified · 8 draft
 ```
 
 **استعلام القطاعات بالعربية** (`--dataset sectors --lang ar --list`):
@@ -220,10 +220,10 @@ sezs  (en)  —  5 entries
 | `data/sectors` | <!--count:sectors-->16<!--/count--> قطاع استثماري مع توافق رؤية 2030 |
 | `data/sources` | <!--count:sources_total-->17<!--/count--> ادخال مصدر — <!--count:sources_verified-->5<!--/count--> موثقة و<!--count:sources_draft-->12<!--/count--> مسودة |
 | `data/source-gaps` | <!--count:source_gaps-->23<!--/count--> فجوة بيانات متتبعة في انتظار التحقق |
-| `data/fees` | <!--count:fees-->26<!--/count--> ادخال رسوم — <!--count:fees_verified-->20<!--/count--> موثقة و<!--count:fees_draft-->6<!--/count--> مسودة |
-| `data/timelines` | <!--count:timelines-->12<!--/count--> ادخال مدة زمنية — <!--count:timelines_verified-->8<!--/count--> موثقة و<!--count:timelines_draft-->4<!--/count--> مسودة |
+| `data/fees` | <!--count:fees-->26<!--/count--> ادخال رسوم — <!--count:fees_verified-->18<!--/count--> موثقة و<!--count:fees_draft-->8<!--/count--> مسودة |
+| `data/timelines` | <!--count:timelines-->12<!--/count--> ادخال مدة زمنية — <!--count:timelines_verified-->6<!--/count--> موثقة و<!--count:timelines_draft-->6<!--/count--> مسودة |
 | `data/sezs` | <!--count:sezs-->5<!--/count--> مناطق اقتصادية خاصة (KAEC، جازان، راس الخير، السحابية، SILZ) |
-| `data/economic-activities` | <!--count:economic_activities-->21<!--/count--> نشاطا اقتصاديا — <!--count:economic_activities_verified-->10<!--/count--> موثقة و<!--count:economic_activities_draft-->11<!--/count--> مسودة |
+| `data/economic-activities` | <!--count:economic_activities-->21<!--/count--> نشاطا اقتصاديا — <!--count:economic_activities_verified-->1<!--/count--> موثقة و<!--count:economic_activities_draft-->20<!--/count--> مسودة |
 | `data/setup-flows` | <!--count:setup_flows-->4<!--/count--> مسارات تسجيل حسب السيناريو (استشارات، تجارة الكترونية، تصنيع، تقنية مالية) |
 | `data/business-structures` | <!--count:business_structures-->4<!--/count--> انواع كيانات قانونية (ذ.م.م، شركة مساهمة، فرع، مكتب تمثيل) |
 | `data/authority-relationships` | <!--count:authority_relationships-->12<!--/count--> خريطة علاقات بين الجهات التنظيمية |
@@ -234,7 +234,7 @@ sezs  (en)  —  5 entries
 | `mcp/` | خادم FastMCP — <!--count:mcp_tools-->10<!--/count--> ادوات استعلام لتكامل Claude Desktop |
 | `.claude/commands/` | <!--count:commands-->6<!--/count--> اوامر slash للعمليات اليومية على المستودع |
 | `prompts/` | موجه نظام الذكاء الاصطناعي (ثنائي اللغة، قواعد الاستشهاد، اخلاء المسؤولية) |
-| `scripts/` | مجموعة فحص <!--count:health_checks-->189<!--/count--> نقطة (JSON، المخططات، التكافؤ، المراجع المتقاطعة) |
+| `scripts/` | مجموعة فحص <!--count:health_checks-->195<!--/count--> نقطة (JSON، المخططات، التكافؤ، المراجع المتقاطعة) |
 | `sources/` | سجل الاستشهادات — كل ادعاء مرتبط بمصدره |
 | `templates/` | قوائم مراجعة للشركة ذات المسؤولية المحدودة والفرع ووثائق MISA والتحقق من المصادر |
 | `.github/workflows/` | CI/CD — التحقق عند كل push وطلب دمج |
@@ -248,7 +248,7 @@ sezs  (en)  —  5 entries
 - الاطار الضريبي: ضريبة دخل شركات 20% (اجانب)، زكاة 2.5% (سعوديون/خليجيون)، ضريبة قيمة مضافة 15%، استقطاع 5–20%
 - المناطق الاقتصادية الخاصة: KAEC، جازان، راس الخير، الحوسبة السحابية، SILZ (ضريبة دخل 5%)
 - توافق قطاعات رؤية 2030: <!--count:sectors-->16<!--/count--> قطاعا باهداف رسمية وجهات اشراف محددة
-- جداول الرسوم والمدد الزمنية — موثقة من مصادر رسمية
+- جداول الرسوم والمدد الزمنية — لكل مدخل حالة: موثق أو مسودة
 - التحديثات التنظيمية لعام 2025: نظام السجل التجاري الجديد (ابريل 2025)، نظام الاستثمار (اغسطس 2024)
 
 ---
@@ -257,16 +257,18 @@ sezs  (en)  —  5 entries
 
 | المرحلة | التقدم | الحالة | الوصف |
 |---|---|---|---|
-| المرحلة 1 — الاساس | ██████████ | مكتملة | الهيكل، المخططات، مجموعة <!--count:health_checks-->189<!--/count--> فحص |
+| المرحلة 1 — الاساس | ██████████ | مكتملة | الهيكل، المخططات، مجموعة <!--count:health_checks-->195<!--/count--> فحص |
 | المرحلة 2 — قاعدة المعرفة | ████████░░ | جارية | <!--count:datasets-->11<!--/count--> مجموعة بيانات، ادلة ثنائية اللغة، مناطق SEZ، رؤية 2030 |
 | المرحلة 3 — سير عمل الذكاء | ██████████ | مكتملة | موجه نظام الذكاء الاصطناعي، <!--count:mcp_tools-->10<!--/count--> ادوات MCP |
 | المرحلة 4 — تكامل MCP | ██████████ | مكتملة | جاهز لـ Claude Desktop |
 | المرحلة 5 — طبقة المنتج | ██████░░░░ | جارية | خريطة النظام التفاعلية منشورة عبر GitHub Pages |
 
-**لقطة حالة المستودع (2026-06-14):**
-- ✅ موثق من مصادر رسمية: تسجيل MISA، السجل التجاري، الغرفة التجارية، ZATCA، GOSI، قوى، مقيم، SEZs (ECZA + الجريدة الرسمية يناير 2026)، مؤشرات رؤية 2030
-- ⚠️ مسودة — يحتاج تاكيدا رسميا: رسوم تسجيل RHQ، تفاصيل SILZ الضريبية
-- 📋 التالي: توثيق الانشطة المسودة ورسوم RHQ وتفاصيل SILZ
+**لقطة حالة المستودع (2026-12-30):**
+- ✅ محدث وفق دليل المستثمر، الطبعة الثالثة عشرة، إصدار 04-2026: مستندات التسجيل، وشروط الأنشطة، وخدمات ما بعد التسجيل، ورسوم وزارة الاستثمار ومددها
+- ✅ موثق أيضا من مصادر رسمية (مراجعة يونيو 2026): السجل التجاري، الغرفة التجارية، ZATCA، GOSI، قوى، مقيم، SEZs (ECZA + الجريدة الرسمية يناير 2026)، مؤشرات رؤية 2030
+- ⚠️ أعيدت إلى مسودة: الأنشطة التي اعتمدت على قوائم الطبعة الثانية عشرة، لأن الطبعة الثالثة عشرة لا تنشر هذه القوائم، ورسوم المسار الريادي ومدد المسار الريادي والمقر الإقليمي، لأن مصادرها تجارية
+- ⚠️ ما زالت مسودة: رسوم تسجيل RHQ، وتفاصيل SILZ الضريبية
+- 📋 التالي: التأكد من وزارة الاستثمار من قائمة الأنشطة المستثناة وشروط الاستقدام ورسوم RHQ، وإعادة مراجعة بقية المصادر
 
 راجع [roadmap.md](roadmap.md) للخطة الكاملة.
 
@@ -284,7 +286,7 @@ sezs  (en)  —  5 entries
 
 **ما نحتاجه اكثر ما يكون الان:**
 - مبالغ رسوم موثقة من مصادر رسمية (خاصة RHQ وSILZ)
-- التحقق من <!--count:economic_activities_draft-->11<!--/count--> ادخال نشاط اقتصادي ما زال في حالة مسودة
+- التحقق من <!--count:economic_activities_draft-->20<!--/count--> ادخال نشاط اقتصادي ما زال في حالة مسودة
 - توسيع سيناريوهات المستثمرين وقوائم المراجعة
 - تصحيحات لاي معلومات متقادمة
 
@@ -298,7 +300,7 @@ sezs  (en)  —  5 entries
 python3 scripts/check.py
 ```
 
-يشغل <!--count:health_checks-->189<!--/count--> فحصا: الملفات المطلوبة، صحة JSON، التحقق من المخططات، سلامة الاسماء البديلة، سلامة المراجع المتقاطعة، التكافؤ الثنائي. يخرج بالرمز `0` عند النجاح الكامل.
+يشغل <!--count:health_checks-->195<!--/count--> فحصا: الملفات المطلوبة، صحة JSON، التحقق من المخططات، سلامة الاسماء البديلة، سلامة المراجع المتقاطعة، التكافؤ الثنائي. يخرج بالرمز `0` عند النجاح الكامل.
 
 ---
 

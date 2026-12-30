@@ -1,163 +1,95 @@
 # MISA Registration Document Requirements
 
-> **Disclaimer:** This document is for general educational purposes only. It is not legal, financial, or regulatory advice. Document requirements change. Always verify the current document checklist directly with MISA at [misa.gov.sa](https://misa.gov.sa) before submitting an application.
+[العربية](./misa-documents.ar.md)
 
-**Source:** MISA Investor Guide, 12th Edition, Section 3.1.1 (March/July 2025)  
-**Portal:** misa.gov.sa
+> **Disclaimer:** This document is for general educational purposes only. It is not legal, financial, or regulatory advice, and it is not an official MISA publication. Always verify the current checklist with MISA at [misa.gov.sa](https://misa.gov.sa) before submitting an application.
 
----
-
-## Overview
-
-MISA offers multiple registration pathways for foreign investors. The required documents differ significantly by pathway. Identify your applicable pathway before preparing documents.
-
-| Pathway | Who It Is For |
-|---------|--------------|
-| Standard Investment Registration | Foreign companies (established 1+ year) establishing a Saudi entity |
-| Branch Registration | Foreign companies establishing a Saudi branch (not a new local entity) |
-| GCC National Registration | Citizens of GCC member states |
-| Premium Residency Pathway | Holders of Saudi Premium Residency |
-| Entrepreneurial Registration | Foreign individuals without an established foreign company — must be innovative/tech-enabled |
+**Source:** MISA Investor Guide, 13th Edition, issue 04-2026 ([EN](https://misa.gov.sa/app/uploads/2026/11/Investor_Guide_13_04_EN.pdf) · [AR](https://misa.gov.sa/app/uploads/2026/11/Investor_Guide_13_04_AR.pdf)), Sections 3.1.1, 5.1.1, 5.1.2 and 7.03; [MISA FAQ (AR)](https://misa.gov.sa/ar/frequently-asked-questions/)  
+**Last reviewed:** 30 December 2026  
+**Status:** Draft. Pending line-by-line check against the PDF.
 
 ---
 
-## Pathway 1 — Standard Investment Registration (Foreign Company)
+## 1. Standard investment registration (Section 3.1.1)
 
-**Eligible:** A foreign company that has been established for at least 1 year, with a valid CR and audited financial statements in its home country.
+| # | Document | Attestation stated in the guide |
+|---|----------|---------------------------------|
+| 1 | Commercial registration of the foreign partner | Saudi Embassy |
+| 2 | Commercial registration of the parent company, if its nationality differs from the applicant's | Saudi Embassy (per the FAQ) |
+| 3 | Financial statements of the foreign company for the last fiscal year | Saudi Embassy |
+| 4 | ID copy of a partner who is a GCC national, if not registered in Absher | Not stated |
+| 5 | Activity-specific documents (see part 3) | Depends on the activity |
 
-**Documents authenticated by the Saudi Embassy** means the document has been notarized in the home country AND then stamped/authenticated by the Saudi Embassy in that country. Notarization alone is not sufficient.
+- **Processing time:** 10 working days.
+- **Fee:** set by the Ministry on approval. Pay within 15 business days of notice, or the registration is void.
+- **Premium (Special) Residency holders:** exempt from the commercial registration, GCC ID and financial statement items.
+- **Company age:** the section does not state a minimum age. It asks for last-fiscal-year financial statements.
+- **Translation:** the FAQ says documents submitted to MISA do not need translation. Other authorities may ask for it.
+- **Apostille:** the guide names Saudi Embassy attestation only. If your country issues apostilles, confirm with MISA before you apply.
 
-| Document | Authentication Required | Notes |
-|----------|------------------------|-------|
-| Application form | None — submitted via MISA e-portal | Complete all required fields online at misa.gov.sa |
-| Foreign company Commercial Registration (CR) | Yes — Saudi Embassy authentication | Must be current and valid in the home country |
-| Audited financial statements (last fiscal year) | Yes — Saudi Embassy authentication | Prepared by a licensed auditor in the home country |
-| Articles of Association of the foreign parent | Yes — Saudi Embassy authentication | Full articles; translated to Arabic where required by MISA |
-| Board Resolution authorizing the Saudi investment | Yes — notarized + Saudi Embassy authentication | Resolution must specifically authorize the Saudi investment and name any authorized representative |
-| Power of Attorney for the authorized representative in Saudi Arabia | Yes — notarized + Saudi Embassy authentication | Names and empowers the individual who will act on behalf of the company in Saudi Arabia |
-| Passport of the authorized representative | Copy only — no authentication required | Must be valid |
+## 2. Beneficial owner disclosure (Section 7.03)
 
-> **GCC member states:** Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, UAE. Citizens of these states follow a different pathway (see Pathway 3 below).
+Required with the application. A beneficial owner is a natural person who directly or indirectly owns 25% or more. If there is none, it is the person with effective control, then the manager or a board member.
 
-### Common Issues
+- [ ] Organizational structure showing the beneficial owner
+- [ ] Articles of Association showing ownership
+- [ ] Commercial registrations, if an owner is a legal entity
+- [ ] Passport copy of the natural person (non-residents only)
+- [ ] Proof of the natural person's source of funds
+- [ ] Saudi commercial registration, if the foreign owner is an investment fund
 
-- Document is authenticated by the home country's foreign ministry but not by the Saudi Embassy — this is insufficient
-- Audited financials are for a fiscal year more than 12 months old — MISA may require updated statements
-- Board Resolution is generic or does not specifically reference the Saudi investment
-- Authorized representative is named in the Power of Attorney but the PoA has expired
+> **Verify:** the guide gives the deadline for reporting changes as 15 days in one place and 15 working days in its FAQ. Plan for the shorter one.
 
----
+## 3. Extra conditions by activity (Section 5.1.1)
 
-## Pathway 2 — Branch Registration (Foreign Company Branch)
+| Activity | Minimum capital (SAR) | Minimum Saudi share | Other condition |
+|----------|-----------------------|---------------------|-----------------|
+| Commercial, 100% foreign | 30,000,000 | None | Presence in at least 3 regional or global markets, plus the commitments in Section 5.1.3 |
+| Commercial, with a Saudi partner | 26,666,667 | 25% | None listed |
+| Communications | Not listed | 40% | None listed |
+| Supportive communications | Not listed | 30% | None listed |
+| Professional, with a Saudi partner | Not listed | 25% | Both partners licensed in the same field; a non-professional partner holds 30% at most |
+| Engineering consulting, 100% foreign | Not listed | None | Presence in 4 countries and at least 10 years of experience |
+| Recruitment agents and domestic worker rental | Not listed | Not listed | Minimum age of the commercial registration (2 years in the English edition, 3 in the Arabic edition: confirm with MISA); 3 years of attested financial statements; list of contracted entities; home-country regulator certificate; partners' declaration |
+| Legal activity | See guide | See guide | Detailed conditions: read Section 5.1.1 directly |
 
-**Eligible:** Foreign companies establishing a branch in Saudi Arabia (not incorporating a new local entity). The branch is not a separate legal entity — the parent bears full liability.
+> **Gap:** the guide does not say which documents prove presence in several markets or countries. Ask MISA before you apply.
 
-| Document | Authentication Required | Notes |
-|----------|------------------------|-------|
-| Application form | None — submitted via MISA e-portal | Select "branch registration" type |
-| Foreign company Commercial Registration (CR) | Yes — Saudi Embassy authentication | Parent company's home country CR |
-| Audited financial statements of parent (last fiscal year) | Yes — Saudi Embassy authentication | Prepared by licensed auditor in home country |
-| Articles of Association of the foreign parent | Yes — Saudi Embassy authentication | Full articles of the parent company |
-| Board Resolution authorizing the Saudi branch | Yes — notarized + Saudi Embassy authentication | Must specifically authorize establishment of a Saudi branch |
-| Power of Attorney appointing the branch manager in Saudi Arabia | Yes — notarized + Saudi Embassy authentication | Empowers the named individual to manage the Saudi branch |
-| Passport of the appointed branch manager | Copy only | Must be valid |
+## 4. Special categories (Section 5.1.2)
 
-> **April 2025 note:** Under Royal Decree M/83, a single national CR now covers the branch and all activities. No separate branch CR is issued. See `docs/en/commercial-registration.md`.
+| Category | Documents |
+|----------|-----------|
+| Entrepreneurial establishment | Attested foreign commercial registration (and the parent's, if its nationality differs); GCC ID if applicable; support letter or project accreditation from a Saudi university or accredited incubator. Individuals residing in the Kingdom: employer no-objection letter and residence permit copy |
+| Temporary registration for a government contract | Government letter or signed contract showing the term; foreign commercial registration (and the parent's, if its nationality differs) |
+| Scientific and technical office | Power of attorney to the Saudi agent or distributor; foreign commercial registration (and the parent's, if its nationality differs) |
+| Economic and technical liaison office | Decision from the relevant government body; attested foreign commercial registration (and the parent's, if its nationality differs) |
+| Regional headquarters | Two valid commercial registrations of two different entities, attested by the Saudi Embassy; audited financial statements for the latest fiscal year |
 
----
+## 5. LLC or branch
 
-## Pathway 3 — GCC National Registration
+Section 3.1.1 gives one document list and does not separate an LLC from a branch. For the steps after registration, see [`llc-checklist.md`](./llc-checklist.md) and [`branch-checklist.md`](./branch-checklist.md).
 
-**Eligible:** Citizens of Bahrain, Kuwait, Oman, Qatar, or the UAE. Saudi nationals are not foreign investors and do not use the MISA pathway.
+## 6. GCC nationals
 
-**GCC nationals register directly with the Ministry of Commerce** and do not require a MISA investment registration for most activities. The standard LLC or business formation documents for the Ministry of Commerce apply.
+The FAQ says GCC citizens, and companies wholly owned by them, are treated as Saudi investors and apply through the Ministry of Commerce. If a foreign investor holds any share in the ownership structure, this treatment does not apply.
 
-| Document | Authentication Required | Notes |
-|----------|------------------------|-------|
-| GCC national identity card or passport | Copy only | Must clearly show GCC nationality |
-| Applicable Ministry of Commerce documents | Per MC requirements | See Saudi Business Center: saudibc.gov.sa |
+## 7. Not listed for standard registration
 
-> **Verify with MISA and the Ministry of Commerce** whether your specific activity or sector requires MISA involvement for GCC nationals. Some regulated sectors may have different requirements.
+Earlier versions of this file listed the items below. Section 3.1.1 of the 13th Edition does not. Banks, the Ministry of Commerce or MISA may still ask for them.
 
----
-
-## Pathway 4 — Saudi Premium Residency Pathway
-
-**Eligible:** Holders of Saudi Premium Residency (Iqama Mumayyaz) investing in their personal capacity.
-
-**Document waiver:** Saudi Premium Residency holders are **exempt from the standard MISA authentication requirements**. The Premium Residency certificate substitutes for the foreign company CR and audited financials requirement.
-
-| Document | Authentication Required | Notes |
-|----------|------------------------|-------|
-| Application form | None — submitted via MISA e-portal | |
-| Saudi Premium Residency certificate | None — issued by Saudi government | Must be valid and active |
-| Passport | Copy only | |
-
-> **Verify with MISA** the full current document list for Premium Residency applicants at misa.gov.sa. Requirements may be updated.
+- Board resolution authorizing the investment
+- Power of attorney for the representative
+- Passport copy of the authorized representative
+- Business plan (entrepreneurial path)
 
 ---
 
-## Pathway 5 — Entrepreneurial Registration
+## What changed in this version
 
-**Eligible:** Foreign individuals without an established foreign company who are establishing an innovative, tech-enabled, or Vision 2030-aligned business in Saudi Arabia. This pathway is **not available** for standard services companies or traditional microbusinesses.
-
-| Document | Authentication Required | Notes |
-|----------|------------------------|-------|
-| Application form | None — submitted via MISA e-portal | Select "entrepreneurial registration" type |
-| Support letter from MISA-recognized incubator, accelerator, or VC | None — issued by the supporting organization | The supporting organization must be recognized by MISA; verify the list at misa.gov.sa |
-| Business plan | None | Must demonstrate the innovative, tech-enabled, or Vision 2030-aligned nature of the business |
-| Passport of the applicant | Copy only | Must be valid |
-
-> **Key restriction:** The Entrepreneurial Registration applies only to innovative/tech-enabled/high-growth businesses aligned with Vision 2030 sectors (FinTech, HealthTech, AI, renewable energy, tourism, healthcare, etc.). Standard IT services, consulting, or traditional microbusiness activities do not qualify.  
-> See: `docs/en/registration-types.md` — Entrepreneurial Registration section.
-
-**Fee structure (Entrepreneurial path):**
-
-| Period | Fee |
-|--------|-----|
-| Years 1–3 | SAR 2,000/year (waiver of standard fee) |
-| Years 4–5 | SAR 12,000/year |
-| Year 6+ | SAR 62,000/year (standard rate applies) |
-
-> Source: Wamda/Tawaref 2024, TASC 2025. Cross-reference: `data/fees.en.json` — entries `entrepreneurial_license_fee_y1_3` and `entrepreneurial_license_fee_y4_5`.
-
----
-
-## Authentication Process — How It Works
-
-For documents requiring Saudi Embassy authentication:
-
-| Step | Action |
-|------|--------|
-| 1 | Obtain the original document in the home country |
-| 2 | Have the document notarized by a notary public in the home country |
-| 3 | Have the notarized document authenticated by the home country's Ministry of Foreign Affairs (or equivalent) |
-| 4 | Submit the document to the Saudi Embassy in the home country for Embassy authentication stamp |
-| 5 | Translate to Arabic if required (confirm with MISA whether certified translation is needed) |
-
-> Processing time and fees for Saudi Embassy authentication vary by country. Contact the Saudi Embassy in the parent company's home country directly to confirm current requirements and processing times.
-
----
-
-## After MISA Approval — What Comes Next
-
-| Step | Action | Notes |
-|------|--------|-------|
-| 1 | Pay MISA fee | Within 15 business days of fee notification — failure voids the registration |
-| 2 | Receive Investment Registration Certificate (IRC) | Active IRC is the prerequisite for Commercial Registration |
-| 3 | Proceed to Commercial Registration | Via Saudi Business Center: saudibc.gov.sa |
-| 4 | Annual Registration Update | Required each year under Investment Law Executive Regulations (Ministerial Decision 1086, February 2025) |
-
-> See the full setup sequence: `docs/en/company-setup-overview.md`  
-> For LLC formation: `templates/llc-checklist.md`  
-> For branch formation: `templates/branch-checklist.md`
-
----
-
-## Official Sources
-
-| Authority | URL |
-|-----------|-----|
-| Ministry of Investment (MISA) | [misa.gov.sa](https://www.misa.gov.sa) |
-| InvestSaudi portal | [investsaudi.sa](https://www.investsaudi.sa) |
-| Saudi Business Center (post-MISA) | [saudibc.gov.sa](https://www.saudibc.gov.sa) |
+| Topic | Before (12th Edition) | Now (13th Edition, 04-2026) |
+|-------|-----------------------|-----------------------------|
+| Company age | At least 1 year | No minimum age stated; last-fiscal-year statements required |
+| Articles of Association | Attested, for every application | Listed under beneficial owner disclosure |
+| Board resolution and power of attorney | Required | Not listed for standard registration |
+| Entrepreneurial fees | Amounts from secondary sources | Removed; the guide publishes no amount |
+| Activity conditions and special categories | Not covered | Added |

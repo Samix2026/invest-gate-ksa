@@ -46,12 +46,13 @@ This document outlines the planned development phases for the Invest Gate KSA kn
 - [x] `fees.{en,ar}.json` — official government fees (26 entries)
 - [x] `timelines.{en,ar}.json` — typical processing durations (12 entries)
 - [x] `sezs.{en,ar}.json` — special economic zones (5 zones, all verified)
-- [x] `economic-activities.{en,ar}.json` — MISA-recognized economic activities (21 entries; 10 verified, 11 draft)
+- [x] `economic-activities.{en,ar}.json` — MISA-recognized economic activities (21 entries; 1 verified, 20 draft after the 13th Edition review)
 
 **Templates (`templates/`)**
 - [x] LLC setup checklist (`templates/llc-checklist.md`)
 - [x] Branch office checklist (`templates/branch-checklist.md`)
-- [x] MISA document list (`templates/misa-documents.md`)
+- [x] MISA document list, English and Arabic (`templates/misa-documents.md`, `templates/misa-documents.ar.md`)
+- [x] Review against the MISA Investor Guide 13th Edition, 04-2026 (December 2026)
 
 ---
 

@@ -38,12 +38,18 @@
         "No professional license beyond MISA registration and commercial registration is required for management consulting.",
         "Consulting fees paid by a Saudi entity to a foreign consultant abroad are subject to 20% withholding tax — this is an obligation of the paying Saudi entity, not of a consulting company registered in Saudi Arabia."
       ],
-      "notes": "No minimum capital requirement specified for management consulting. Source: MISA Investor Guide 12th Edition, March 2025, §05.00.",
-      "verification_status": "verified",
+      "notes": "No minimum capital requirement specified for management consulting. Source: MISA Investor Guide 12th Edition, March 2025, §05.00 (superseded; not restated in the 13th Edition, 04-2026).",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00 (approved activities for foreign investment). Activity confirmed on approved list for 100% foreign ownership. ISIC4 code 7020 matched against UN ISIC Rev.4 classification.",
-      "placeholders": [],
-      "tags": ["professional_services", "consulting", "verified", "low_regulatory", "section_m"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "The current guide publishes no list of approved activities. Confirm that this activity is open at 100% foreign ownership.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["professional_services", "consulting", "low_regulatory", "section_m"]
     },
     {
       "id": "it_consulting",
@@ -77,12 +83,18 @@
         "IT consulting (ISIC 6202) and computer programming (ISIC 6201) are separate ISIC4 classes. Both are open to 100% foreign ownership but may have different Saudi national activity codes.",
         "Cybersecurity advisory services fall under IT consulting for classification purposes but may require additional clearances for government-facing work."
       ],
-      "notes": "Source: MISA Investor Guide 12th Edition, March 2025, §05.00.",
-      "verification_status": "verified",
+      "notes": "Source: MISA Investor Guide 12th Edition, March 2025, §05.00 (superseded; not restated in the 13th Edition, 04-2026).",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00. Activity confirmed on approved list for 100% foreign ownership. ISIC4 code 6202 matched against UN ISIC Rev.4.",
-      "placeholders": [],
-      "tags": ["technology", "consulting", "verified", "low_regulatory", "section_j"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "The current guide publishes no list of approved activities. Confirm that this activity is open at 100% foreign ownership.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["technology", "consulting", "low_regulatory", "section_j"]
     },
     {
       "id": "accounting_services",
@@ -172,12 +184,18 @@
         "Computer programming (6201) and IT consultancy (6202) are distinct ISIC4 classes. A software house developing products falls under 6201; an IT advisory firm falls under 6202.",
         "Mobile app development, SaaS platforms, and enterprise software are all covered under computer programming for classification purposes."
       ],
-      "notes": "Source: MISA Investor Guide 12th Edition, March 2025, §05.00.",
-      "verification_status": "verified",
+      "notes": "Source: MISA Investor Guide 12th Edition, March 2025, §05.00 (superseded; not restated in the 13th Edition, 04-2026).",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00. Activity confirmed on approved list for 100% foreign ownership. ISIC4 code 6201 matched against UN ISIC Rev.4.",
-      "placeholders": [],
-      "tags": ["technology", "software", "verified", "low_regulatory", "section_j"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "The current guide publishes no list of approved activities. Confirm that this activity is open at 100% foreign ownership.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["technology", "software", "low_regulatory", "section_j"]
     },
     {
       "id": "data_processing",
@@ -268,12 +286,18 @@
         "The SAMA FinTech Regulatory Sandbox allows testing without a full licence. This is not a substitute for MISA registration — both are required.",
         "Cryptocurrency and digital asset trading is regulated separately and may require additional approvals beyond SAMA or CMA licensing."
       ],
-      "notes": "Source: MISA Investor Guide 12th Edition, March 2025, §05.00. SAMA FinTech Regulatory Sandbox: fintech.sa. CMA crowdfunding and robo-advisory frameworks are separately published by CMA.",
-      "verification_status": "verified",
+      "notes": "Source: MISA Investor Guide 12th Edition, March 2025, §05.00 (superseded; not restated in the 13th Edition, 04-2026). SAMA FinTech Regulatory Sandbox: fintech.sa. CMA crowdfunding and robo-advisory frameworks are separately published by CMA.",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00. Activity confirmed on approved list for 100% foreign ownership with SAMA/CMA licensing requirement. ISIC4 code 6499 is a partial-match alignment — noted in alignment_note.",
-      "placeholders": [],
-      "tags": ["fintech", "technology", "verified", "high_regulatory", "section_k"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "The current guide publishes no list of approved activities. Confirm that this activity is open at 100% foreign ownership.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["fintech", "technology", "high_regulatory", "section_k"]
     },
     {
       "id": "private_clinic",
@@ -319,12 +343,18 @@
         "Individual practitioners must hold licences from MoH or SCFHS regardless of the company's MISA status. Foreign medical degrees must be evaluated by SCFHS before a practitioner licence is issued.",
         "Hospital-level facilities have additional requirements beyond clinic-level — confirm with MoH for the applicable facility category."
       ],
-      "notes": "Source: MISA Investor Guide 12th Edition, March 2025, §05.00.",
-      "verification_status": "verified",
+      "notes": "Source: MISA Investor Guide 12th Edition, March 2025, §05.00 (superseded; not restated in the 13th Edition, 04-2026).",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00. Activity confirmed on approved list for 100% foreign ownership. Dual MoH + MISA licensing requirement documented.",
-      "placeholders": [],
-      "tags": ["healthcare", "medical", "verified", "high_regulatory", "section_q"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "The current guide publishes no list of approved activities. Confirm that this activity is open at 100% foreign ownership.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["healthcare", "medical", "high_regulatory", "section_q"]
     },
     {
       "id": "dental_practice",
@@ -488,7 +518,7 @@
       "id": "wholesale_trade_general",
       "name": "Non-Specialised Wholesale Trade",
       "name_alt": "تجارة الجملة غير المتخصصة",
-      "short_description": "General wholesale trade of a variety of goods. Open to 100% foreign ownership with a prior operating history requirement outside Saudi Arabia.",
+      "short_description": "General wholesale trade of a variety of goods. Open to 100% foreign ownership with a SAR 30 million minimum capital and presence in at least 3 regional or global markets.",
       "classification": {
         "isic4": {
           "section": "G",
@@ -503,7 +533,7 @@
           "activity_name_en": null,
           "activity_name_ar": null,
           "on_misa_approved_list": true,
-          "alignment_note": "Confirmed on MISA approved activities list. Minimum 2 years of operating history outside Saudi Arabia required before registration. Saudization (Nitaqat) requirements apply."
+          "alignment_note": "Confirmed on MISA approved activities list. At 100% foreign ownership: SAR 30,000,000 minimum capital, presence in at least 3 regional or global markets, and the investment, training and localization commitments in Section 5.1.3. With a Saudi partner (25% minimum): SAR 26,666,667. Saudization (Nitaqat) requirements apply."
         }
       },
       "foreign_ownership_allowed": true,
@@ -513,13 +543,13 @@
       "likely_authorities": [],
       "related_license_concepts": ["misa_license", "commercial_registration", "municipality_license"],
       "common_confusions": [
-        "A minimum of 2 years operating history as a company outside Saudi Arabia is required before MISA registration for wholesale trade. A newly-incorporated foreign company does not qualify.",
+        "The guide sets a market-presence condition (at least 3 regional or global markets) for 100% foreign trading companies. It does not state a minimum number of years in operation.",
         "Saudization (Nitaqat) requirements for wholesale trade mean that a minimum percentage of employees must be Saudi nationals — the exact percentage depends on the company's Nitaqat band."
       ],
-      "notes": "Source: MISA Investor Guide 12th Edition, March 2025, §05.00. Saudi national activity code not yet verified.",
+      "notes": "Source: MISA Investor Guide 13th Edition, 04-2026, §5.1.1 and §5.1.3. Saudi national activity code not yet verified.",
       "verification_status": "verified",
-      "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00. Activity confirmed on approved list for 100% foreign ownership with 2-year prior operating history condition.",
+      "last_verified": "2026-12-30",
+      "verification_method": "Reviewed MISA Investor Guide 13th Edition, 04-2026, §5.1.1 and §5.1.3. Earlier 2-year operating history condition removed: not stated in this edition.",
       "placeholders": [],
       "tags": ["trade", "wholesale", "verified", "low_regulatory", "section_g"]
     },
@@ -561,12 +591,18 @@
         "An e-commerce licence from the Ministry of Commerce is required in addition to MISA registration and commercial registration. The Ministry of Commerce licence governs the online retail operation itself.",
         "Cross-border e-commerce (shipping to Saudi consumers from abroad without a Saudi entity) is a separate model. MISA registration applies to a Saudi-registered entity operating a Saudi e-commerce platform."
       ],
-      "notes": "Source: MISA Investor Guide 12th Edition, March 2025, §05.00. Saudi national activity code not yet verified.",
-      "verification_status": "verified",
+      "notes": "Source: MISA Investor Guide 12th Edition, March 2025, §05.00 (superseded; not restated in the 13th Edition, 04-2026). Saudi national activity code not yet verified.",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00. Activity confirmed on approved list for 100% foreign ownership. Ministry of Commerce e-commerce licence requirement documented.",
-      "placeholders": [],
-      "tags": ["ecommerce", "retail", "verified", "low_regulatory", "section_g"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "The current guide publishes no list of approved activities. Confirm that this activity is open at 100% foreign ownership.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["ecommerce", "retail", "low_regulatory", "section_g"]
     },
     {
       "id": "food_manufacturing",
@@ -909,12 +945,18 @@
         "Oil field services (drilling services, well maintenance, oilfield equipment supply) are a distinct activity category not covered by this restriction.",
         "The restriction applies specifically to crude extraction and production. Energy sector consulting and engineering services are not restricted."
       ],
-      "notes": "Reserved for Saudi Aramco and government entities per the Investment Law excluded activities list. Source: MISA Investor Guide 12th Edition, March 2025, §05.00.",
-      "verification_status": "verified",
+      "notes": "Reserved for Saudi Aramco and government entities per the Investment Law excluded activities list. Source: MISA Investor Guide 12th Edition, March 2025, §05.00 (superseded; not restated in the 13th Edition, 04-2026).",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00 (list of excluded activities). Activity confirmed as reserved for Saudi Aramco and government entities — not open to foreign investment.",
-      "placeholders": [],
-      "tags": ["extractive", "oil_gas", "restricted", "excluded", "verified", "high_regulatory", "section_b"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "The current guide publishes no list of excluded activities. Confirm that this activity is still excluded.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["extractive", "oil_gas", "restricted", "excluded", "high_regulatory", "section_b"]
     },
     {
       "id": "hajj_umrah_services",
@@ -949,18 +991,24 @@
         "Technology services supporting Hajj and Umrah operations (digital platforms, crowd management software) are also not subject to this restriction.",
         "The restriction applies to the direct provision of Hajj and Umrah pilgrimage programmes, not to the broader hospitality ecosystem around the pilgrimage."
       ],
-      "notes": "Reserved for Saudi nationals per the Investment Law excluded activities list. Source: MISA Investor Guide 12th Edition, March 2025, §05.00.",
-      "verification_status": "verified",
+      "notes": "Reserved for Saudi nationals per the Investment Law excluded activities list. Source: MISA Investor Guide 12th Edition, March 2025, §05.00 (superseded; not restated in the 13th Edition, 04-2026).",
+      "verification_status": "draft",
       "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00 (list of excluded activities). Activity confirmed as reserved for Saudi nationals.",
-      "placeholders": [],
-      "tags": ["hajj_umrah", "restricted", "excluded", "verified", "high_regulatory", "section_s"]
+      "verification_method": "The 12th Edition (March 2025, §05.00) was the original source. The MISA Investor Guide 13th Edition, 04-2026 publishes no list of approved or excluded activities, so this entry needs confirmation from MISA.",
+      "placeholders": [
+        {
+          "field": "classification.saudi.on_misa_approved_list",
+          "description": "The current guide publishes no list of excluded activities. Confirm that this activity is still excluded.",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["hajj_umrah", "restricted", "excluded", "high_regulatory", "section_s"]
     },
     {
       "id": "recruitment_agencies",
       "name": "Activities of Employment Placement Agencies",
       "name_alt": "أنشطة وكالات توظيف العمالة",
-      "short_description": "Domestic worker and employment placement agency operations. Restricted to Saudi nationals — not open to foreign investment.",
+      "short_description": "Recruitment agents and domestic worker rental. The current guide lists it as a registration activity with its own conditions and sets no minimum Saudi share.",
       "classification": {
         "isic4": {
           "section": "N",
@@ -974,26 +1022,32 @@
           "activity_code": null,
           "activity_name_en": null,
           "activity_name_ar": null,
-          "on_misa_approved_list": false,
-          "alignment_note": "Excluded from foreign investment per the Investment Law list of excluded activities. Domestic worker recruitment agencies restricted to Saudi nationals."
+          "on_misa_approved_list": null,
+          "alignment_note": "Listed in Section 5.1.1 of the current guide with conditions and no minimum Saudi share. Earlier versions of this entry said it was restricted to Saudi nationals."
         }
       },
-      "foreign_ownership_allowed": false,
-      "ownership_limit_percent": 0,
+      "foreign_ownership_allowed": true,
+      "ownership_limit_percent": null,
       "regulatory_sensitivity": "high",
       "related_sectors": ["consulting"],
       "likely_authorities": [],
       "related_license_concepts": [],
       "common_confusions": [
-        "Executive search and headhunting services (placing professional staff) are a distinct activity category from domestic worker placement agencies. The restriction targets domestic worker recruitment agencies specifically — confirm the applicable classification for executive search.",
+        "Executive search and headhunting services (placing professional staff) are a distinct activity category from domestic worker placement agencies. The guide's conditions name recruitment agents and domestic worker rental — confirm the applicable classification for executive search.",
         "HR outsourcing and temporary staffing services (ISIC 7820) may have different ownership conditions from placement agencies (7810)."
       ],
-      "notes": "Restricted to Saudi nationals per the Investment Law excluded activities list. Source: MISA Investor Guide 12th Edition, March 2025, §05.00.",
-      "verification_status": "verified",
-      "last_verified": "2026-05-21",
-      "verification_method": "Reviewed MISA Investor Guide 12th Edition, March 2025, §05.00 (list of excluded activities). Domestic worker recruitment agencies confirmed as restricted to Saudi nationals.",
-      "placeholders": [],
-      "tags": ["recruitment", "restricted", "excluded", "verified", "high_regulatory", "section_n"]
+      "notes": "Conditions in MISA Investor Guide 13th Edition, 04-2026, §5.1.1: commercial registration issued before the application by a minimum period (2 years in the English edition, 3 years in the Arabic edition); 3 years of financial statements authenticated by the Saudi Embassy; a list of contracted service entities; a home-country regulator certificate of no labour, human rights or trafficking rulings; and a declaration that no partner had a domestic worker recruitment licence revoked in the last 5 years.",
+      "verification_status": "draft",
+      "last_verified": "2026-12-30",
+      "verification_method": "Reviewed MISA Investor Guide 13th Edition, 04-2026, §5.1.1, in English and Arabic. The two editions give different minimum ages for the commercial registration.",
+      "placeholders": [
+        {
+          "field": "ownership_limit_percent",
+          "description": "Confirm with MISA the maximum foreign share, and whether the required commercial registration age is 2 years (English edition) or 3 years (Arabic edition).",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
+      "tags": ["recruitment", "restricted", "conditional", "high_regulatory", "section_n"]
     }
   ]
 }

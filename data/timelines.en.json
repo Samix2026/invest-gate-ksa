@@ -10,12 +10,12 @@
       "id": "misa_investment_registration",
       "authority_id": "misa",
       "process_name": "MISA Investment Registration",
-      "min_days": 1,
+      "min_days": 10,
       "max_days": 10,
       "typical_days": 10,
-      "conditions": "Processing begins after complete documentation is submitted. Simple cases may be approved within 1 business day. Regulated sectors requiring additional authority approvals take longer. Under the Investment Law (Royal Decree M/19, 2024), a single registration now covers multiple sectors. Source: MISA Investor Guide, 12th Edition, July 2025.",
-      "placeholder_reason": "Verified per MISA Investor Guide, 12th Edition, July 2025. Min: 1 business day (straightforward cases). Max/typical: 10 business days. Regulated sectors requiring additional approvals may take longer.",
-      "verify_at": "https://misa.gov.sa/app/uploads/2025/07/Investor-Guide_12-04.pdf",
+      "conditions": "Processing begins after complete documentation is submitted. The guide states 10 working days. Under the Investment Law (Royal Decree M/19, 2024), a single registration now covers multiple sectors. Source: MISA Investor Guide 13th Edition, 04-2026, §3.1.1.",
+      "placeholder_reason": "Per MISA Investor Guide 13th Edition, 04-2026, §3.1.1: 10 working days. The guide gives no shorter time for simple cases.",
+      "verify_at": "https://misa.gov.sa/app/uploads/2026/11/Investor_Guide_13_04_EN.pdf",
       "verification_status": "verified",
       "placeholders": [],
       "tags": ["misa", "registration", "foreign_investment", "timelines"]
@@ -28,8 +28,8 @@
       "max_days": 5,
       "typical_days": 5,
       "conditions": "Annual update of registration data as required by Investment Law Executive Regulations (Ministerial Decision 1086, February 2025). Must be completed within the period specified by MISA.",
-      "placeholder_reason": "Verified per MISA Investor Guide, 12th Edition, July 2025.",
-      "verify_at": "https://misa.gov.sa/app/uploads/2025/07/Investor-Guide_12-04.pdf",
+      "placeholder_reason": "Per MISA Investor Guide 13th Edition, 04-2026, §3.2.1: 5 working days.",
+      "verify_at": "https://misa.gov.sa/app/uploads/2026/11/Investor_Guide_13_04_EN.pdf",
       "verification_status": "verified",
       "placeholders": [],
       "tags": ["misa", "annual_renewal", "timelines"]
@@ -128,8 +128,14 @@
       "conditions": "Application submitted online via MISA portal. Processing similar to standard investment registration. Mandatory RHQ activities must commence within 6 months of licensing. 3 optional activities required within 12 months. Minimum 15 full-time employees required by end of year 1, including at least 3 senior executives with prior experience at the group's global or regional headquarters. RHQ must be registered as an independent legal entity (LLC or branch). Cannot generate direct commercial revenue in Saudi Arabia — restricted to regional management, strategy, budgeting, and marketing functions.",
       "placeholder_reason": "Verified per setupinsaudi.com and Middle East Briefing (2025). Processing: 5–10 working days via MISA portal. Eligible for 0% CIT on qualifying RHQ activities (subject to conditions — verify at investsaudi.sa). Exempt from Saudization (Nitaqat) for RHQ-specific functions. Government contract eligibility requires active RHQ license (mandatory since January 2024).",
       "verify_at": "https://www.setupinsaudi.com/en/rhq",
-      "verification_status": "verified",
-      "placeholders": [],
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "typical_days",
+          "description": "The range comes from commercial sources. The MISA Investor Guide 13th Edition, 04-2026 gives 10 working days for investment registration (§3.1.1) and no separate time for this category (§5.1.2).",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
       "tags": ["misa", "rhq", "regional_headquarters", "registration", "timelines"]
     },
     {
@@ -142,8 +148,14 @@
       "conditions": "Application submitted online via MISA portal after complete documentation is gathered. No established foreign parent company required. No minimum capital for most sectors (exception: SAR 25,000 for non-sole-proprietorships established outside KSA for over 1 year). 100% foreign ownership permitted. Requires support letter from a MISA-recognized incubator, accelerator, or VC firm. Business must be innovative, tech-enabled, or high-growth and aligned with Vision 2030 sectors (FinTech, HealthTech, AI, renewable energy, tourism, healthcare). Not available for standard IT services companies or traditional microbusinesses.",
       "placeholder_reason": "Verified per Wamda/Tawaref 2024, TASC 2025. Processing: 5–7 business days after complete documentation. Access to premium residency if startup raises SAR 400,000+ from authorized parties. Path to permanent residency if raises $4M and employs 10 staff for 1 year.",
       "verify_at": "https://tascoutsourcing.sa/en/insights/entrepreneur-license-saudi-arabia-5-things-you-need-to-know-before-applying",
-      "verification_status": "verified",
-      "placeholders": [],
+      "verification_status": "draft",
+      "placeholders": [
+        {
+          "field": "typical_days",
+          "description": "The range comes from commercial sources. The MISA Investor Guide 13th Edition, 04-2026 gives 10 working days for investment registration (§3.1.1) and no separate time for this category (§5.1.2).",
+          "verify_at": "misa.gov.sa"
+        }
+      ],
       "tags": ["misa", "entrepreneurial_license", "startup", "registration", "timelines"]
     },
     {
@@ -178,12 +190,12 @@
       "id": "strategic_investor_program_classification",
       "authority_id": "misa",
       "process_name": "Strategic Investor Program Classification",
-      "min_days": 5,
-      "max_days": 5,
-      "typical_days": 5,
+      "min_days": 10,
+      "max_days": 10,
+      "typical_days": 10,
       "conditions": "Processing time after complete application submission. Eligibility: companies registered in prominent government programs, strategic companies (national or foreign), or companies not yet registered in the Kingdom. Fee payable within 30 days of classification approval notification.",
-      "placeholder_reason": "Verified per MISA Investor Guide, 12th Edition, March 2025, Section 3.3.1 (misa.gov.sa/app/uploads/2025/03/Investor-Guide.pdf). Processing: 5 working days after complete application submission.",
-      "verify_at": "https://misa.gov.sa/app/uploads/2025/03/Investor-Guide.pdf",
+      "placeholder_reason": "Per MISA Investor Guide 13th Edition, 04-2026, §3.3.1: 10 working days (the 12th Edition stated 5).",
+      "verify_at": "https://misa.gov.sa/app/uploads/2026/11/Investor_Guide_13_04_EN.pdf",
       "verification_status": "verified",
       "placeholders": [],
       "tags": ["misa", "strategic_investor", "classification", "timelines"]
